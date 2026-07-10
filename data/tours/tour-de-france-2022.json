@@ -1,0 +1,5988 @@
+{
+  "meta": {
+    "state_version": 2,
+    "tour_id": "tour-de-france-2022",
+    "title": "FantaTour",
+    "race_slug": "tour-de-france",
+    "race_name": "Tour de France",
+    "year": 2022,
+    "historical": true,
+    "source_url": "https://docs.google.com/spreadsheets/u/0/d/146P0Q6Fz_yI9g8ux_M_OTqNZ9TGemajnux957z_OcV0/edit",
+    "source_workbook": "tour-de-france-2022.xlsx",
+    "point_scale_source": "fantatour2026.xlsx"
+  },
+  "settings": {
+    "team_budget": 250,
+    "target_riders_per_team": 14,
+    "starters_per_stage": 9
+  },
+  "teams": [
+    {
+      "id": "crackorroni",
+      "name": "crackorroni",
+      "color": "#F1C232",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "crackorroni-pogacar",
+          "name": "POGACAR",
+          "price": 210.0
+        },
+        {
+          "id": "crackorroni-jorgenson",
+          "name": "JORGENSON",
+          "price": 2.0
+        },
+        {
+          "id": "crackorroni-van-poppel",
+          "name": "VAN POPPEL",
+          "price": 9.0
+        },
+        {
+          "id": "crackorroni-wright",
+          "name": "WRIGHT",
+          "price": 9.0
+        },
+        {
+          "id": "crackorroni-hofstetter",
+          "name": "HOFSTETTER",
+          "price": 2.0
+        },
+        {
+          "id": "crackorroni-verona",
+          "name": "VERONA",
+          "price": 2.0
+        },
+        {
+          "id": "crackorroni-konrad",
+          "name": "KONRAD",
+          "price": 2.0
+        },
+        {
+          "id": "crackorroni-honore",
+          "name": "HONORE",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-capiot",
+          "name": "CAPIOT",
+          "price": 5.0
+        },
+        {
+          "id": "crackorroni-rolland",
+          "name": "ROLLAND",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-bonnamour",
+          "name": "BONNAMOUR",
+          "price": 2.0
+        },
+        {
+          "id": "crackorroni-dewulf",
+          "name": "DEWULF",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-turgis",
+          "name": "TURGIS",
+          "price": 2.0
+        },
+        {
+          "id": "crackorroni-walscheid",
+          "name": "WALSCHEID",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-lafay",
+          "name": "LAFAY",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": "tom-pidspeck",
+      "name": "Tom PidSpeck",
+      "color": "#6D9EEB",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "tom-pidspeck-vingegaard",
+          "name": "VINGEGAARD",
+          "price": 139.0
+        },
+        {
+          "id": "tom-pidspeck-meintjes",
+          "name": "MEINTJES",
+          "price": 5.0
+        },
+        {
+          "id": "tom-pidspeck-matthews",
+          "name": "MATTHEWS",
+          "price": 11.0
+        },
+        {
+          "id": "tom-pidspeck-laporte",
+          "name": "LAPORTE",
+          "price": 1.0
+        },
+        {
+          "id": "tom-pidspeck-ciccone",
+          "name": "CICCONE",
+          "price": 4.0
+        },
+        {
+          "id": "tom-pidspeck-ewan",
+          "name": "EWAN",
+          "price": 57.0
+        },
+        {
+          "id": "tom-pidspeck-van-der-hoorn",
+          "name": "VAN DER HOORN",
+          "price": 3.0
+        },
+        {
+          "id": "tom-pidspeck-stuyven",
+          "name": "STUYVEN",
+          "price": 5.0
+        },
+        {
+          "id": "tom-pidspeck-kamna",
+          "name": "KAMNA",
+          "price": 6.0
+        },
+        {
+          "id": "tom-pidspeck-zimmermann",
+          "name": "ZIMMERMANN",
+          "price": 1.0
+        },
+        {
+          "id": "tom-pidspeck-uran",
+          "name": "URAN",
+          "price": 11.0
+        },
+        {
+          "id": "tom-pidspeck-geniets",
+          "name": "GENIETS",
+          "price": 3.0
+        },
+        {
+          "id": "tom-pidspeck-dillier",
+          "name": "DILLIER",
+          "price": 1.0
+        },
+        {
+          "id": "tom-pidspeck-paret-peintre",
+          "name": "PARET-PEINTRE",
+          "price": 1.0
+        },
+        {
+          "id": "tom-pidspeck-bouchard",
+          "name": "BOUCHARD",
+          "price": 2.0
+        }
+      ]
+    },
+    {
+      "id": "pitomi",
+      "name": "PiToMi",
+      "color": "#6AA84F",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "pitomi-van-aert",
+          "name": "VAN AERT",
+          "price": 107.0
+        },
+        {
+          "id": "pitomi-pidcock",
+          "name": "PIDCOCK",
+          "price": 16.0
+        },
+        {
+          "id": "pitomi-jungels",
+          "name": "JUNGELS",
+          "price": 4.0
+        },
+        {
+          "id": "pitomi-yates",
+          "name": "YATES",
+          "price": 29.0
+        },
+        {
+          "id": "pitomi-mcnulty",
+          "name": "MCNULTY",
+          "price": 7.0
+        },
+        {
+          "id": "pitomi-mozzato",
+          "name": "MOZZATO",
+          "price": 4.0
+        },
+        {
+          "id": "pitomi-kron",
+          "name": "KRON",
+          "price": 18.0
+        },
+        {
+          "id": "pitomi-kuss",
+          "name": "KUSS",
+          "price": 5.0
+        },
+        {
+          "id": "pitomi-storer",
+          "name": "STORER",
+          "price": 15.0
+        },
+        {
+          "id": "pitomi-grossschartner",
+          "name": "GROSSSCHARTNER",
+          "price": 6.0
+        },
+        {
+          "id": "pitomi-schachmann",
+          "name": "SCHACHMANN",
+          "price": 5.0
+        },
+        {
+          "id": "pitomi-burgaudeau",
+          "name": "BURGAUDEAU",
+          "price": 4.0
+        },
+        {
+          "id": "pitomi-i-izagirre",
+          "name": "I. IZAGIRRE",
+          "price": 3.0
+        },
+        {
+          "id": "pitomi-caruso",
+          "name": "CARUSO",
+          "price": 20.0
+        },
+        {
+          "id": "pitomi-guerreiro",
+          "name": "GUERREIRO",
+          "price": 7.0
+        }
+      ]
+    },
+    {
+      "id": "martina-giorgia",
+      "name": "martina-giorgia",
+      "color": "#E69138",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "martina-giorgia-philipsen",
+          "name": "PHILIPSEN",
+          "price": 55.0
+        },
+        {
+          "id": "martina-giorgia-cort",
+          "name": "CORT",
+          "price": 7.0
+        },
+        {
+          "id": "martina-giorgia-madouas",
+          "name": "MADOUAS",
+          "price": 2.0
+        },
+        {
+          "id": "martina-giorgia-lampaert",
+          "name": "LAMPAERT",
+          "price": 1.0
+        },
+        {
+          "id": "martina-giorgia-roglic",
+          "name": "ROGLIC",
+          "price": 155.0
+        },
+        {
+          "id": "martina-giorgia-b-thomas",
+          "name": "B. THOMAS",
+          "price": 5.0
+        },
+        {
+          "id": "martina-giorgia-mollema",
+          "name": "MOLLEMA",
+          "price": 3.0
+        },
+        {
+          "id": "martina-giorgia-bissegger",
+          "name": "BISSEGGER",
+          "price": 10.0
+        },
+        {
+          "id": "martina-giorgia-torres",
+          "name": "TORRES",
+          "price": 1.0
+        },
+        {
+          "id": "martina-giorgia-sbaragli",
+          "name": "SBARAGLI",
+          "price": 1.0
+        },
+        {
+          "id": "martina-giorgia-hirschi",
+          "name": "HIRSCHI",
+          "price": 1.0
+        },
+        {
+          "id": "martina-giorgia-eekhoff",
+          "name": "EEKHOFF",
+          "price": 1.0
+        },
+        {
+          "id": "martina-giorgia-degenkolb",
+          "name": "DEGENKOLB",
+          "price": 1.0
+        },
+        {
+          "id": "martina-giorgia-vuillermoz",
+          "name": "VUILLERMOZ",
+          "price": 1.0
+        },
+        {
+          "id": "martina-giorgia-naesen",
+          "name": "NAESEN",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": "cianfa",
+      "name": "cianfa",
+      "color": "#CC4125",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "cianfa-g-thomas",
+          "name": "G. THOMAS",
+          "price": 36.0
+        },
+        {
+          "id": "cianfa-gaudu",
+          "name": "GAUDU",
+          "price": 43.0
+        },
+        {
+          "id": "cianfa-sagan",
+          "name": "SAGAN",
+          "price": 27.0
+        },
+        {
+          "id": "cianfa-lutsenko",
+          "name": "LUTSENKO",
+          "price": 14.0
+        },
+        {
+          "id": "cianfa-powless",
+          "name": "POWLESS",
+          "price": 25.0
+        },
+        {
+          "id": "cianfa-latour",
+          "name": "LATOUR",
+          "price": 3.0
+        },
+        {
+          "id": "cianfa-teuns",
+          "name": "TEUNS",
+          "price": 5.0
+        },
+        {
+          "id": "cianfa-barguil",
+          "name": "BARGUIL",
+          "price": 16.0
+        },
+        {
+          "id": "cianfa-tratnik",
+          "name": "TRATNIK",
+          "price": 3.0
+        },
+        {
+          "id": "cianfa-cattaneo",
+          "name": "CATTANEO",
+          "price": 8.0
+        },
+        {
+          "id": "cianfa-cosnefroy",
+          "name": "COSNEFROY",
+          "price": 6.0
+        },
+        {
+          "id": "cianfa-van-der-poel",
+          "name": "VAN DER POEL",
+          "price": 54.0
+        },
+        {
+          "id": "cianfa-froome",
+          "name": "FROOME",
+          "price": 1.0
+        },
+        {
+          "id": "cianfa-moscon",
+          "name": "MOSCON",
+          "price": 3.0
+        },
+        {
+          "id": "cianfa-vermaerke",
+          "name": "VERMAERKE",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": "sindaco",
+      "name": "sindaco",
+      "color": "#9B4B07",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "sindaco-geschke",
+          "name": "GESCHKE",
+          "price": 1.0
+        },
+        {
+          "id": "sindaco-pedersen",
+          "name": "PEDERSEN",
+          "price": 31.0
+        },
+        {
+          "id": "sindaco-vlasov",
+          "name": "VLASOV",
+          "price": 102.0
+        },
+        {
+          "id": "sindaco-houle",
+          "name": "HOULE",
+          "price": 1.0
+        },
+        {
+          "id": "sindaco-kristoff",
+          "name": "KRISTOFF",
+          "price": 12.0
+        },
+        {
+          "id": "sindaco-senechal",
+          "name": "SENECHAL",
+          "price": 5.0
+        },
+        {
+          "id": "sindaco-clarke",
+          "name": "CLARKE",
+          "price": 1.0
+        },
+        {
+          "id": "sindaco-van-baarle",
+          "name": "VAN BAARLE",
+          "price": 1.0
+        },
+        {
+          "id": "sindaco-gilbert",
+          "name": "GILBERT",
+          "price": 1.0
+        },
+        {
+          "id": "sindaco-van-moer",
+          "name": "VAN MOER",
+          "price": 1.0
+        },
+        {
+          "id": "sindaco-skujins",
+          "name": "SKUJINS",
+          "price": 1.0
+        },
+        {
+          "id": "sindaco-kruijswijk",
+          "name": "KRUIJSWIJK",
+          "price": 1.0
+        },
+        {
+          "id": "sindaco-majka",
+          "name": "MAJKA",
+          "price": 5.0
+        },
+        {
+          "id": "sindaco-woods",
+          "name": "WOODS",
+          "price": 17.0
+        },
+        {
+          "id": "sindaco-o-connor",
+          "name": "O' CONNOR",
+          "price": 70.0
+        }
+      ]
+    },
+    {
+      "id": "fedavide",
+      "name": "fedavide",
+      "color": "#D5A6BD",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "fedavide-quintana",
+          "name": "QUINTANA",
+          "price": 20.0
+        },
+        {
+          "id": "fedavide-groenewegen",
+          "name": "GROENEWEGEN",
+          "price": 21.0
+        },
+        {
+          "id": "fedavide-pinot",
+          "name": "PINOT",
+          "price": 39.0
+        },
+        {
+          "id": "fedavide-bettiol",
+          "name": "BETTIOL",
+          "price": 3.0
+        },
+        {
+          "id": "fedavide-dainese",
+          "name": "DAINESE",
+          "price": 12.0
+        },
+        {
+          "id": "fedavide-kung",
+          "name": "KUNG",
+          "price": 21.0
+        },
+        {
+          "id": "fedavide-simmons",
+          "name": "SIMMONS",
+          "price": 9.0
+        },
+        {
+          "id": "fedavide-boasson-hagen",
+          "name": "BOASSON HAGEN",
+          "price": 2.0
+        },
+        {
+          "id": "fedavide-leknessund",
+          "name": "LEKNESSUND",
+          "price": 2.0
+        },
+        {
+          "id": "fedavide-mas",
+          "name": "MAS",
+          "price": 61.0
+        },
+        {
+          "id": "fedavide-mezgec",
+          "name": "MEZGEC",
+          "price": 2.0
+        },
+        {
+          "id": "fedavide-louvel",
+          "name": "LOUVEL",
+          "price": 16.0
+        },
+        {
+          "id": "fedavide-martin",
+          "name": "MARTIN",
+          "price": 8.0
+        },
+        {
+          "id": "fedavide-haig",
+          "name": "HAIG",
+          "price": 22.0
+        },
+        {
+          "id": "fedavide-asgreen",
+          "name": "ASGREEN",
+          "price": 11.0
+        }
+      ]
+    },
+    {
+      "id": "tommi-rino",
+      "name": "tommi-rino",
+      "color": "#38761D",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "tommi-rino-bardet",
+          "name": "BARDET",
+          "price": 27.0
+        },
+        {
+          "id": "tommi-rino-jakobsen",
+          "name": "JAKOBSEN",
+          "price": 65.0
+        },
+        {
+          "id": "tommi-rino-ganna",
+          "name": "GANNA",
+          "price": 25.0
+        },
+        {
+          "id": "tommi-rino-martinez",
+          "name": "MARTINEZ",
+          "price": 79.0
+        },
+        {
+          "id": "tommi-rino-schultz",
+          "name": "SCHULTZ",
+          "price": 1.0
+        },
+        {
+          "id": "tommi-rino-politt",
+          "name": "POLITT",
+          "price": 1.0
+        },
+        {
+          "id": "tommi-rino-pasqualon",
+          "name": "PASQUALON",
+          "price": 1.0
+        },
+        {
+          "id": "tommi-rino-fuglsang",
+          "name": "FUGLSANG",
+          "price": 13.0
+        },
+        {
+          "id": "tommi-rino-mohoric",
+          "name": "MOHORIC",
+          "price": 18.0
+        },
+        {
+          "id": "tommi-rino-benoot",
+          "name": "BENOOT",
+          "price": 1.0
+        },
+        {
+          "id": "tommi-rino-bjerg",
+          "name": "BJERG",
+          "price": 1.0
+        },
+        {
+          "id": "tommi-rino-bagioli",
+          "name": "BAGIOLI",
+          "price": 6.0
+        },
+        {
+          "id": "tommi-rino-morkov",
+          "name": "MORKOV",
+          "price": 1.0
+        },
+        {
+          "id": "tommi-rino-wellens",
+          "name": "WELLENS",
+          "price": 10.0
+        },
+        {
+          "id": "tommi-rino-soler",
+          "name": "SOLER",
+          "price": 1.0
+        }
+      ]
+    }
+  ],
+  "auction_entries": [],
+  "stages": [
+    {
+      "id": 1,
+      "name": "Stage 1",
+      "start_time": "2022-07-01T16:00",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 2,
+      "name": "Stage 2",
+      "start_time": "2022-07-02T12:35",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 3,
+      "name": "Stage 3",
+      "start_time": "2022-07-03T13:15",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 4,
+      "name": "Stage 4",
+      "start_time": "2022-07-05T13:30",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 5,
+      "name": "Stage 5",
+      "start_time": "2022-07-06T14:00",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 6,
+      "name": "Stage 6",
+      "start_time": "2022-07-07T12:15",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 7,
+      "name": "Stage 7",
+      "start_time": "2022-07-08T13:15",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 8,
+      "name": "Stage 8",
+      "start_time": "2022-07-09T13:20",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 9,
+      "name": "Stage 9",
+      "start_time": "2022-07-10T12:45",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 10,
+      "name": "Stage 10",
+      "start_time": "2022-07-12T13:40",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 11,
+      "name": "Stage 11",
+      "start_time": "2022-07-13T12:30",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 12,
+      "name": "Stage 12",
+      "start_time": "2022-07-14T13:20",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 13,
+      "name": "Stage 13",
+      "start_time": "2022-07-15T13:20",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 14,
+      "name": "Stage 14",
+      "start_time": "2022-07-16T12:30",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 15,
+      "name": "Stage 15",
+      "start_time": "2022-07-17T13:15",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 16,
+      "name": "Stage 16",
+      "start_time": "2022-07-19T12:40",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 17,
+      "name": "Stage 17",
+      "start_time": "2022-07-20T13:25",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 18,
+      "name": "Stage 18",
+      "start_time": "2022-07-21T13:40",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 19,
+      "name": "Stage 19",
+      "start_time": "2022-07-22T13:10",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 20,
+      "name": "Stage 20",
+      "start_time": "2022-07-23T13:05",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 21,
+      "name": "Stage 21",
+      "start_time": "2022-07-24T16:45",
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 22,
+      "name": "General Classifications",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    }
+  ],
+  "point_rules": [
+    {
+      "code": "C1",
+      "points": 40.0
+    },
+    {
+      "code": "C2",
+      "points": 30.0
+    },
+    {
+      "code": "C3",
+      "points": 25.0
+    },
+    {
+      "code": "C4",
+      "points": 21.0
+    },
+    {
+      "code": "C5",
+      "points": 18.0
+    },
+    {
+      "code": "C6",
+      "points": 15.0
+    },
+    {
+      "code": "C7",
+      "points": 13.0
+    },
+    {
+      "code": "C8",
+      "points": 11.0
+    },
+    {
+      "code": "C9",
+      "points": 9.0
+    },
+    {
+      "code": "C10",
+      "points": 7.0
+    },
+    {
+      "code": "C11",
+      "points": 5.0
+    },
+    {
+      "code": "C12",
+      "points": 4.0
+    },
+    {
+      "code": "C13",
+      "points": 3.0
+    },
+    {
+      "code": "C14",
+      "points": 2.0
+    },
+    {
+      "code": "C15",
+      "points": 1.0
+    },
+    {
+      "code": "GPM11",
+      "points": 12.0
+    },
+    {
+      "code": "GPM12",
+      "points": 9.0
+    },
+    {
+      "code": "GPM13",
+      "points": 6.0
+    },
+    {
+      "code": "GPM14",
+      "points": 4.0
+    },
+    {
+      "code": "GPM15",
+      "points": 2.0
+    },
+    {
+      "code": "GPM21",
+      "points": 9.0
+    },
+    {
+      "code": "GPM22",
+      "points": 6.0
+    },
+    {
+      "code": "GPM23",
+      "points": 4.0
+    },
+    {
+      "code": "GPM24",
+      "points": 2.0
+    },
+    {
+      "code": "GPM31",
+      "points": 3.0
+    },
+    {
+      "code": "GPM32",
+      "points": 1.0
+    },
+    {
+      "code": "GPM41",
+      "points": 2.0
+    },
+    {
+      "code": "SHD1",
+      "points": 18.0
+    },
+    {
+      "code": "SHD2",
+      "points": 15.0
+    },
+    {
+      "code": "SHD3",
+      "points": 12.0
+    },
+    {
+      "code": "SHD4",
+      "points": 9.0
+    },
+    {
+      "code": "SHD5",
+      "points": 6.0
+    },
+    {
+      "code": "SHD6",
+      "points": 3.0
+    },
+    {
+      "code": "TV1",
+      "points": 8.0
+    },
+    {
+      "code": "TV2",
+      "points": 5.0
+    },
+    {
+      "code": "TV3",
+      "points": 3.0
+    },
+    {
+      "code": "TV4",
+      "points": 2.0
+    },
+    {
+      "code": "TV5",
+      "points": 1.0
+    },
+    {
+      "code": "G",
+      "points": 10.0
+    },
+    {
+      "code": "GN",
+      "points": 20.0
+    },
+    {
+      "code": "B",
+      "points": 5.0
+    },
+    {
+      "code": "BN",
+      "points": 10.0
+    },
+    {
+      "code": "V",
+      "points": 5.0
+    },
+    {
+      "code": "VN",
+      "points": 10.0
+    },
+    {
+      "code": "P",
+      "points": 5.0
+    },
+    {
+      "code": "PN",
+      "points": 10.0
+    },
+    {
+      "code": "COMB",
+      "points": 5.0
+    },
+    {
+      "code": "RIT",
+      "points": -20.0
+    },
+    {
+      "code": "GEN15",
+      "points": 10.0
+    },
+    {
+      "code": "GEN14",
+      "points": 15.0
+    },
+    {
+      "code": "GEN13",
+      "points": 20.0
+    },
+    {
+      "code": "GEN12",
+      "points": 25.0
+    },
+    {
+      "code": "GEN11",
+      "points": 30.0
+    },
+    {
+      "code": "GEN10",
+      "points": 35.0
+    },
+    {
+      "code": "GEN9",
+      "points": 45.0
+    },
+    {
+      "code": "GEN8",
+      "points": 60.0
+    },
+    {
+      "code": "GEN7",
+      "points": 75.0
+    },
+    {
+      "code": "GEN6",
+      "points": 90.0
+    },
+    {
+      "code": "GEN5",
+      "points": 120.0
+    },
+    {
+      "code": "GEN4",
+      "points": 150.0
+    },
+    {
+      "code": "GEN3",
+      "points": 190.0
+    },
+    {
+      "code": "GEN2",
+      "points": 230.0
+    },
+    {
+      "code": "GEN1",
+      "points": 300.0
+    },
+    {
+      "code": "BI1",
+      "points": 100.0
+    },
+    {
+      "code": "BI2",
+      "points": 80.0
+    },
+    {
+      "code": "BI3",
+      "points": 60.0
+    },
+    {
+      "code": "BI4",
+      "points": 40.0
+    },
+    {
+      "code": "BI5",
+      "points": 20.0
+    },
+    {
+      "code": "PO1",
+      "points": 100.0
+    },
+    {
+      "code": "PO2",
+      "points": 80.0
+    },
+    {
+      "code": "PO3",
+      "points": 60.0
+    },
+    {
+      "code": "PO4",
+      "points": 40.0
+    },
+    {
+      "code": "PO5",
+      "points": 20.0
+    },
+    {
+      "code": "VE1",
+      "points": 100.0
+    },
+    {
+      "code": "VE2",
+      "points": 80.0
+    },
+    {
+      "code": "VE3",
+      "points": 60.0
+    },
+    {
+      "code": "VE4",
+      "points": 40.0
+    },
+    {
+      "code": "VE5",
+      "points": 20.0
+    },
+    {
+      "code": "FUGA_G",
+      "points": 50.0
+    },
+    {
+      "code": "NERA",
+      "points": 10.0
+    },
+    {
+      "code": "AB1",
+      "points": 3.0
+    },
+    {
+      "code": "AB2",
+      "points": 2.0
+    },
+    {
+      "code": "AB3",
+      "points": 1.0
+    },
+    {
+      "code": "HC1",
+      "points": 15.0
+    },
+    {
+      "code": "HC2",
+      "points": 12.0
+    },
+    {
+      "code": "HC3",
+      "points": 9.0
+    },
+    {
+      "code": "HC4",
+      "points": 6.0
+    },
+    {
+      "code": "HC5",
+      "points": 4.0
+    },
+    {
+      "code": "HC6",
+      "points": 2.0
+    },
+    {
+      "code": "GEN16",
+      "points": 7.0
+    },
+    {
+      "code": "GEN17",
+      "points": 5.0
+    },
+    {
+      "code": "GEN18",
+      "points": 3.0
+    },
+    {
+      "code": "GEN19",
+      "points": 2.0
+    },
+    {
+      "code": "GEN20",
+      "points": 1.0
+    },
+    {
+      "code": "CS1",
+      "points": 20.0
+    },
+    {
+      "code": "CS2",
+      "points": 10.0
+    },
+    {
+      "code": "CS3",
+      "points": 5.0
+    }
+  ],
+  "lineups": {
+    "crackorroni": {
+      "1": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "6",
+        "CAPIOT": "5",
+        "HOFSTETTER": "4",
+        "JORGENSON": "X",
+        "TURGIS": "X",
+        "VERONA": "3",
+        "BONNAMOUR": "X",
+        "KONRAD": "X",
+        "WALSCHEID": "C",
+        "DEWULF": "2",
+        "LAFAY": "X",
+        "ROLLAND": "1",
+        "HONORE": "X"
+      },
+      "2": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "X",
+        "CAPIOT": "X",
+        "HOFSTETTER": "C",
+        "JORGENSON": "1",
+        "TURGIS": "X",
+        "VERONA": "6",
+        "BONNAMOUR": "X",
+        "KONRAD": "5",
+        "WALSCHEID": "X",
+        "DEWULF": "X",
+        "LAFAY": "3",
+        "ROLLAND": "2",
+        "HONORE": "4"
+      },
+      "3": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "C",
+        "CAPIOT": "X",
+        "HOFSTETTER": "X",
+        "JORGENSON": "1",
+        "TURGIS": "X",
+        "VERONA": "6",
+        "BONNAMOUR": "2",
+        "KONRAD": "5",
+        "WALSCHEID": "X",
+        "DEWULF": "X",
+        "LAFAY": "3",
+        "ROLLAND": "X",
+        "HONORE": "4"
+      },
+      "4": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "C",
+        "CAPIOT": "X",
+        "HOFSTETTER": "X",
+        "JORGENSON": "4",
+        "TURGIS": "1",
+        "VERONA": "6",
+        "BONNAMOUR": "X",
+        "KONRAD": "5",
+        "WALSCHEID": "X",
+        "DEWULF": "X",
+        "LAFAY": "3",
+        "ROLLAND": "X",
+        "HONORE": "2"
+      },
+      "5": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "X",
+        "CAPIOT": "X",
+        "HOFSTETTER": "C",
+        "JORGENSON": "6",
+        "TURGIS": "X",
+        "VERONA": "5",
+        "BONNAMOUR": "X",
+        "KONRAD": "4",
+        "WALSCHEID": "X",
+        "DEWULF": "X",
+        "LAFAY": "3",
+        "ROLLAND": "2",
+        "HONORE": "1"
+      },
+      "6": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "5",
+        "CAPIOT": "4",
+        "HOFSTETTER": "6",
+        "JORGENSON": "X",
+        "TURGIS": "1",
+        "VERONA": "3",
+        "BONNAMOUR": "X",
+        "KONRAD": "X",
+        "WALSCHEID": "2",
+        "DEWULF": "X",
+        "LAFAY": "C",
+        "ROLLAND": "X",
+        "HONORE": "X"
+      },
+      "7": {
+        "POGACAR": "C",
+        "WRIGHT": "X",
+        "VAN POPPEL": "6",
+        "CAPIOT": "5",
+        "HOFSTETTER": "4",
+        "JORGENSON": "X",
+        "TURGIS": "2",
+        "VERONA": "X",
+        "BONNAMOUR": "X",
+        "KONRAD": "X",
+        "WALSCHEID": "3",
+        "DEWULF": "1",
+        "LAFAY": "X",
+        "ROLLAND": "X",
+        "HONORE": "X"
+      },
+      "8": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "6",
+        "CAPIOT": "5",
+        "HOFSTETTER": "4",
+        "JORGENSON": "X",
+        "TURGIS": "2",
+        "VERONA": "X",
+        "BONNAMOUR": "C",
+        "KONRAD": "X",
+        "WALSCHEID": "3",
+        "DEWULF": "X",
+        "LAFAY": "X",
+        "ROLLAND": "1",
+        "HONORE": "X"
+      },
+      "9": {
+        "POGACAR": "X",
+        "WRIGHT": "1",
+        "VAN POPPEL": "6",
+        "CAPIOT": "4",
+        "HOFSTETTER": "3",
+        "JORGENSON": "X",
+        "TURGIS": "2",
+        "VERONA": "X",
+        "BONNAMOUR": "X",
+        "KONRAD": "C",
+        "WALSCHEID": "5",
+        "DEWULF": "X",
+        "LAFAY": "X",
+        "ROLLAND": "X",
+        "HONORE": "X"
+      },
+      "10": {
+        "POGACAR": "X",
+        "WRIGHT": "1",
+        "VAN POPPEL": "6",
+        "CAPIOT": "4",
+        "HOFSTETTER": "3",
+        "JORGENSON": "X",
+        "TURGIS": "2",
+        "VERONA": "X",
+        "BONNAMOUR": "X",
+        "KONRAD": "C",
+        "WALSCHEID": "5",
+        "DEWULF": "X",
+        "LAFAY": "X",
+        "ROLLAND": "X",
+        "HONORE": "X"
+      },
+      "11": {
+        "POGACAR": "C",
+        "WRIGHT": "X",
+        "VAN POPPEL": "6",
+        "CAPIOT": "4",
+        "HOFSTETTER": "3",
+        "JORGENSON": "X",
+        "TURGIS": "2",
+        "VERONA": "X",
+        "BONNAMOUR": "X",
+        "KONRAD": "X",
+        "WALSCHEID": "5",
+        "DEWULF": "1",
+        "LAFAY": "X",
+        "ROLLAND": "X",
+        "HONORE": "X"
+      },
+      "12": {
+        "POGACAR": "C",
+        "WRIGHT": "X",
+        "VAN POPPEL": "6",
+        "CAPIOT": "4",
+        "HOFSTETTER": "3",
+        "JORGENSON": "X",
+        "TURGIS": "2",
+        "VERONA": "X",
+        "BONNAMOUR": "X",
+        "KONRAD": "X",
+        "WALSCHEID": "5",
+        "DEWULF": "1",
+        "LAFAY": "X",
+        "ROLLAND": "X",
+        "HONORE": "X"
+      },
+      "13": {
+        "POGACAR": "C",
+        "WRIGHT": "X",
+        "VAN POPPEL": "6",
+        "CAPIOT": "4",
+        "HOFSTETTER": "3",
+        "JORGENSON": "X",
+        "TURGIS": "2",
+        "VERONA": "X",
+        "BONNAMOUR": "X",
+        "KONRAD": "X",
+        "WALSCHEID": "5",
+        "DEWULF": "1",
+        "LAFAY": "X",
+        "ROLLAND": "X",
+        "HONORE": "X"
+      },
+      "14": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "5",
+        "CAPIOT": "3",
+        "HOFSTETTER": "2",
+        "JORGENSON": "X",
+        "TURGIS": "1",
+        "VERONA": "X",
+        "BONNAMOUR": "X",
+        "KONRAD": "C",
+        "WALSCHEID": "4",
+        "DEWULF": "X",
+        "LAFAY": "-",
+        "ROLLAND": "X",
+        "HONORE": "X"
+      },
+      "15": {
+        "POGACAR": "X",
+        "WRIGHT": "C",
+        "VAN POPPEL": "X",
+        "CAPIOT": "X",
+        "HOFSTETTER": "X",
+        "JORGENSON": "X",
+        "TURGIS": "X",
+        "VERONA": "5",
+        "BONNAMOUR": "1",
+        "KONRAD": "4",
+        "WALSCHEID": "2",
+        "DEWULF": "X",
+        "LAFAY": "-",
+        "ROLLAND": "3",
+        "HONORE": "X"
+      },
+      "16": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "4",
+        "CAPIOT": "3",
+        "HOFSTETTER": "2",
+        "JORGENSON": "X",
+        "TURGIS": "X",
+        "VERONA": "X",
+        "BONNAMOUR": "X",
+        "KONRAD": "C",
+        "WALSCHEID": "5",
+        "DEWULF": "1",
+        "LAFAY": "-",
+        "ROLLAND": "X",
+        "HONORE": "X"
+      },
+      "17": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "4",
+        "CAPIOT": "3",
+        "HOFSTETTER": "2",
+        "JORGENSON": "X",
+        "TURGIS": "X",
+        "VERONA": "X",
+        "BONNAMOUR": "X",
+        "KONRAD": "C",
+        "WALSCHEID": "5",
+        "DEWULF": "1",
+        "LAFAY": "-",
+        "ROLLAND": "X",
+        "HONORE": "X"
+      },
+      "18": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "4",
+        "CAPIOT": "3",
+        "HOFSTETTER": "2",
+        "JORGENSON": "X",
+        "TURGIS": "X",
+        "VERONA": "C",
+        "BONNAMOUR": "X",
+        "KONRAD": "X",
+        "WALSCHEID": "5",
+        "DEWULF": "1",
+        "LAFAY": "-",
+        "ROLLAND": "X",
+        "HONORE": "X"
+      },
+      "19": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "C",
+        "CAPIOT": "X",
+        "HOFSTETTER": "X",
+        "JORGENSON": "2",
+        "TURGIS": "X",
+        "VERONA": "3",
+        "BONNAMOUR": "X",
+        "KONRAD": "4",
+        "WALSCHEID": "5",
+        "DEWULF": "X",
+        "LAFAY": "-",
+        "ROLLAND": "1",
+        "HONORE": "X"
+      },
+      "20": {
+        "POGACAR": "C",
+        "WRIGHT": "X",
+        "VAN POPPEL": "1",
+        "CAPIOT": "4",
+        "HOFSTETTER": "3",
+        "JORGENSON": "X",
+        "TURGIS": "2",
+        "VERONA": "X",
+        "BONNAMOUR": "X",
+        "KONRAD": "X",
+        "WALSCHEID": "5",
+        "DEWULF": "X",
+        "LAFAY": "-",
+        "ROLLAND": "X",
+        "HONORE": "X"
+      },
+      "21": {
+        "POGACAR": "X",
+        "WRIGHT": "X",
+        "VAN POPPEL": "C",
+        "CAPIOT": "X",
+        "HOFSTETTER": "X",
+        "JORGENSON": "2",
+        "TURGIS": "X",
+        "VERONA": "3",
+        "BONNAMOUR": "X",
+        "KONRAD": "4",
+        "WALSCHEID": "X",
+        "DEWULF": "X",
+        "LAFAY": "-",
+        "ROLLAND": "5",
+        "HONORE": "1"
+      }
+    },
+    "tommi-rino": {
+      "1": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "3",
+        "BARDET": "2",
+        "GANNA": "C",
+        "MOHORIC": "X",
+        "FUGLSANG": "X",
+        "WELLENS": "X",
+        "BAGIOLI": "1",
+        "SOLER": "X",
+        "POLITT": "X",
+        "PASQUALON": "4",
+        "BENOOT": "X",
+        "BJERG": "X",
+        "MORKOV": "5",
+        "SCHULTZ": "6"
+      },
+      "2": {
+        "MARTINEZ": "1",
+        "JAKOBSEN": "C",
+        "BARDET": "2",
+        "GANNA": "X",
+        "MOHORIC": "X",
+        "FUGLSANG": "4",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "5",
+        "POLITT": "X",
+        "PASQUALON": "X",
+        "BENOOT": "X",
+        "BJERG": "3",
+        "MORKOV": "X",
+        "SCHULTZ": "6"
+      },
+      "3": {
+        "MARTINEZ": "1",
+        "JAKOBSEN": "C",
+        "BARDET": "2",
+        "GANNA": "X",
+        "MOHORIC": "X",
+        "FUGLSANG": "4",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "5",
+        "POLITT": "X",
+        "PASQUALON": "X",
+        "BENOOT": "X",
+        "BJERG": "3",
+        "MORKOV": "X",
+        "SCHULTZ": "6"
+      },
+      "4": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "C",
+        "BARDET": "1",
+        "GANNA": "X",
+        "MOHORIC": "X",
+        "FUGLSANG": "2",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "3",
+        "POLITT": "X",
+        "PASQUALON": "X",
+        "BENOOT": "4",
+        "BJERG": "5",
+        "MORKOV": "X",
+        "SCHULTZ": "6"
+      },
+      "5": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "X",
+        "BARDET": "X",
+        "GANNA": "X",
+        "MOHORIC": "C",
+        "FUGLSANG": "X",
+        "WELLENS": "1",
+        "BAGIOLI": "2",
+        "SOLER": "3",
+        "POLITT": "X",
+        "PASQUALON": "X",
+        "BENOOT": "X",
+        "BJERG": "4",
+        "MORKOV": "5",
+        "SCHULTZ": "6"
+      },
+      "6": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "6",
+        "BARDET": "X",
+        "GANNA": "2",
+        "MOHORIC": "X",
+        "FUGLSANG": "X",
+        "WELLENS": "X",
+        "BAGIOLI": "C",
+        "SOLER": "1",
+        "POLITT": "X",
+        "PASQUALON": "X",
+        "BENOOT": "X",
+        "BJERG": "4",
+        "MORKOV": "5",
+        "SCHULTZ": "3"
+      },
+      "7": {
+        "MARTINEZ": "C",
+        "JAKOBSEN": "6",
+        "BARDET": "X",
+        "GANNA": "X",
+        "MOHORIC": "X",
+        "FUGLSANG": "X",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "X",
+        "POLITT": "3",
+        "PASQUALON": "2",
+        "BENOOT": "1",
+        "BJERG": "4",
+        "MORKOV": "5",
+        "SCHULTZ": "X"
+      },
+      "8": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "4",
+        "BARDET": "X",
+        "GANNA": "2",
+        "MOHORIC": "C",
+        "FUGLSANG": "X",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "3",
+        "POLITT": "X",
+        "PASQUALON": "X",
+        "BENOOT": "1",
+        "BJERG": "5",
+        "MORKOV": "6",
+        "SCHULTZ": "X"
+      },
+      "9": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "5",
+        "BARDET": "X",
+        "GANNA": "2",
+        "MOHORIC": "X",
+        "FUGLSANG": "C",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "X",
+        "POLITT": "3",
+        "PASQUALON": "1",
+        "BENOOT": "X",
+        "BJERG": "4",
+        "MORKOV": "6",
+        "SCHULTZ": "X"
+      },
+      "10": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "5",
+        "BARDET": "X",
+        "GANNA": "2",
+        "MOHORIC": "C",
+        "FUGLSANG": "X",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "3",
+        "POLITT": "X",
+        "PASQUALON": "1",
+        "BENOOT": "X",
+        "BJERG": "4",
+        "MORKOV": "6",
+        "SCHULTZ": "X"
+      },
+      "11": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "5",
+        "BARDET": "C",
+        "GANNA": "1",
+        "MOHORIC": "X",
+        "FUGLSANG": "X",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "X",
+        "POLITT": "2",
+        "PASQUALON": "3",
+        "BENOOT": "X",
+        "BJERG": "4",
+        "MORKOV": "6",
+        "SCHULTZ": "X"
+      },
+      "12": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "5",
+        "BARDET": "C",
+        "GANNA": "2",
+        "MOHORIC": "X",
+        "FUGLSANG": "X",
+        "WELLENS": "1",
+        "BAGIOLI": "X",
+        "SOLER": "X",
+        "POLITT": "X",
+        "PASQUALON": "3",
+        "BENOOT": "X",
+        "BJERG": "4",
+        "MORKOV": "6",
+        "SCHULTZ": "X"
+      },
+      "13": {
+        "MARTINEZ": "3",
+        "JAKOBSEN": "X",
+        "BARDET": "X",
+        "GANNA": "X",
+        "MOHORIC": "X",
+        "FUGLSANG": "X",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "6",
+        "POLITT": "C",
+        "PASQUALON": "X",
+        "BENOOT": "2",
+        "BJERG": "4",
+        "MORKOV": "5",
+        "SCHULTZ": "1"
+      },
+      "14": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "5",
+        "BARDET": "X",
+        "GANNA": "2",
+        "MOHORIC": "X",
+        "FUGLSANG": "C",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "3",
+        "POLITT": "X",
+        "PASQUALON": "1",
+        "BENOOT": "X",
+        "BJERG": "4",
+        "MORKOV": "6",
+        "SCHULTZ": "X"
+      },
+      "15": {
+        "MARTINEZ": "1",
+        "JAKOBSEN": "X",
+        "BARDET": "2",
+        "GANNA": "X",
+        "MOHORIC": "X",
+        "FUGLSANG": "4",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "5",
+        "POLITT": "C",
+        "PASQUALON": "X",
+        "BENOOT": "X",
+        "BJERG": "3",
+        "MORKOV": "X",
+        "SCHULTZ": "6"
+      },
+      "16": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "4",
+        "BARDET": "X",
+        "GANNA": "X",
+        "MOHORIC": "X",
+        "FUGLSANG": "-",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "X",
+        "POLITT": "X",
+        "PASQUALON": "2",
+        "BENOOT": "1",
+        "BJERG": "3",
+        "MORKOV": "-",
+        "SCHULTZ": "C"
+      },
+      "17": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "3",
+        "BARDET": "C",
+        "GANNA": "X",
+        "MOHORIC": "X",
+        "FUGLSANG": "-",
+        "WELLENS": "X",
+        "BAGIOLI": "X",
+        "SOLER": "-",
+        "POLITT": "X",
+        "PASQUALON": "1",
+        "BENOOT": "X",
+        "BJERG": "2",
+        "MORKOV": "-",
+        "SCHULTZ": "X"
+      },
+      "18": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "2",
+        "BARDET": "X",
+        "GANNA": "X",
+        "MOHORIC": "X",
+        "FUGLSANG": "-",
+        "WELLENS": "-",
+        "BAGIOLI": "X",
+        "SOLER": "-",
+        "POLITT": "X",
+        "PASQUALON": "1",
+        "BENOOT": "X",
+        "BJERG": "X",
+        "MORKOV": "-",
+        "SCHULTZ": "C"
+      },
+      "19": {
+        "MARTINEZ": "1",
+        "JAKOBSEN": "C",
+        "BARDET": "X",
+        "GANNA": "X",
+        "MOHORIC": "X",
+        "FUGLSANG": "-",
+        "WELLENS": "-",
+        "BAGIOLI": "X",
+        "SOLER": "-",
+        "POLITT": "X",
+        "PASQUALON": "X",
+        "BENOOT": "X",
+        "BJERG": "X",
+        "MORKOV": "-",
+        "SCHULTZ": "2"
+      },
+      "20": {
+        "MARTINEZ": "X",
+        "JAKOBSEN": "2",
+        "BARDET": "X",
+        "GANNA": "C",
+        "MOHORIC": "X",
+        "FUGLSANG": "-",
+        "WELLENS": "-",
+        "BAGIOLI": "X",
+        "SOLER": "-",
+        "POLITT": "X",
+        "PASQUALON": "X",
+        "BENOOT": "X",
+        "BJERG": "X",
+        "MORKOV": "-",
+        "SCHULTZ": "1"
+      },
+      "21": {
+        "MARTINEZ": "1",
+        "JAKOBSEN": "C",
+        "BARDET": "X",
+        "GANNA": "X",
+        "MOHORIC": "X",
+        "FUGLSANG": "-",
+        "WELLENS": "-",
+        "BAGIOLI": "X",
+        "SOLER": "-",
+        "POLITT": "X",
+        "PASQUALON": "X",
+        "BENOOT": "X",
+        "BJERG": "X",
+        "MORKOV": "-",
+        "SCHULTZ": "2"
+      }
+    },
+    "sindaco": {
+      "1": {
+        "VLASOV": "X",
+        "O' CONNOR": "X",
+        "PEDERSEN": "C",
+        "WOODS": "1",
+        "KRISTOFF": "3",
+        "MAJKA": "4",
+        "SENECHAL": "2",
+        "VAN MOER": "X",
+        "GILBERT": "6",
+        "VAN BAARLE": "X",
+        "GESCHKE": "X",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "5",
+        "KRUIJSWIJK": "X"
+      },
+      "2": {
+        "VLASOV": "X",
+        "O' CONNOR": "6",
+        "PEDERSEN": "X",
+        "WOODS": "5",
+        "KRISTOFF": "C",
+        "MAJKA": "4",
+        "SENECHAL": "X",
+        "VAN MOER": "X",
+        "GILBERT": "X",
+        "VAN BAARLE": "X",
+        "GESCHKE": "2",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "1",
+        "KRUIJSWIJK": "3"
+      },
+      "3": {
+        "VLASOV": "X",
+        "O' CONNOR": "6",
+        "PEDERSEN": "X",
+        "WOODS": "5",
+        "KRISTOFF": "C",
+        "MAJKA": "4",
+        "SENECHAL": "X",
+        "VAN MOER": "X",
+        "GILBERT": "X",
+        "VAN BAARLE": "X",
+        "GESCHKE": "2",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "1",
+        "KRUIJSWIJK": "3"
+      },
+      "4": {
+        "VLASOV": "1",
+        "O' CONNOR": "6",
+        "PEDERSEN": "C",
+        "WOODS": "5",
+        "KRISTOFF": "X",
+        "MAJKA": "4",
+        "SENECHAL": "X",
+        "VAN MOER": "X",
+        "GILBERT": "X",
+        "VAN BAARLE": "X",
+        "GESCHKE": "2",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "X",
+        "KRUIJSWIJK": "3"
+      },
+      "5": {
+        "VLASOV": "1",
+        "O' CONNOR": "6",
+        "PEDERSEN": "C",
+        "WOODS": "5",
+        "KRISTOFF": "X",
+        "MAJKA": "4",
+        "SENECHAL": "X",
+        "VAN MOER": "X",
+        "GILBERT": "X",
+        "VAN BAARLE": "X",
+        "GESCHKE": "2",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "X",
+        "KRUIJSWIJK": "3"
+      },
+      "6": {
+        "VLASOV": "X",
+        "O' CONNOR": "X",
+        "PEDERSEN": "X",
+        "WOODS": "C",
+        "KRISTOFF": "2",
+        "MAJKA": "X",
+        "SENECHAL": "X",
+        "VAN MOER": "5",
+        "GILBERT": "X",
+        "VAN BAARLE": "3",
+        "GESCHKE": "4",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "1",
+        "KRUIJSWIJK": "6"
+      },
+      "7": {
+        "VLASOV": "C",
+        "O' CONNOR": "X",
+        "PEDERSEN": "3",
+        "WOODS": "X",
+        "KRISTOFF": "4",
+        "MAJKA": "X",
+        "SENECHAL": "2",
+        "VAN MOER": "X",
+        "GILBERT": "1",
+        "VAN BAARLE": "5",
+        "GESCHKE": "X",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "X",
+        "KRUIJSWIJK": "6"
+      },
+      "8": {
+        "VLASOV": "2",
+        "O' CONNOR": "X",
+        "PEDERSEN": "4",
+        "WOODS": "X",
+        "KRISTOFF": "3",
+        "MAJKA": "5",
+        "SENECHAL": "1",
+        "VAN MOER": "X",
+        "GILBERT": "X",
+        "VAN BAARLE": "6",
+        "GESCHKE": "X",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "C",
+        "KRUIJSWIJK": "X"
+      },
+      "9": {
+        "VLASOV": "X",
+        "O' CONNOR": "X",
+        "PEDERSEN": "2",
+        "WOODS": "X",
+        "KRISTOFF": "6",
+        "MAJKA": "X",
+        "SENECHAL": "5",
+        "VAN MOER": "X",
+        "GILBERT": "4",
+        "VAN BAARLE": "3",
+        "GESCHKE": "C",
+        "HOULE": "1",
+        "SKUJINS": "X",
+        "CLARKE": "X",
+        "KRUIJSWIJK": "X"
+      },
+      "10": {
+        "VLASOV": "X",
+        "O' CONNOR": "X",
+        "PEDERSEN": "2",
+        "WOODS": "C",
+        "KRISTOFF": "6",
+        "MAJKA": "3",
+        "SENECHAL": "5",
+        "VAN MOER": "X",
+        "GILBERT": "4",
+        "VAN BAARLE": "X",
+        "GESCHKE": "X",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "X",
+        "KRUIJSWIJK": "1"
+      },
+      "11": {
+        "VLASOV": "X",
+        "O' CONNOR": "-",
+        "PEDERSEN": "1",
+        "WOODS": "X",
+        "KRISTOFF": "5",
+        "MAJKA": "X",
+        "SENECHAL": "4",
+        "VAN MOER": "X",
+        "GILBERT": "2",
+        "VAN BAARLE": "3",
+        "GESCHKE": "C",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "X",
+        "KRUIJSWIJK": "X"
+      },
+      "12": {
+        "VLASOV": "X",
+        "O' CONNOR": "-",
+        "PEDERSEN": "X",
+        "WOODS": "X",
+        "KRISTOFF": "5",
+        "MAJKA": "X",
+        "SENECHAL": "4",
+        "VAN MOER": "X",
+        "GILBERT": "1",
+        "VAN BAARLE": "3",
+        "GESCHKE": "C",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "2",
+        "KRUIJSWIJK": "X"
+      },
+      "13": {
+        "VLASOV": "2",
+        "O' CONNOR": "-",
+        "PEDERSEN": "C",
+        "WOODS": "4",
+        "KRISTOFF": "X",
+        "MAJKA": "3",
+        "SENECHAL": "X",
+        "VAN MOER": "1",
+        "GILBERT": "X",
+        "VAN BAARLE": "X",
+        "GESCHKE": "X",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "X",
+        "KRUIJSWIJK": "5"
+      },
+      "14": {
+        "VLASOV": "X",
+        "O' CONNOR": "-",
+        "PEDERSEN": "X",
+        "WOODS": "X",
+        "KRISTOFF": "5",
+        "MAJKA": "X",
+        "SENECHAL": "4",
+        "VAN MOER": "X",
+        "GILBERT": "1",
+        "VAN BAARLE": "X",
+        "GESCHKE": "X",
+        "HOULE": "2",
+        "SKUJINS": "X",
+        "CLARKE": "C",
+        "KRUIJSWIJK": "3"
+      },
+      "15": {
+        "VLASOV": "1",
+        "O' CONNOR": "-",
+        "PEDERSEN": "X",
+        "WOODS": "4",
+        "KRISTOFF": "C",
+        "MAJKA": "3",
+        "SENECHAL": "X",
+        "VAN MOER": "X",
+        "GILBERT": "X",
+        "VAN BAARLE": "X",
+        "GESCHKE": "X",
+        "HOULE": "X",
+        "SKUJINS": "5",
+        "CLARKE": "X",
+        "KRUIJSWIJK": "2"
+      },
+      "16": {
+        "VLASOV": "X",
+        "O' CONNOR": "-",
+        "PEDERSEN": "X",
+        "WOODS": "2",
+        "KRISTOFF": "X",
+        "MAJKA": "1",
+        "SENECHAL": "X",
+        "VAN MOER": "X",
+        "GILBERT": "X",
+        "VAN BAARLE": "X",
+        "GESCHKE": "C",
+        "HOULE": "X",
+        "SKUJINS": "3",
+        "CLARKE": "-",
+        "KRUIJSWIJK": "-"
+      },
+      "17": {
+        "VLASOV": "X",
+        "O' CONNOR": "-",
+        "PEDERSEN": "1",
+        "WOODS": "X",
+        "KRISTOFF": "3",
+        "MAJKA": "X",
+        "SENECHAL": "2",
+        "VAN MOER": "X",
+        "GILBERT": "X",
+        "VAN BAARLE": "X",
+        "GESCHKE": "C",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "-",
+        "KRUIJSWIJK": "-"
+      },
+      "18": {
+        "VLASOV": "C",
+        "O' CONNOR": "-",
+        "PEDERSEN": "1",
+        "WOODS": "X",
+        "KRISTOFF": "3",
+        "MAJKA": "X",
+        "SENECHAL": "2",
+        "VAN MOER": "X",
+        "GILBERT": "X",
+        "VAN BAARLE": "X",
+        "GESCHKE": "X",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "-",
+        "KRUIJSWIJK": "-"
+      },
+      "19": {
+        "VLASOV": "1",
+        "O' CONNOR": "-",
+        "PEDERSEN": "C",
+        "WOODS": "3",
+        "KRISTOFF": "X",
+        "MAJKA": "2",
+        "SENECHAL": "X",
+        "VAN MOER": "X",
+        "GILBERT": "X",
+        "VAN BAARLE": "X",
+        "GESCHKE": "X",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "-",
+        "KRUIJSWIJK": "-"
+      },
+      "20": {
+        "VLASOV": "C",
+        "O' CONNOR": "-",
+        "PEDERSEN": "X",
+        "WOODS": "3",
+        "KRISTOFF": "2",
+        "MAJKA": "X",
+        "SENECHAL": "X",
+        "VAN MOER": "X",
+        "GILBERT": "1",
+        "VAN BAARLE": "X",
+        "GESCHKE": "X",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "-",
+        "KRUIJSWIJK": "-"
+      },
+      "21": {
+        "VLASOV": "X",
+        "O' CONNOR": "-",
+        "PEDERSEN": "X",
+        "WOODS": "1",
+        "KRISTOFF": "X",
+        "MAJKA": "2",
+        "SENECHAL": "C",
+        "VAN MOER": "X",
+        "GILBERT": "X",
+        "VAN BAARLE": "X",
+        "GESCHKE": "3",
+        "HOULE": "X",
+        "SKUJINS": "X",
+        "CLARKE": "-",
+        "KRUIJSWIJK": "-"
+      }
+    },
+    "tom-pidspeck": {
+      "1": {
+        "VINGEGAARD": "X",
+        "EWAN": "6",
+        "URAN": "X",
+        "MATTHEWS": "X",
+        "KAMNA": "C",
+        "STUYVEN": "X",
+        "MEINTJES": "X",
+        "CICCONE": "5",
+        "VAN DER HOORN": "2",
+        "GENIETS": "X",
+        "BOUCHARD": "3",
+        "DILLIER": "X",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "4",
+        "ZIMMERMANN": "1"
+      },
+      "2": {
+        "VINGEGAARD": "2",
+        "EWAN": "C",
+        "URAN": "3",
+        "MATTHEWS": "X",
+        "KAMNA": "1",
+        "STUYVEN": "X",
+        "MEINTJES": "4",
+        "CICCONE": "5",
+        "VAN DER HOORN": "X",
+        "GENIETS": "X",
+        "BOUCHARD": "X",
+        "DILLIER": "X",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "2",
+        "ZIMMERMANN": "X"
+      },
+      "3": {
+        "VINGEGAARD": "2",
+        "EWAN": "C",
+        "URAN": "3",
+        "MATTHEWS": "X",
+        "KAMNA": "1",
+        "STUYVEN": "X",
+        "MEINTJES": "4",
+        "CICCONE": "5",
+        "VAN DER HOORN": "X",
+        "GENIETS": "X",
+        "BOUCHARD": "X",
+        "DILLIER": "X",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "2",
+        "ZIMMERMANN": "X"
+      },
+      "4": {
+        "VINGEGAARD": "2",
+        "EWAN": "C",
+        "URAN": "4",
+        "MATTHEWS": "X",
+        "KAMNA": "1",
+        "STUYVEN": "X",
+        "MEINTJES": "5",
+        "CICCONE": "6",
+        "VAN DER HOORN": "X",
+        "GENIETS": "X",
+        "BOUCHARD": "X",
+        "DILLIER": "X",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "3",
+        "ZIMMERMANN": "X"
+      },
+      "5": {
+        "VINGEGAARD": "X",
+        "EWAN": "X",
+        "URAN": "4",
+        "MATTHEWS": "X",
+        "KAMNA": "X",
+        "STUYVEN": "X",
+        "MEINTJES": "5",
+        "CICCONE": "6",
+        "VAN DER HOORN": "X",
+        "GENIETS": "X",
+        "BOUCHARD": "2",
+        "DILLIER": "X",
+        "LAPORTE": "C",
+        "PARET-PEINTRE": "3",
+        "ZIMMERMANN": "1"
+      },
+      "6": {
+        "VINGEGAARD": "2",
+        "EWAN": "X",
+        "URAN": "4",
+        "MATTHEWS": "C",
+        "KAMNA": "X",
+        "STUYVEN": "X",
+        "MEINTJES": "5",
+        "CICCONE": "6",
+        "VAN DER HOORN": "X",
+        "GENIETS": "X",
+        "BOUCHARD": "1",
+        "DILLIER": "X",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "3",
+        "ZIMMERMANN": "X"
+      },
+      "7": {
+        "VINGEGAARD": "C",
+        "EWAN": "1",
+        "URAN": "X",
+        "MATTHEWS": "6",
+        "KAMNA": "X",
+        "STUYVEN": "5",
+        "MEINTJES": "X",
+        "CICCONE": "X",
+        "VAN DER HOORN": "4",
+        "GENIETS": "2",
+        "BOUCHARD": "X",
+        "DILLIER": "3",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "X",
+        "ZIMMERMANN": "X"
+      },
+      "8": {
+        "VINGEGAARD": "X",
+        "EWAN": "5",
+        "URAN": "2",
+        "MATTHEWS": "C",
+        "KAMNA": "X",
+        "STUYVEN": "1",
+        "MEINTJES": "3",
+        "CICCONE": "4",
+        "VAN DER HOORN": "X",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "X",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "X",
+        "ZIMMERMANN": "X"
+      },
+      "9": {
+        "VINGEGAARD": "X",
+        "EWAN": "5",
+        "URAN": "X",
+        "MATTHEWS": "4",
+        "KAMNA": "C",
+        "STUYVEN": "3",
+        "MEINTJES": "X",
+        "CICCONE": "X",
+        "VAN DER HOORN": "1",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "X",
+        "LAPORTE": "2",
+        "PARET-PEINTRE": "X",
+        "ZIMMERMANN": "X"
+      },
+      "10": {
+        "VINGEGAARD": "X",
+        "EWAN": "5",
+        "URAN": "C",
+        "MATTHEWS": "4",
+        "KAMNA": "X",
+        "STUYVEN": "3",
+        "MEINTJES": "X",
+        "CICCONE": "X",
+        "VAN DER HOORN": "2",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "1",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "X",
+        "ZIMMERMANN": "X"
+      },
+      "11": {
+        "VINGEGAARD": "C",
+        "EWAN": "5",
+        "URAN": "X",
+        "MATTHEWS": "4",
+        "KAMNA": "X",
+        "STUYVEN": "3",
+        "MEINTJES": "X",
+        "CICCONE": "X",
+        "VAN DER HOORN": "2",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "1",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "X",
+        "ZIMMERMANN": "X"
+      },
+      "12": {
+        "VINGEGAARD": "C",
+        "EWAN": "5",
+        "URAN": "X",
+        "MATTHEWS": "4",
+        "KAMNA": "X",
+        "STUYVEN": "3",
+        "MEINTJES": "X",
+        "CICCONE": "X",
+        "VAN DER HOORN": "2",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "1",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "X",
+        "ZIMMERMANN": "X"
+      },
+      "13": {
+        "VINGEGAARD": "X",
+        "EWAN": "X",
+        "URAN": "5",
+        "MATTHEWS": "C",
+        "KAMNA": "X",
+        "STUYVEN": "X",
+        "MEINTJES": "X",
+        "CICCONE": "X",
+        "VAN DER HOORN": "X",
+        "GENIETS": "1",
+        "BOUCHARD": "-",
+        "DILLIER": "2",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "4",
+        "ZIMMERMANN": "3"
+      },
+      "14": {
+        "VINGEGAARD": "X",
+        "EWAN": "5",
+        "URAN": "X",
+        "MATTHEWS": "4",
+        "KAMNA": "C",
+        "STUYVEN": "3",
+        "MEINTJES": "X",
+        "CICCONE": "X",
+        "VAN DER HOORN": "2",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "1",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "X",
+        "ZIMMERMANN": "X"
+      },
+      "15": {
+        "VINGEGAARD": "X",
+        "EWAN": "X",
+        "URAN": "5",
+        "MATTHEWS": "C",
+        "KAMNA": "X",
+        "STUYVEN": "X",
+        "MEINTJES": "4",
+        "CICCONE": "2",
+        "VAN DER HOORN": "X",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "X",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "3",
+        "ZIMMERMANN": "1"
+      },
+      "16": {
+        "VINGEGAARD": "X",
+        "EWAN": "4",
+        "URAN": "C",
+        "MATTHEWS": "X",
+        "KAMNA": "X",
+        "STUYVEN": "2",
+        "MEINTJES": "X",
+        "CICCONE": "X",
+        "VAN DER HOORN": "3",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "1",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "X",
+        "ZIMMERMANN": "X"
+      },
+      "17": {
+        "VINGEGAARD": "C",
+        "EWAN": "4",
+        "URAN": "X",
+        "MATTHEWS": "X",
+        "KAMNA": "X",
+        "STUYVEN": "2",
+        "MEINTJES": "X",
+        "CICCONE": "X",
+        "VAN DER HOORN": "3",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "1",
+        "LAPORTE": "X",
+        "ZIMMERMANN": "X"
+      },
+      "18": {
+        "VINGEGAARD": "C",
+        "EWAN": "4",
+        "URAN": "X",
+        "MATTHEWS": "X",
+        "KAMNA": "X",
+        "STUYVEN": "2",
+        "MEINTJES": "X",
+        "CICCONE": "X",
+        "VAN DER HOORN": "3",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "1",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "-",
+        "ZIMMERMANN": "X"
+      },
+      "19": {
+        "VINGEGAARD": "X",
+        "EWAN": "C",
+        "URAN": "3",
+        "MATTHEWS": "X",
+        "KAMNA": "-",
+        "STUYVEN": "X",
+        "MEINTJES": "1",
+        "CICCONE": "2",
+        "VAN DER HOORN": "X",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "X",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "-",
+        "ZIMMERMANN": "X"
+      },
+      "20": {
+        "VINGEGAARD": "X",
+        "EWAN": "3",
+        "URAN": "X",
+        "MATTHEWS": "X",
+        "KAMNA": "-",
+        "STUYVEN": "X",
+        "MEINTJES": "X",
+        "CICCONE": "2",
+        "VAN DER HOORN": "X",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "C",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "-",
+        "ZIMMERMANN": "1"
+      },
+      "21": {
+        "VINGEGAARD": "X",
+        "EWAN": "C",
+        "URAN": "3",
+        "MATTHEWS": "X",
+        "KAMNA": "-",
+        "STUYVEN": "X",
+        "MEINTJES": "1",
+        "CICCONE": "2",
+        "VAN DER HOORN": "X",
+        "GENIETS": "X",
+        "BOUCHARD": "-",
+        "DILLIER": "X",
+        "LAPORTE": "X",
+        "PARET-PEINTRE": "-",
+        "ZIMMERMANN": "X"
+      }
+    },
+    "pitomi": {
+      "1": {
+        "VAN AERT": "C",
+        "YATES": "X",
+        "CARUSO": "X",
+        "KRON": "X",
+        "PIDCOCK": "2",
+        "STORER": "3",
+        "MCNULTY": "X",
+        "GUERREIRO": "1",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "4",
+        "BURGAUDEAU": "5",
+        "JUNGELS": "X",
+        "MOZZATO": "6",
+        "I. IZAGIRRE": "X"
+      },
+      "2": {
+        "VAN AERT": "X",
+        "YATES": "X",
+        "CARUSO": "X",
+        "KRON": "1",
+        "PIDCOCK": "X",
+        "STORER": "5",
+        "MCNULTY": "X",
+        "GUERREIRO": "2",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "4",
+        "BURGAUDEAU": "6",
+        "JUNGELS": "X",
+        "MOZZATO": "C",
+        "I. IZAGIRRE": "3"
+      },
+      "3": {
+        "VAN AERT": "X",
+        "YATES": "X",
+        "CARUSO": "X",
+        "KRON": "1",
+        "PIDCOCK": "X",
+        "STORER": "5",
+        "MCNULTY": "X",
+        "GUERREIRO": "2",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "4",
+        "BURGAUDEAU": "6",
+        "JUNGELS": "X",
+        "MOZZATO": "C",
+        "I. IZAGIRRE": "3"
+      },
+      "4": {
+        "VAN AERT": "C",
+        "YATES": "X",
+        "CARUSO": "1",
+        "KRON": "X",
+        "PIDCOCK": "X",
+        "STORER": "5",
+        "MCNULTY": "2",
+        "GUERREIRO": "4",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "3",
+        "BURGAUDEAU": "X",
+        "JUNGELS": "X",
+        "MOZZATO": "X",
+        "I. IZAGIRRE": "6"
+      },
+      "5": {
+        "VAN AERT": "X",
+        "YATES": "X",
+        "CARUSO": "2",
+        "KRON": "X",
+        "PIDCOCK": "X",
+        "STORER": "6",
+        "MCNULTY": "1",
+        "GUERREIRO": "3",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "5",
+        "BURGAUDEAU": "X",
+        "JUNGELS": "X",
+        "MOZZATO": "C",
+        "I. IZAGIRRE": "4"
+      },
+      "6": {
+        "VAN AERT": "X",
+        "YATES": "X",
+        "CARUSO": "3",
+        "KRON": "X",
+        "PIDCOCK": "C",
+        "STORER": "5",
+        "MCNULTY": "2",
+        "GUERREIRO": "X",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "4",
+        "BURGAUDEAU": "X",
+        "JUNGELS": "6",
+        "MOZZATO": "1",
+        "I. IZAGIRRE": "X"
+      },
+      "7": {
+        "VAN AERT": "X",
+        "YATES": "C",
+        "CARUSO": "X",
+        "KRON": "X",
+        "PIDCOCK": "2",
+        "STORER": "1",
+        "MCNULTY": "X",
+        "GUERREIRO": "X",
+        "GROSSSCHARTNER": "5",
+        "SCHACHMANN": "3",
+        "KUSS": "X",
+        "BURGAUDEAU": "4",
+        "JUNGELS": "X",
+        "MOZZATO": "6",
+        "I. IZAGIRRE": "X"
+      },
+      "8": {
+        "VAN AERT": "X",
+        "YATES": "1",
+        "CARUSO": "3",
+        "KRON": "C",
+        "PIDCOCK": "X",
+        "STORER": "X",
+        "MCNULTY": "6",
+        "GUERREIRO": "X",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "4",
+        "BURGAUDEAU": "2",
+        "JUNGELS": "X",
+        "MOZZATO": "5",
+        "I. IZAGIRRE": "X"
+      },
+      "9": {
+        "VAN AERT": "X",
+        "YATES": "X",
+        "CARUSO": "3",
+        "KRON": "1",
+        "PIDCOCK": "2",
+        "STORER": "X",
+        "MCNULTY": "4",
+        "GUERREIRO": "X",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "5",
+        "BURGAUDEAU": "X",
+        "JUNGELS": "C",
+        "MOZZATO": "6",
+        "I. IZAGIRRE": "X"
+      },
+      "10": {
+        "VAN AERT": "X",
+        "YATES": "1",
+        "CARUSO": "2",
+        "KRON": "C",
+        "PIDCOCK": "X",
+        "STORER": "X",
+        "MCNULTY": "3",
+        "GUERREIRO": "-",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "4",
+        "BURGAUDEAU": "X",
+        "JUNGELS": "X",
+        "MOZZATO": "5",
+        "I. IZAGIRRE": "X"
+      },
+      "11": {
+        "VAN AERT": "X",
+        "YATES": "C",
+        "CARUSO": "X",
+        "KRON": "2",
+        "PIDCOCK": "X",
+        "STORER": "X",
+        "MCNULTY": "1",
+        "GUERREIRO": "-",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "X",
+        "BURGAUDEAU": "4",
+        "JUNGELS": "X",
+        "MOZZATO": "5",
+        "I. IZAGIRRE": "3"
+      },
+      "12": {
+        "VAN AERT": "X",
+        "YATES": "X",
+        "CARUSO": "X",
+        "KRON": "4",
+        "PIDCOCK": "X",
+        "STORER": "X",
+        "MCNULTY": "1",
+        "GUERREIRO": "-",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "2",
+        "KUSS": "X",
+        "BURGAUDEAU": "3",
+        "JUNGELS": "C",
+        "MOZZATO": "5",
+        "I. IZAGIRRE": "X"
+      },
+      "13": {
+        "VAN AERT": "X",
+        "YATES": "1",
+        "CARUSO": "2",
+        "KRON": "X",
+        "PIDCOCK": "X",
+        "STORER": "X",
+        "MCNULTY": "3",
+        "GUERREIRO": "-",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "4",
+        "BURGAUDEAU": "X",
+        "JUNGELS": "X",
+        "MOZZATO": "C",
+        "I. IZAGIRRE": "5"
+      },
+      "14": {
+        "VAN AERT": "X",
+        "YATES": "X",
+        "CARUSO": "X",
+        "KRON": "X",
+        "PIDCOCK": "2",
+        "STORER": "X",
+        "MCNULTY": "3",
+        "GUERREIRO": "-",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "C",
+        "KUSS": "4",
+        "BURGAUDEAU": "X",
+        "JUNGELS": "X",
+        "MOZZATO": "5",
+        "I. IZAGIRRE": "1"
+      },
+      "15": {
+        "VAN AERT": "X",
+        "YATES": "5",
+        "CARUSO": "X",
+        "KRON": "X",
+        "PIDCOCK": "1",
+        "STORER": "3",
+        "MCNULTY": "2",
+        "GUERREIRO": "-",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "4",
+        "BURGAUDEAU": "X",
+        "JUNGELS": "X",
+        "MOZZATO": "C",
+        "I. IZAGIRRE": "X"
+      },
+      "16": {
+        "VAN AERT": "X",
+        "YATES": "X",
+        "CARUSO": "X",
+        "KRON": "X",
+        "PIDCOCK": "X",
+        "STORER": "X",
+        "MCNULTY": "3",
+        "GUERREIRO": "-",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "1",
+        "BURGAUDEAU": "4",
+        "JUNGELS": "C",
+        "MOZZATO": "5",
+        "I. IZAGIRRE": "2"
+      },
+      "17": {
+        "VAN AERT": "X",
+        "YATES": "X",
+        "CARUSO": "X",
+        "KRON": "4",
+        "PIDCOCK": "X",
+        "STORER": "X",
+        "MCNULTY": "X",
+        "GUERREIRO": "-",
+        "GROSSSCHARTNER": "2",
+        "SCHACHMANN": "X",
+        "KUSS": "X",
+        "BURGAUDEAU": "3",
+        "JUNGELS": "C",
+        "MOZZATO": "5",
+        "I. IZAGIRRE": "1"
+      },
+      "18": {
+        "VAN AERT": "X",
+        "YATES": "X",
+        "CARUSO": "-",
+        "KRON": "X",
+        "PIDCOCK": "X",
+        "STORER": "X",
+        "MCNULTY": "X",
+        "GUERREIRO": "-",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "1",
+        "KUSS": "C",
+        "BURGAUDEAU": "2",
+        "JUNGELS": "X",
+        "MOZZATO": "4",
+        "I. IZAGIRRE": "3"
+      },
+      "19": {
+        "VAN AERT": "C",
+        "YATES": "X",
+        "CARUSO": "-",
+        "KRON": "X",
+        "PIDCOCK": "X",
+        "STORER": "5",
+        "MCNULTY": "3",
+        "GUERREIRO": "-",
+        "GROSSSCHARTNER": "1",
+        "SCHACHMANN": "X",
+        "KUSS": "2",
+        "BURGAUDEAU": "X",
+        "JUNGELS": "X",
+        "MOZZATO": "X",
+        "I. IZAGIRRE": "X"
+      },
+      "20": {
+        "VAN AERT": "C",
+        "YATES": "X",
+        "CARUSO": "-",
+        "KRON": "2",
+        "PIDCOCK": "X",
+        "STORER": "4",
+        "MCNULTY": "X",
+        "GUERREIRO": "-",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "X",
+        "BURGAUDEAU": "1",
+        "JUNGELS": "X",
+        "MOZZATO": "3",
+        "I. IZAGIRRE": "X"
+      },
+      "21": {
+        "VAN AERT": "C",
+        "YATES": "1",
+        "CARUSO": "-",
+        "KRON": "X",
+        "PIDCOCK": "X",
+        "STORER": "2",
+        "MCNULTY": "3",
+        "GUERREIRO": "-",
+        "GROSSSCHARTNER": "X",
+        "SCHACHMANN": "X",
+        "KUSS": "4",
+        "BURGAUDEAU": "X",
+        "JUNGELS": "X",
+        "MOZZATO": "X",
+        "I. IZAGIRRE": "X"
+      }
+    },
+    "cianfa": {
+      "1": {
+        "VAN DER POEL": "X",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "2",
+        "POWLESS": "X",
+        "BARGUIL": "3",
+        "LUTSENKO": "X",
+        "CATTANEO": "C",
+        "COSNEFROY": "1",
+        "TEUNS": "5",
+        "MOSCON": "X",
+        "LATOUR": "6",
+        "TRATNIK": "X",
+        "FROOME": "X",
+        "VERMAERKE": "4"
+      },
+      "2": {
+        "VAN DER POEL": "X",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "C",
+        "POWLESS": "X",
+        "BARGUIL": "6",
+        "LUTSENKO": "1",
+        "CATTANEO": "5",
+        "COSNEFROY": "X",
+        "TEUNS": "X",
+        "MOSCON": "X",
+        "LATOUR": "4",
+        "TRATNIK": "X",
+        "FROOME": "2",
+        "VERMAERKE": "3"
+      },
+      "3": {
+        "VAN DER POEL": "X",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "C",
+        "POWLESS": "X",
+        "BARGUIL": "3",
+        "LUTSENKO": "1",
+        "CATTANEO": "2",
+        "COSNEFROY": "X",
+        "TEUNS": "X",
+        "MOSCON": "X",
+        "LATOUR": "4",
+        "TRATNIK": "X",
+        "FROOME": "5",
+        "VERMAERKE": "6"
+      },
+      "4": {
+        "VAN DER POEL": "X",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "C",
+        "POWLESS": "X",
+        "BARGUIL": "3",
+        "LUTSENKO": "2",
+        "CATTANEO": "1",
+        "COSNEFROY": "X",
+        "TEUNS": "X",
+        "MOSCON": "X",
+        "LATOUR": "4",
+        "TRATNIK": "X",
+        "FROOME": "5",
+        "VERMAERKE": "6"
+      },
+      "5": {
+        "VAN DER POEL": "C",
+        "GAUDU": "1",
+        "G. THOMAS": "X",
+        "SAGAN": "X",
+        "POWLESS": "2",
+        "BARGUIL": "3",
+        "LUTSENKO": "X",
+        "CATTANEO": "X",
+        "COSNEFROY": "X",
+        "TEUNS": "X",
+        "MOSCON": "X",
+        "LATOUR": "4",
+        "TRATNIK": "X",
+        "FROOME": "5",
+        "VERMAERKE": "6"
+      },
+      "6": {
+        "VAN DER POEL": "X",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "X",
+        "POWLESS": "X",
+        "BARGUIL": "X",
+        "LUTSENKO": "X",
+        "CATTANEO": "1",
+        "COSNEFROY": "X",
+        "TEUNS": "C",
+        "MOSCON": "4",
+        "LATOUR": "2",
+        "TRATNIK": "3",
+        "FROOME": "5",
+        "VERMAERKE": "6"
+      },
+      "7": {
+        "VAN DER POEL": "5",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "6",
+        "POWLESS": "X",
+        "BARGUIL": "X",
+        "LUTSENKO": "X",
+        "CATTANEO": "X",
+        "COSNEFROY": "2",
+        "TEUNS": "C",
+        "MOSCON": "4",
+        "LATOUR": "X",
+        "TRATNIK": "X",
+        "FROOME": "1",
+        "VERMAERKE": "3"
+      },
+      "8": {
+        "VAN DER POEL": "X",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "1",
+        "POWLESS": "X",
+        "BARGUIL": "X",
+        "LUTSENKO": "X",
+        "CATTANEO": "3",
+        "COSNEFROY": "C",
+        "TEUNS": "X",
+        "MOSCON": "4",
+        "LATOUR": "X",
+        "TRATNIK": "2",
+        "FROOME": "6",
+        "VERMAERKE": "5"
+      },
+      "9": {
+        "VAN DER POEL": "1",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "X",
+        "POWLESS": "X",
+        "BARGUIL": "X",
+        "LUTSENKO": "X",
+        "CATTANEO": "2",
+        "COSNEFROY": "X",
+        "TEUNS": "X",
+        "MOSCON": "-",
+        "LATOUR": "C",
+        "TRATNIK": "3",
+        "FROOME": "4",
+        "VERMAERKE": "-"
+      },
+      "10": {
+        "VAN DER POEL": "4",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "3",
+        "POWLESS": "X",
+        "BARGUIL": "C",
+        "LUTSENKO": "X",
+        "CATTANEO": "X",
+        "COSNEFROY": "1",
+        "TEUNS": "X",
+        "MOSCON": "-",
+        "LATOUR": "X",
+        "TRATNIK": "2",
+        "FROOME": "X",
+        "VERMAERKE": "-"
+      },
+      "11": {
+        "VAN DER POEL": "1",
+        "GAUDU": "C",
+        "G. THOMAS": "X",
+        "SAGAN": "3",
+        "POWLESS": "X",
+        "BARGUIL": "X",
+        "LUTSENKO": "X",
+        "CATTANEO": "X",
+        "COSNEFROY": "2",
+        "TEUNS": "X",
+        "MOSCON": "-",
+        "LATOUR": "X",
+        "TRATNIK": "4",
+        "FROOME": "X",
+        "VERMAERKE": "-"
+      },
+      "12": {
+        "VAN DER POEL": "-",
+        "GAUDU": "X",
+        "G. THOMAS": "C",
+        "SAGAN": "3",
+        "POWLESS": "X",
+        "BARGUIL": "X",
+        "LUTSENKO": "X",
+        "CATTANEO": "X",
+        "COSNEFROY": "X",
+        "TEUNS": "X",
+        "MOSCON": "-",
+        "LATOUR": "X",
+        "TRATNIK": "2",
+        "FROOME": "1",
+        "VERMAERKE": "-"
+      },
+      "13": {
+        "VAN DER POEL": "-",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "X",
+        "POWLESS": "X",
+        "BARGUIL": "-",
+        "LUTSENKO": "1",
+        "CATTANEO": "X",
+        "COSNEFROY": "C",
+        "TEUNS": "X",
+        "MOSCON": "-",
+        "LATOUR": "X",
+        "TRATNIK": "X",
+        "FROOME": "2",
+        "VERMAERKE": "-"
+      },
+      "14": {
+        "VAN DER POEL": "-",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "X",
+        "POWLESS": "X",
+        "BARGUIL": "-",
+        "LUTSENKO": "1",
+        "CATTANEO": "X",
+        "COSNEFROY": "X",
+        "TEUNS": "C",
+        "MOSCON": "-",
+        "LATOUR": "X",
+        "TRATNIK": "X",
+        "FROOME": "2",
+        "VERMAERKE": "-"
+      },
+      "15": {
+        "VAN DER POEL": "-",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "X",
+        "POWLESS": "X",
+        "BARGUIL": "-",
+        "LUTSENKO": "1",
+        "CATTANEO": "X",
+        "COSNEFROY": "C",
+        "TEUNS": "X",
+        "MOSCON": "-",
+        "LATOUR": "X",
+        "TRATNIK": "X",
+        "FROOME": "2",
+        "VERMAERKE": "-"
+      },
+      "16": {
+        "VAN DER POEL": "-",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "2",
+        "POWLESS": "C",
+        "BARGUIL": "-",
+        "LUTSENKO": "X",
+        "CATTANEO": "X",
+        "COSNEFROY": "X",
+        "TEUNS": "X",
+        "MOSCON": "-",
+        "LATOUR": "X",
+        "TRATNIK": "1",
+        "FROOME": "X",
+        "VERMAERKE": "-"
+      },
+      "17": {
+        "VAN DER POEL": "-",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "2",
+        "POWLESS": "X",
+        "BARGUIL": "-",
+        "LUTSENKO": "X",
+        "CATTANEO": "X",
+        "COSNEFROY": "X",
+        "TEUNS": "X",
+        "MOSCON": "-",
+        "LATOUR": "C",
+        "TRATNIK": "1",
+        "FROOME": "X",
+        "VERMAERKE": "-"
+      },
+      "18": {
+        "VAN DER POEL": "-",
+        "GAUDU": "X",
+        "G. THOMAS": "C",
+        "SAGAN": "2",
+        "POWLESS": "X",
+        "BARGUIL": "-",
+        "LUTSENKO": "X",
+        "CATTANEO": "X",
+        "COSNEFROY": "X",
+        "TEUNS": "X",
+        "MOSCON": "-",
+        "LATOUR": "X",
+        "TRATNIK": "1",
+        "FROOME": "X",
+        "VERMAERKE": "-"
+      },
+      "19": {
+        "VAN DER POEL": "-",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "C",
+        "POWLESS": "X",
+        "BARGUIL": "-",
+        "LUTSENKO": "1",
+        "CATTANEO": "X",
+        "COSNEFROY": "X",
+        "TEUNS": "X",
+        "MOSCON": "-",
+        "LATOUR": "X",
+        "TRATNIK": "X",
+        "FROOME": "-",
+        "VERMAERKE": "-"
+      },
+      "20": {
+        "VAN DER POEL": "-",
+        "GAUDU": "X",
+        "G. THOMAS": "C",
+        "SAGAN": "1",
+        "POWLESS": "X",
+        "BARGUIL": "-",
+        "LUTSENKO": "X",
+        "CATTANEO": "X",
+        "COSNEFROY": "X",
+        "TEUNS": "X",
+        "MOSCON": "-",
+        "LATOUR": "X",
+        "TRATNIK": "X",
+        "FROOME": "-",
+        "VERMAERKE": "-"
+      },
+      "21": {
+        "VAN DER POEL": "-",
+        "GAUDU": "X",
+        "G. THOMAS": "X",
+        "SAGAN": "C",
+        "POWLESS": "X",
+        "BARGUIL": "-",
+        "LUTSENKO": "1",
+        "CATTANEO": "X",
+        "COSNEFROY": "X",
+        "TEUNS": "X",
+        "MOSCON": "-",
+        "LATOUR": "X",
+        "TRATNIK": "X",
+        "FROOME": "-",
+        "VERMAERKE": "-"
+      }
+    },
+    "fedavide": {
+      "1": {
+        "MAS": "2",
+        "PINOT": "3",
+        "HAIG": "1",
+        "GROENEWEGEN": "X",
+        "KUNG": "C",
+        "QUINTANA": "X",
+        "LOUVEL": "X",
+        "DAINESE": "X",
+        "ASGREEN": "6",
+        "SIMMONS": "5",
+        "MARTIN": "X",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "X",
+        "LEKNESSUND": "4"
+      },
+      "2": {
+        "MAS": "X",
+        "PINOT": "6",
+        "HAIG": "1",
+        "GROENEWEGEN": "C",
+        "KUNG": "X",
+        "QUINTANA": "5",
+        "LOUVEL": "X",
+        "DAINESE": "X",
+        "ASGREEN": "X",
+        "SIMMONS": "2",
+        "MARTIN": "4",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "X",
+        "LEKNESSUND": "3"
+      },
+      "3": {
+        "MAS": "X",
+        "PINOT": "6",
+        "HAIG": "1",
+        "GROENEWEGEN": "C",
+        "KUNG": "X",
+        "QUINTANA": "5",
+        "LOUVEL": "X",
+        "DAINESE": "X",
+        "ASGREEN": "X",
+        "SIMMONS": "2",
+        "MARTIN": "4",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "X",
+        "LEKNESSUND": "3"
+      },
+      "4": {
+        "MAS": "X",
+        "PINOT": "3",
+        "HAIG": "2",
+        "GROENEWEGEN": "X",
+        "KUNG": "X",
+        "QUINTANA": "5",
+        "LOUVEL": "X",
+        "DAINESE": "C",
+        "ASGREEN": "X",
+        "SIMMONS": "1",
+        "MARTIN": "4",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "X",
+        "LEKNESSUND": "6"
+      },
+      "5": {
+        "MAS": "X",
+        "PINOT": "X",
+        "HAIG": "1",
+        "GROENEWEGEN": "2",
+        "KUNG": "X",
+        "QUINTANA": "3",
+        "LOUVEL": "X",
+        "DAINESE": "4",
+        "ASGREEN": "C",
+        "SIMMONS": "X",
+        "MARTIN": "5",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "6",
+        "LEKNESSUND": "X"
+      },
+      "6": {
+        "MAS": "X",
+        "PINOT": "X",
+        "HAIG": "-",
+        "GROENEWEGEN": "5",
+        "KUNG": "X",
+        "QUINTANA": "X",
+        "LOUVEL": "X",
+        "DAINESE": "4",
+        "ASGREEN": "X",
+        "SIMMONS": "C",
+        "MARTIN": "1",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "3",
+        "MEZGEC": "2",
+        "LEKNESSUND": "X"
+      },
+      "7": {
+        "MAS": "X",
+        "PINOT": "C",
+        "HAIG": "-",
+        "GROENEWEGEN": "5",
+        "KUNG": "X",
+        "QUINTANA": "X",
+        "LOUVEL": "X",
+        "DAINESE": "4",
+        "ASGREEN": "2",
+        "SIMMONS": "X",
+        "MARTIN": "X",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "1",
+        "MEZGEC": "3",
+        "LEKNESSUND": "X"
+      },
+      "8": {
+        "MAS": "X",
+        "PINOT": "1",
+        "HAIG": "-",
+        "GROENEWEGEN": "3",
+        "KUNG": "X",
+        "QUINTANA": "X",
+        "LOUVEL": "X",
+        "DAINESE": "4",
+        "ASGREEN": "X",
+        "SIMMONS": "C",
+        "MARTIN": "2",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "5",
+        "LEKNESSUND": "X"
+      },
+      "9": {
+        "MAS": "X",
+        "PINOT": "C",
+        "HAIG": "-",
+        "GROENEWEGEN": "5",
+        "KUNG": "X",
+        "QUINTANA": "X",
+        "LOUVEL": "X",
+        "DAINESE": "4",
+        "ASGREEN": "1",
+        "SIMMONS": "X",
+        "MARTIN": "X",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "2",
+        "MEZGEC": "3",
+        "LEKNESSUND": "X"
+      },
+      "10": {
+        "MAS": "X",
+        "PINOT": "C",
+        "HAIG": "-",
+        "GROENEWEGEN": "1",
+        "KUNG": "X",
+        "QUINTANA": "X",
+        "LOUVEL": "X",
+        "DAINESE": "3",
+        "ASGREEN": "-",
+        "SIMMONS": "X",
+        "MARTIN": "-",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "2",
+        "LEKNESSUND": "X"
+      },
+      "11": {
+        "MAS": "X",
+        "PINOT": "X",
+        "HAIG": "-",
+        "GROENEWEGEN": "3",
+        "KUNG": "X",
+        "QUINTANA": "C",
+        "LOUVEL": "X",
+        "DAINESE": "2",
+        "ASGREEN": "-",
+        "SIMMONS": "X",
+        "MARTIN": "-",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "1",
+        "LEKNESSUND": "X"
+      },
+      "12": {
+        "MAS": "X",
+        "PINOT": "C",
+        "HAIG": "-",
+        "GROENEWEGEN": "3",
+        "KUNG": "X",
+        "QUINTANA": "X",
+        "LOUVEL": "X",
+        "DAINESE": "2",
+        "ASGREEN": "-",
+        "SIMMONS": "X",
+        "MARTIN": "-",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "1",
+        "LEKNESSUND": "X"
+      },
+      "13": {
+        "MAS": "3",
+        "PINOT": "X",
+        "HAIG": "-",
+        "GROENEWEGEN": "X",
+        "KUNG": "X",
+        "QUINTANA": "2",
+        "LOUVEL": "X",
+        "DAINESE": "X",
+        "ASGREEN": "-",
+        "SIMMONS": "X",
+        "MARTIN": "-",
+        "BETTIOL": "C",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "1",
+        "LEKNESSUND": "X"
+      },
+      "14": {
+        "MAS": "X",
+        "PINOT": "X",
+        "HAIG": "-",
+        "GROENEWEGEN": "3",
+        "KUNG": "X",
+        "QUINTANA": "X",
+        "LOUVEL": "X",
+        "DAINESE": "2",
+        "ASGREEN": "-",
+        "SIMMONS": "X",
+        "MARTIN": "-",
+        "BETTIOL": "C",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "1",
+        "LEKNESSUND": "X"
+      },
+      "15": {
+        "MAS": "1",
+        "PINOT": "2",
+        "HAIG": "-",
+        "GROENEWEGEN": "X",
+        "KUNG": "C",
+        "QUINTANA": "3",
+        "LOUVEL": "X",
+        "DAINESE": "X",
+        "ASGREEN": "-",
+        "SIMMONS": "X",
+        "MARTIN": "-",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "X",
+        "LEKNESSUND": "X"
+      },
+      "16": {
+        "MAS": "X",
+        "PINOT": "C",
+        "HAIG": "-",
+        "GROENEWEGEN": "3",
+        "KUNG": "X",
+        "QUINTANA": "X",
+        "LOUVEL": "X",
+        "DAINESE": "2",
+        "ASGREEN": "-",
+        "SIMMONS": "X",
+        "MARTIN": "-",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "1",
+        "LEKNESSUND": "X"
+      },
+      "17": {
+        "MAS": "X",
+        "PINOT": "X",
+        "HAIG": "-",
+        "GROENEWEGEN": "3",
+        "KUNG": "X",
+        "QUINTANA": "C",
+        "LOUVEL": "X",
+        "DAINESE": "2",
+        "ASGREEN": "-",
+        "SIMMONS": "X",
+        "MARTIN": "-",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "1",
+        "LEKNESSUND": "X"
+      },
+      "18": {
+        "MAS": "X",
+        "PINOT": "X",
+        "HAIG": "-",
+        "GROENEWEGEN": "3",
+        "KUNG": "X",
+        "QUINTANA": "X",
+        "LOUVEL": "X",
+        "DAINESE": "2",
+        "ASGREEN": "-",
+        "SIMMONS": "X",
+        "MARTIN": "-",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "1",
+        "LEKNESSUND": "C"
+      },
+      "19": {
+        "MAS": "1",
+        "PINOT": "2",
+        "HAIG": "-",
+        "GROENEWEGEN": "C",
+        "KUNG": "X",
+        "QUINTANA": "3",
+        "LOUVEL": "X",
+        "DAINESE": "X",
+        "ASGREEN": "-",
+        "SIMMONS": "X",
+        "MARTIN": "-",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "X",
+        "LEKNESSUND": "X"
+      },
+      "20": {
+        "MAS": "-",
+        "PINOT": "1",
+        "HAIG": "-",
+        "GROENEWEGEN": "X",
+        "KUNG": "C",
+        "QUINTANA": "X",
+        "LOUVEL": "X",
+        "DAINESE": "X",
+        "ASGREEN": "-",
+        "SIMMONS": "X",
+        "MARTIN": "-",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "2",
+        "LEKNESSUND": "X"
+      },
+      "21": {
+        "MAS": "-",
+        "PINOT": "2",
+        "HAIG": "-",
+        "GROENEWEGEN": "C",
+        "KUNG": "X",
+        "QUINTANA": "X",
+        "LOUVEL": "X",
+        "DAINESE": "X",
+        "ASGREEN": "-",
+        "SIMMONS": "X",
+        "MARTIN": "-",
+        "BETTIOL": "X",
+        "BOASSON HAGEN": "X",
+        "MEZGEC": "X",
+        "LEKNESSUND": "1"
+      }
+    },
+    "martina-giorgia": {
+      "1": {
+        "ROGLIC": "X",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "C",
+        "CORT": "X",
+        "B. THOMAS": "X",
+        "MOLLEMA": "X",
+        "MADOUAS": "1",
+        "TORRES": "X",
+        "VUILLERMOZ": "4",
+        "SBARAGLI": "5",
+        "NAESEN": "6",
+        "HIRSCHI": "2",
+        "EEKHOFF": "X",
+        "DEGENKOLB": "3",
+        "LAMPAERT": "X"
+      },
+      "2": {
+        "ROGLIC": "X",
+        "PHILIPSEN": "C",
+        "BISSEGGER": "1",
+        "CORT": "X",
+        "B. THOMAS": "6",
+        "MOLLEMA": "3",
+        "MADOUAS": "5",
+        "TORRES": "X",
+        "VUILLERMOZ": "X",
+        "SBARAGLI": "X",
+        "NAESEN": "4",
+        "HIRSCHI": "2",
+        "EEKHOFF": "X",
+        "DEGENKOLB": "X",
+        "LAMPAERT": "X"
+      },
+      "3": {
+        "ROGLIC": "X",
+        "PHILIPSEN": "C",
+        "BISSEGGER": "1",
+        "CORT": "X",
+        "B. THOMAS": "6",
+        "MOLLEMA": "3",
+        "MADOUAS": "5",
+        "TORRES": "X",
+        "VUILLERMOZ": "X",
+        "SBARAGLI": "X",
+        "NAESEN": "4",
+        "HIRSCHI": "2",
+        "EEKHOFF": "X",
+        "DEGENKOLB": "X",
+        "LAMPAERT": "X"
+      },
+      "4": {
+        "ROGLIC": "X",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "X",
+        "CORT": "X",
+        "B. THOMAS": "X",
+        "MOLLEMA": "X",
+        "MADOUAS": "5",
+        "TORRES": "4",
+        "VUILLERMOZ": "3",
+        "SBARAGLI": "2",
+        "NAESEN": "C",
+        "HIRSCHI": "X",
+        "EEKHOFF": "1",
+        "DEGENKOLB": "6",
+        "LAMPAERT": "X"
+      },
+      "5": {
+        "ROGLIC": "X",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "X",
+        "CORT": "X",
+        "B. THOMAS": "6",
+        "MOLLEMA": "1",
+        "MADOUAS": "X",
+        "TORRES": "2",
+        "VUILLERMOZ": "3",
+        "SBARAGLI": "4",
+        "NAESEN": "X",
+        "HIRSCHI": "X",
+        "EEKHOFF": "5",
+        "DEGENKOLB": "X",
+        "LAMPAERT": "C"
+      },
+      "6": {
+        "ROGLIC": "X",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "4",
+        "CORT": "X",
+        "B. THOMAS": "X",
+        "MOLLEMA": "C",
+        "MADOUAS": "X",
+        "TORRES": "2",
+        "VUILLERMOZ": "1",
+        "SBARAGLI": "3",
+        "NAESEN": "X",
+        "HIRSCHI": "X",
+        "EEKHOFF": "5",
+        "DEGENKOLB": "6",
+        "LAMPAERT": "X"
+      },
+      "7": {
+        "ROGLIC": "C",
+        "PHILIPSEN": "5",
+        "BISSEGGER": "X",
+        "CORT": "X",
+        "B. THOMAS": "X",
+        "MOLLEMA": "X",
+        "MADOUAS": "X",
+        "TORRES": "1",
+        "VUILLERMOZ": "X",
+        "SBARAGLI": "4",
+        "NAESEN": "X",
+        "HIRSCHI": "6",
+        "EEKHOFF": "3",
+        "DEGENKOLB": "2",
+        "LAMPAERT": "X"
+      },
+      "8": {
+        "ROGLIC": "X",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "X",
+        "CORT": "X",
+        "B. THOMAS": "C",
+        "MOLLEMA": "X",
+        "MADOUAS": "X",
+        "TORRES": "6",
+        "VUILLERMOZ": "X",
+        "SBARAGLI": "5",
+        "NAESEN": "X",
+        "HIRSCHI": "4",
+        "EEKHOFF": "3",
+        "DEGENKOLB": "2",
+        "LAMPAERT": "1"
+      },
+      "9": {
+        "ROGLIC": "C",
+        "PHILIPSEN": "5",
+        "BISSEGGER": "X",
+        "CORT": "X",
+        "B. THOMAS": "X",
+        "MOLLEMA": "X",
+        "MADOUAS": "X",
+        "TORRES": "1",
+        "VUILLERMOZ": "X",
+        "SBARAGLI": "6",
+        "NAESEN": "X",
+        "HIRSCHI": "4",
+        "EEKHOFF": "3",
+        "DEGENKOLB": "2",
+        "LAMPAERT": "X"
+      },
+      "10": {
+        "ROGLIC": "X",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "X",
+        "CORT": "X",
+        "B. THOMAS": "X",
+        "MOLLEMA": "C",
+        "MADOUAS": "X",
+        "TORRES": "1",
+        "VUILLERMOZ": "2",
+        "SBARAGLI": "3",
+        "NAESEN": "X",
+        "HIRSCHI": "4",
+        "EEKHOFF": "5",
+        "DEGENKOLB": "6",
+        "LAMPAERT": "X"
+      },
+      "11": {
+        "ROGLIC": "C",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "X",
+        "CORT": "X",
+        "B. THOMAS": "X",
+        "MOLLEMA": "X",
+        "MADOUAS": "X",
+        "TORRES": "3",
+        "VUILLERMOZ": "-",
+        "SBARAGLI": "4",
+        "NAESEN": "X",
+        "HIRSCHI": "5",
+        "EEKHOFF": "2",
+        "DEGENKOLB": "1",
+        "LAMPAERT": "X"
+      },
+      "12": {
+        "ROGLIC": "X",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "X",
+        "CORT": "X",
+        "B. THOMAS": "X",
+        "MOLLEMA": "C",
+        "MADOUAS": "X",
+        "TORRES": "1",
+        "VUILLERMOZ": "-",
+        "SBARAGLI": "2",
+        "NAESEN": "-",
+        "HIRSCHI": "X",
+        "EEKHOFF": "3",
+        "DEGENKOLB": "4",
+        "LAMPAERT": "X"
+      },
+      "13": {
+        "ROGLIC": "X",
+        "PHILIPSEN": "C",
+        "BISSEGGER": "X",
+        "CORT": "X",
+        "B. THOMAS": "X",
+        "MOLLEMA": "X",
+        "MADOUAS": "X",
+        "TORRES": "2",
+        "VUILLERMOZ": "-",
+        "SBARAGLI": "3",
+        "NAESEN": "-",
+        "HIRSCHI": "1",
+        "EEKHOFF": "X",
+        "DEGENKOLB": "4",
+        "LAMPAERT": "X"
+      },
+      "14": {
+        "ROGLIC": "X",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "X",
+        "CORT": "X",
+        "B. THOMAS": "X",
+        "MOLLEMA": "C",
+        "MADOUAS": "X",
+        "TORRES": "1",
+        "VUILLERMOZ": "-",
+        "SBARAGLI": "2",
+        "NAESEN": "-",
+        "HIRSCHI": "X",
+        "EEKHOFF": "3",
+        "DEGENKOLB": "4",
+        "LAMPAERT": "X"
+      },
+      "15": {
+        "ROGLIC": "4",
+        "PHILIPSEN": "C",
+        "BISSEGGER": "X",
+        "CORT": "X",
+        "B. THOMAS": "X",
+        "MOLLEMA": "3",
+        "MADOUAS": "X",
+        "TORRES": "2",
+        "VUILLERMOZ": "-",
+        "SBARAGLI": "X",
+        "NAESEN": "-",
+        "HIRSCHI": "1",
+        "EEKHOFF": "X",
+        "DEGENKOLB": "X",
+        "LAMPAERT": "X"
+      },
+      "16": {
+        "ROGLIC": "-",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "X",
+        "CORT": "-",
+        "B. THOMAS": "X",
+        "MOLLEMA": "C",
+        "MADOUAS": "X",
+        "TORRES": "X",
+        "VUILLERMOZ": "-",
+        "SBARAGLI": "X",
+        "NAESEN": "-",
+        "HIRSCHI": "X",
+        "EEKHOFF": "1",
+        "DEGENKOLB": "2",
+        "LAMPAERT": "X"
+      },
+      "17": {
+        "ROGLIC": "-",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "X",
+        "CORT": "-",
+        "B. THOMAS": "X",
+        "MOLLEMA": "X",
+        "MADOUAS": "C",
+        "TORRES": "X",
+        "VUILLERMOZ": "-",
+        "SBARAGLI": "X",
+        "NAESEN": "-",
+        "HIRSCHI": "X",
+        "EEKHOFF": "1",
+        "DEGENKOLB": "2",
+        "LAMPAERT": "X"
+      },
+      "18": {
+        "ROGLIC": "-",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "X",
+        "CORT": "-",
+        "B. THOMAS": "X",
+        "MOLLEMA": "X",
+        "MADOUAS": "C",
+        "TORRES": "X",
+        "VUILLERMOZ": "-",
+        "SBARAGLI": "X",
+        "NAESEN": "-",
+        "HIRSCHI": "X",
+        "EEKHOFF": "1",
+        "DEGENKOLB": "2",
+        "LAMPAERT": "X"
+      },
+      "19": {
+        "ROGLIC": "-",
+        "PHILIPSEN": "C",
+        "BISSEGGER": "X",
+        "CORT": "-",
+        "B. THOMAS": "X",
+        "MOLLEMA": "2",
+        "MADOUAS": "X",
+        "TORRES": "X",
+        "VUILLERMOZ": "-",
+        "SBARAGLI": "X",
+        "NAESEN": "-",
+        "HIRSCHI": "1",
+        "EEKHOFF": "X",
+        "DEGENKOLB": "X",
+        "LAMPAERT": "X"
+      },
+      "20": {
+        "ROGLIC": "-",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "C",
+        "CORT": "-",
+        "B. THOMAS": "X",
+        "MOLLEMA": "X",
+        "MADOUAS": "X",
+        "TORRES": "X",
+        "VUILLERMOZ": "-",
+        "SBARAGLI": "1",
+        "NAESEN": "-",
+        "HIRSCHI": "2",
+        "EEKHOFF": "X",
+        "DEGENKOLB": "X",
+        "LAMPAERT": "X"
+      },
+      "21": {
+        "ROGLIC": "-",
+        "PHILIPSEN": "X",
+        "BISSEGGER": "X",
+        "CORT": "-",
+        "B. THOMAS": "X",
+        "MOLLEMA": "X",
+        "MADOUAS": "X",
+        "TORRES": "1",
+        "VUILLERMOZ": "-",
+        "SBARAGLI": "X",
+        "NAESEN": "-",
+        "HIRSCHI": "2",
+        "EEKHOFF": "C",
+        "DEGENKOLB": "X",
+        "LAMPAERT": "X"
+      }
+    }
+  },
+  "results": {
+    "1": {
+      "LAMPAERT": [
+        "C1",
+        "GN",
+        "VN"
+      ],
+      "VAN AERT": [
+        "C2"
+      ],
+      "POGACAR": [
+        "C3",
+        "BN"
+      ],
+      "GANNA": [
+        "C4"
+      ],
+      "VAN DER POEL": [
+        "C5"
+      ],
+      "PEDERSEN": [
+        "C6"
+      ],
+      "VINGEGAARD": [
+        "C7"
+      ],
+      "ROGLIC": [
+        "C8"
+      ],
+      "MOLLEMA": [
+        "C9"
+      ],
+      "TEUNS": [
+        "C10"
+      ],
+      "CORT": [
+        "C11"
+      ],
+      "JUNGELS": [
+        "C12"
+      ],
+      "YATES": [
+        "C13"
+      ],
+      "KUNG": [
+        "C14"
+      ],
+      "TRATNIK": [
+        "C15"
+      ]
+    },
+    "2": {
+      "CORT": [
+        "GPM41",
+        "GPM41",
+        "GPM41",
+        "TV2",
+        "PN"
+      ],
+      "EWAN": [
+        "TV3",
+        "C13"
+      ],
+      "VAN AERT": [
+        "TV4",
+        "C2",
+        "GN",
+        "VN"
+      ],
+      "SAGAN": [
+        "TV5",
+        "C6"
+      ],
+      "JAKOBSEN": [
+        "C1"
+      ],
+      "PEDERSEN": [
+        "C3"
+      ],
+      "VAN POPPEL": [
+        "C4"
+      ],
+      "PHILIPSEN": [
+        "C5"
+      ],
+      "GROENEWEGEN": [
+        "C8"
+      ],
+      "MOZZATO": [
+        "C9"
+      ],
+      "HOFSTETTER": [
+        "C10"
+      ],
+      "KRISTOFF": [
+        "C11"
+      ],
+      "WALSCHEID": [
+        "C12"
+      ],
+      "STUYVEN": [
+        "C14"
+      ],
+      "LAMPAERT": [
+        "C15"
+      ],
+      "POGACAR": [
+        "B"
+      ]
+    },
+    "3": {
+      "CORT": [
+        "GPM41",
+        "GPM41",
+        "TV1",
+        "GPM41",
+        "P",
+        "COMB"
+      ],
+      "VAN AERT": [
+        "TV2",
+        "C2",
+        "G",
+        "V"
+      ],
+      "JAKOBSEN": [
+        "TV3",
+        "C5"
+      ],
+      "LAPORTE": [
+        "TV4",
+        "C6"
+      ],
+      "SAGAN": [
+        "TV5",
+        "C4"
+      ],
+      "GROENEWEGEN": [
+        "C1"
+      ],
+      "PHILIPSEN": [
+        "C3"
+      ],
+      "DAINESE": [
+        "C7"
+      ],
+      "HOFSTETTER": [
+        "C8"
+      ],
+      "EWAN": [
+        "C9"
+      ],
+      "VAN POPPEL": [
+        "C10"
+      ],
+      "KRISTOFF": [
+        "C11"
+      ],
+      "PEDERSEN": [
+        "C12"
+      ],
+      "STUYVEN": [
+        "C14"
+      ],
+      "POGACAR": [
+        "B"
+      ]
+    },
+    "4": {
+      "CORT": [
+        "GPM41",
+        "TV2",
+        "GPM41",
+        "GPM41",
+        "GPM41",
+        "GPM41",
+        "P"
+      ],
+      "JAKOBSEN": [
+        "TV3",
+        "C13"
+      ],
+      "VAN AERT": [
+        "TV4",
+        "GPM41",
+        "C1",
+        "G",
+        "V"
+      ],
+      "MORKOV": [
+        "TV5"
+      ],
+      "PHILIPSEN": [
+        "C2"
+      ],
+      "LAPORTE": [
+        "C3"
+      ],
+      "KRISTOFF": [
+        "C4"
+      ],
+      "SAGAN": [
+        "C5"
+      ],
+      "MOZZATO": [
+        "C6"
+      ],
+      "VAN POPPEL": [
+        "C7"
+      ],
+      "HOFSTETTER": [
+        "C8"
+      ],
+      "MATTHEWS": [
+        "C9"
+      ],
+      "B. THOMAS": [
+        "C10"
+      ],
+      "DAINESE": [
+        "C11"
+      ],
+      "PEDERSEN": [
+        "C12"
+      ],
+      "PASQUALON": [
+        "C14"
+      ],
+      "WRIGHT": [
+        "C15"
+      ],
+      "POGACAR": [
+        "B"
+      ]
+    },
+    "5": {
+      "VAN DER HOORN": [
+        "TV1",
+        "C2"
+      ],
+      "CLARKE": [
+        "TV2",
+        "C1"
+      ],
+      "BOASSON HAGEN": [
+        "TV3",
+        "C3"
+      ],
+      "CORT": [
+        "TV5",
+        "C5",
+        "COMB",
+        "P"
+      ],
+      "POWLESS": [
+        "C4"
+      ],
+      "STUYVEN": [
+        "C6"
+      ],
+      "POGACAR": [
+        "C7",
+        "B"
+      ],
+      "PHILIPSEN": [
+        "C8"
+      ],
+      "JAKOBSEN": [
+        "C9"
+      ],
+      "MOZZATO": [
+        "C10"
+      ],
+      "DAINESE": [
+        "C11"
+      ],
+      "WALSCHEID": [
+        "C12"
+      ],
+      "SCHACHMANN": [
+        "C13"
+      ],
+      "QUINTANA": [
+        "C14"
+      ],
+      "KONRAD": [
+        "C15"
+      ],
+      "VAN AERT": [
+        "G",
+        "V"
+      ],
+      "HAIG": [
+        "RIT"
+      ]
+    },
+    "6": {
+      "SIMMONS": [
+        "GPM31",
+        "TV3"
+      ],
+      "FUGLSANG": [
+        "GPM32",
+        "TV2"
+      ],
+      "VAN AERT": [
+        "TV1",
+        "GPM41",
+        "V",
+        "COMB"
+      ],
+      "PHILIPSEN": [
+        "TV4"
+      ],
+      "JAKOBSEN": [
+        "TV5"
+      ],
+      "VUILLERMOZ": [
+        "GPM31"
+      ],
+      "GAUDU": [
+        "GPM32",
+        "C3"
+      ],
+      "POGACAR": [
+        "C1",
+        "GN",
+        "B"
+      ],
+      "MATTHEWS": [
+        "C2"
+      ],
+      "PIDCOCK": [
+        "C4"
+      ],
+      "QUINTANA": [
+        "C5"
+      ],
+      "TEUNS": [
+        "C6"
+      ],
+      "VINGEGAARD": [
+        "C7"
+      ],
+      "MARTINEZ": [
+        "C8"
+      ],
+      "ROGLIC": [
+        "C9"
+      ],
+      "BARDET": [
+        "C10"
+      ],
+      "MAS": [
+        "C11"
+      ],
+      "YATES": [
+        "C12"
+      ],
+      "LATOUR": [
+        "C13"
+      ],
+      "POWLESS": [
+        "C14"
+      ],
+      "G. THOMAS": [
+        "C15"
+      ],
+      "CORT": [
+        "P"
+      ]
+    },
+    "7": {
+      "PEDERSEN": [
+        "TV1"
+      ],
+      "GESCHKE": [
+        "TV2",
+        "GPM31",
+        "GPM31",
+        "COMB"
+      ],
+      "KAMNA": [
+        "GPM32",
+        "GPM14",
+        "C4"
+      ],
+      "TEUNS": [
+        "GPM32"
+      ],
+      "POGACAR": [
+        "GPM11",
+        "C1",
+        "G",
+        "B"
+      ],
+      "VINGEGAARD": [
+        "GPM12",
+        "C2"
+      ],
+      "ROGLIC": [
+        "GPM13",
+        "C3"
+      ],
+      "G. THOMAS": [
+        "GPM15",
+        "C5"
+      ],
+      "GAUDU": [
+        "C6"
+      ],
+      "MAS": [
+        "C7"
+      ],
+      "BARDET": [
+        "C8"
+      ],
+      "YATES": [
+        "C9"
+      ],
+      "KUSS": [
+        "C10"
+      ],
+      "MARTINEZ": [
+        "C11"
+      ],
+      "URAN": [
+        "C12"
+      ],
+      "MARTIN": [
+        "C13"
+      ],
+      "PIDCOCK": [
+        "C14"
+      ],
+      "QUINTANA": [
+        "C15"
+      ],
+      "VAN AERT": [
+        "V"
+      ],
+      "CORT": [
+        "P"
+      ]
+    },
+    "8": {
+      "BOUCHARD": [
+        "RIT"
+      ],
+      "VERMAERKE": [
+        "RIT"
+      ],
+      "MOSCON": [
+        "RIT"
+      ],
+      "WRIGHT": [
+        "TV1"
+      ],
+      "CATTANEO": [
+        "TV3",
+        "GPM31",
+        "GPM41",
+        "COMB"
+      ],
+      "PHILIPSEN": [
+        "TV4"
+      ],
+      "VAN AERT": [
+        "TV5",
+        "GPM31",
+        "C1",
+        "V"
+      ],
+      "MATTHEWS": [
+        "GPM32",
+        "C2"
+      ],
+      "POGACAR": [
+        "C3",
+        "G",
+        "B"
+      ],
+      "KRON": [
+        "C4"
+      ],
+      "BETTIOL": [
+        "C5"
+      ],
+      "VLASOV": [
+        "C6"
+      ],
+      "B. THOMAS": [
+        "C7"
+      ],
+      "VINGEGAARD": [
+        "C8"
+      ],
+      "JUNGELS": [
+        "C9"
+      ],
+      "PIDCOCK": [
+        "C10"
+      ],
+      "G. THOMAS": [
+        "C11"
+      ],
+      "GAUDU": [
+        "C12"
+      ],
+      "MARTIN": [
+        "C13"
+      ],
+      "ROGLIC": [
+        "C14"
+      ],
+      "QUINTANA": [
+        "C15"
+      ],
+      "CORT": [
+        "P"
+      ]
+    },
+    "9": {
+      "ASGREEN": [
+        "RIT"
+      ],
+      "GUERREIRO": [
+        "RIT"
+      ],
+      "MARTIN": [
+        "RIT"
+      ],
+      "VAN AERT": [
+        "TV1",
+        "V"
+      ],
+      "POLITT": [
+        "TV2"
+      ],
+      "HOULE": [
+        "TV4",
+        "GPM23",
+        "GPM14"
+      ],
+      "JUNGELS": [
+        "TV5",
+        "GPM12",
+        "GPM11",
+        "C1"
+      ],
+      "LATOUR": [
+        "GPM21",
+        "GPM15"
+      ],
+      "GESCHKE": [
+        "GPM22",
+        "GPM11",
+        "GPM15",
+        "PN"
+      ],
+      "KONRAD": [
+        "GPM24"
+      ],
+      "PINOT": [
+        "GPM13",
+        "GPM12",
+        "C4",
+        "COMB"
+      ],
+      "VERONA": [
+        "GPM13",
+        "C3"
+      ],
+      "POGACAR": [
+        "C5",
+        "G",
+        "B"
+      ],
+      "VINGEGAARD": [
+        "C6"
+      ],
+      "G. THOMAS": [
+        "C7"
+      ],
+      "YATES": [
+        "C8"
+      ],
+      "MAS": [
+        "C9"
+      ],
+      "QUINTANA": [
+        "C10"
+      ],
+      "CARUSO": [
+        "C11"
+      ],
+      "BARDET": [
+        "C12"
+      ],
+      "GAUDU": [
+        "C13"
+      ],
+      "ROGLIC": [
+        "C14"
+      ],
+      "PIDCOCK": [
+        "C15"
+      ]
+    },
+    "10": {
+      "VUILLERMOZ": [
+        "RIT"
+      ],
+      "O' CONNOR": [
+        "RIT"
+      ],
+      "LATOUR": [
+        "GPM41"
+      ],
+      "ROLLAND": [
+        "GPM31",
+        "GPM41"
+      ],
+      "KAMNA": [
+        "GPM32",
+        "C10"
+      ],
+      "BETTIOL": [
+        "TV1",
+        "COMB"
+      ],
+      "LAPORTE": [
+        "TV2"
+      ],
+      "CORT": [
+        "TV4",
+        "C1"
+      ],
+      "JORGENSON": [
+        "TV5",
+        "GPM23",
+        "C4"
+      ],
+      "SCHULTZ": [
+        "GPM22",
+        "C2"
+      ],
+      "VAN BAARLE": [
+        "GPM24",
+        "C5"
+      ],
+      "ZIMMERMANN": [
+        "C6"
+      ],
+      "B. THOMAS": [
+        "C7"
+      ],
+      "LEKNESSUND": [
+        "C8"
+      ],
+      "WRIGHT": [
+        "C9"
+      ],
+      "SIMMONS": [
+        "C11"
+      ],
+      "BOASSON HAGEN": [
+        "C13"
+      ],
+      "I. IZAGIRRE": [
+        "C15"
+      ],
+      "POGACAR": [
+        "G",
+        "B"
+      ],
+      "GESCHKE": [
+        "P"
+      ],
+      "VAN AERT": [
+        "V"
+      ]
+    },
+    "11": {
+      "NAESEN": [
+        "RIT"
+      ],
+      "VAN AERT": [
+        "TV1",
+        "GPM24",
+        "GPM15",
+        "SHD4",
+        "P"
+      ],
+      "VAN DER POEL": [
+        "TV2",
+        "RIT"
+      ],
+      "DEWULF": [
+        "TV3"
+      ],
+      "VAN MOER": [
+        "TV4"
+      ],
+      "TRATNIK": [
+        "TV5"
+      ],
+      "LATOUR": [
+        "GPM21",
+        "GPM11",
+        "SHD3",
+        "C11"
+      ],
+      "GESCHKE": [
+        "GPM22",
+        "GPM13",
+        "SHD2",
+        "V"
+      ],
+      "BARGUIL": [
+        "GPM23",
+        "GPM12",
+        "SHD1",
+        "C10",
+        "COMB"
+      ],
+      "TEUNS": [
+        "SHD5"
+      ],
+      "I. IZAGIRRE": [
+        "SHD6"
+      ],
+      "VINGEGAARD": [
+        "HC1",
+        "C1",
+        "GN"
+      ],
+      "QUINTANA": [
+        "HC2",
+        "C2"
+      ],
+      "BARDET": [
+        "HC3",
+        "C3"
+      ],
+      "G. THOMAS": [
+        "HC4",
+        "C4"
+      ],
+      "GAUDU": [
+        "HC5",
+        "C5"
+      ],
+      "YATES": [
+        "HC6",
+        "C6"
+      ],
+      "POGACAR": [
+        "C7",
+        "B"
+      ],
+      "LUTSENKO": [
+        "C8"
+      ],
+      "KRUIJSWIJK": [
+        "C9"
+      ],
+      "VLASOV": [
+        "C12"
+      ],
+      "MAJKA": [
+        "C13"
+      ],
+      "MADOUAS": [
+        "C14"
+      ],
+      "MAS": [
+        "C15"
+      ]
+    },
+    "12": {
+      "LOUVEL": [
+        "TV3"
+      ],
+      "POWLESS": [
+        "TV5",
+        "HC4",
+        "HC2",
+        "HC4",
+        "C4"
+      ],
+      "CICCONE": [
+        "HC2",
+        "HC1",
+        "C10"
+      ],
+      "MEINTJES": [
+        "HC3",
+        "HC3",
+        "HC2",
+        "C2"
+      ],
+      "FROOME": [
+        "HC4",
+        "HC3",
+        "C3"
+      ],
+      "PIDCOCK": [
+        "HC5",
+        "HC1",
+        "C1",
+        "COMB"
+      ],
+      "POGACAR": [
+        "HC5",
+        "C5",
+        "B"
+      ],
+      "VINGEGAARD": [
+        "HC6",
+        "C6",
+        "G"
+      ],
+      "G. THOMAS": [
+        "C7"
+      ],
+      "MAS": [
+        "C8"
+      ],
+      "KUSS": [
+        "C9"
+      ],
+      "BARDET": [
+        "C11"
+      ],
+      "YATES": [
+        "C12"
+      ],
+      "GAUDU": [
+        "C13"
+      ],
+      "QUINTANA": [
+        "C14"
+      ],
+      "KRUIJSWIJK": [
+        "C15"
+      ],
+      "VAN AERT": [
+        "V"
+      ],
+      "GESCHKE": [
+        "P"
+      ]
+    },
+    "13": {
+      "BARGUIL": [
+        "RIT"
+      ],
+      "GANNA": [
+        "GPM31",
+        "GPM23",
+        "C6",
+        "TV2"
+      ],
+      "KUNG": [
+        "GPM32",
+        "GPM22",
+        "GPM32",
+        "C4"
+      ],
+      "PEDERSEN": [
+        "GPM21",
+        "GPM31",
+        "C1",
+        "COMB",
+        "TV1"
+      ],
+      "SIMMONS": [
+        "GPM24",
+        "TV4"
+      ],
+      "WRIGHT": [
+        "C2",
+        "TV5"
+      ],
+      "HOULE": [
+        "C3",
+        "TV3"
+      ],
+      "JORGENSON": [
+        "C5"
+      ],
+      "VAN AERT": [
+        "C7",
+        "V"
+      ],
+      "SENECHAL": [
+        "C8"
+      ],
+      "MOZZATO": [
+        "C9"
+      ],
+      "PASQUALON": [
+        "C10"
+      ],
+      "DAINESE": [
+        "C11"
+      ],
+      "POGACAR": [
+        "C12",
+        "B"
+      ],
+      "KRISTOFF": [
+        "C14"
+      ],
+      "CAPIOT": [
+        "C15"
+      ],
+      "VINGEGAARD": [
+        "G"
+      ],
+      "GESCHKE": [
+        "P"
+      ],
+      "LAFAY": [
+        "RIT"
+      ]
+    },
+    "14": {
+      "POWLESS": [
+        "GPM31"
+      ],
+      "SIMMONS": [
+        "GPM31",
+        "GPM32"
+      ],
+      "GESCHKE": [
+        "GPM32",
+        "GPM31",
+        "C9",
+        "P"
+      ],
+      "MATTHEWS": [
+        "GPM31",
+        "GPM21",
+        "TV1",
+        "C1"
+      ],
+      "BETTIOL": [
+        "GPM22",
+        "C2"
+      ],
+      "PINOT": [
+        "GPM23",
+        "C3"
+      ],
+      "SOLER": [
+        "GPM24",
+        "C4"
+      ],
+      "GROSSSCHARTNER": [
+        "TV3",
+        "C7"
+      ],
+      "KUNG": [
+        "TV4"
+      ],
+      "KONRAD": [
+        "C5"
+      ],
+      "FUGLSANG": [
+        "C6"
+      ],
+      "KAMNA": [
+        "C8"
+      ],
+      "MEINTJES": [
+        "C10"
+      ],
+      "URAN": [
+        "C11"
+      ],
+      "KRON": [
+        "C13"
+      ],
+      "BONNAMOUR": [
+        "C15"
+      ],
+      "VINGEGAARD": [
+        "G"
+      ],
+      "POGACAR": [
+        "B"
+      ],
+      "VAN AERT": [
+        "V"
+      ]
+    },
+    "15": {
+      "ROGLIC": [
+        "RIT"
+      ],
+      "CORT": [
+        "RIT"
+      ],
+      "CLARKE": [
+        "RIT"
+      ],
+      "POLITT": [
+        "GPM31",
+        "TV2",
+        "COMB"
+      ],
+      "HONORE": [
+        "GPM32",
+        "TV1"
+      ],
+      "KRUIJSWIJK": [
+        "RIT"
+      ],
+      "VAN AERT": [
+        "TV3",
+        "C2",
+        "V"
+      ],
+      "POGACAR": [
+        "TV4",
+        "C12",
+        "B"
+      ],
+      "B. THOMAS": [
+        "GPM31"
+      ],
+      "PHILIPSEN": [
+        "C1"
+      ],
+      "PEDERSEN": [
+        "C3"
+      ],
+      "SAGAN": [
+        "C4"
+      ],
+      "VAN POPPEL": [
+        "C5"
+      ],
+      "GROENEWEGEN": [
+        "C6"
+      ],
+      "SENECHAL": [
+        "C7"
+      ],
+      "MOZZATO": [
+        "C8"
+      ],
+      "PASQUALON": [
+        "C9"
+      ],
+      "WRIGHT": [
+        "C10"
+      ],
+      "KRISTOFF": [
+        "C13"
+      ],
+      "HOULE": [
+        "C14"
+      ],
+      "HOFSTETTER": [
+        "C15"
+      ],
+      "VINGEGAARD": [
+        "G"
+      ],
+      "GESCHKE": [
+        "P"
+      ],
+      "MORKOV": [
+        "RIT"
+      ]
+    },
+    "16": {
+      "FUGLSANG": [
+        "RIT"
+      ],
+      "KAMNA": [
+        "RIT"
+      ],
+      "PARET-PEINTRE": [
+        "RIT"
+      ],
+      "WALSCHEID": [
+        "RIT"
+      ],
+      "BISSEGGER": [
+        "GPM41",
+        "GPM32"
+      ],
+      "EEKHOFF": [
+        "TV1"
+      ],
+      "VAN AERT": [
+        "TV2",
+        "GPM12",
+        "C13",
+        "V"
+      ],
+      "GILBERT": [
+        "TV3"
+      ],
+      "GESCHKE": [
+        "GPM11",
+        "GPM15",
+        "C8",
+        "P"
+      ],
+      "MCNULTY": [
+        "GPM13",
+        "C14"
+      ],
+      "JORGENSON": [
+        "GPM14",
+        "GPM13",
+        "C4"
+      ],
+      "CARUSO": [
+        "GPM15",
+        "C10"
+      ],
+      "HOULE": [
+        "GPM11",
+        "C1",
+        "COMB"
+      ],
+      "WOODS": [
+        "GPM12",
+        "C3"
+      ],
+      "MADOUAS": [
+        "GPM14",
+        "C2"
+      ],
+      "STORER": [
+        "C5"
+      ],
+      "VLASOV": [
+        "C6"
+      ],
+      "TEUNS": [
+        "C7"
+      ],
+      "BURGAUDEAU": [
+        "C9"
+      ],
+      "HONORE": [
+        "C11"
+      ],
+      "POWLESS": [
+        "C12"
+      ],
+      "VINGEGAARD": [
+        "C15",
+        "G"
+      ],
+      "POGACAR": [
+        "B"
+      ],
+      "SOLER": [
+        "RIT"
+      ]
+    },
+    "17": {
+      "MAJKA": [
+        "RIT"
+      ],
+      "WELLENS": [
+        "RIT"
+      ],
+      "PHILIPSEN": [
+        "TV1"
+      ],
+      "VAN AERT": [
+        "TV2",
+        "V"
+      ],
+      "MATTHEWS": [
+        "TV3"
+      ],
+      "SCHULTZ": [
+        "TV4",
+        "C11"
+      ],
+      "PINOT": [
+        "GPM11",
+        "GPM21"
+      ],
+      "LUTSENKO": [
+        "GPM12",
+        "GPM22",
+        "GPM14",
+        "GPM15",
+        "C5"
+      ],
+      "GESCHKE": [
+        "GPM13",
+        "P"
+      ],
+      "CICCONE": [
+        "GPM14",
+        "GPM23",
+        "C14"
+      ],
+      "SIMMONS": [
+        "GPM15"
+      ],
+      "POGACAR": [
+        "GPM11",
+        "GPM11",
+        "C1",
+        "B"
+      ],
+      "VINGEGAARD": [
+        "GPM12",
+        "GPM12",
+        "C2",
+        "G"
+      ],
+      "MCNULTY": [
+        "GPM13",
+        "GPM13",
+        "C3",
+        "COMB"
+      ],
+      "G. THOMAS": [
+        "GPM15",
+        "GPM14",
+        "C4"
+      ],
+      "BARDET": [
+        "C6"
+      ],
+      "GAUDU": [
+        "C7"
+      ],
+      "VLASOV": [
+        "C8"
+      ],
+      "MEINTJES": [
+        "C9"
+      ],
+      "QUINTANA": [
+        "C10"
+      ],
+      "MAS": [
+        "C12"
+      ],
+      "MADOUAS": [
+        "C13"
+      ],
+      "JUNGELS": [
+        "C15"
+      ]
+    },
+    "18": {
+      "CARUSO": [
+        "RIT"
+      ],
+      "FROOME": [
+        "RIT"
+      ],
+      "VAN AERT": [
+        "TV1",
+        "HC3",
+        "GPM11",
+        "C3",
+        "V",
+        "COMB",
+        "HC3"
+      ],
+      "MOHORIC": [
+        "TV2"
+      ],
+      "POLITT": [
+        "TV3"
+      ],
+      "CAPIOT": [
+        "TV4"
+      ],
+      "DEWULF": [
+        "TV5"
+      ],
+      "CICCONE": [
+        "HC1"
+      ],
+      "PINOT": [
+        "HC2",
+        "GPM13",
+        "C10"
+      ],
+      "MADOUAS": [
+        "HC4",
+        "C15"
+      ],
+      "BENOOT": [
+        "HC5"
+      ],
+      "MARTINEZ": [
+        "HC6",
+        "GPM12",
+        "C7"
+      ],
+      "LUTSENKO": [
+        "GPM14",
+        "C6",
+        "HC6"
+      ],
+      "VERONA": [
+        "GPM15",
+        "C12"
+      ],
+      "VINGEGAARD": [
+        "C1",
+        "G",
+        "PN",
+        "HC1"
+      ],
+      "POGACAR": [
+        "C2",
+        "B",
+        "HC2"
+      ],
+      "G. THOMAS": [
+        "C4",
+        "HC4"
+      ],
+      "GAUDU": [
+        "C5",
+        "HC5"
+      ],
+      "KUSS": [
+        "C8"
+      ],
+      "VLASOV": [
+        "C9"
+      ],
+      "MEINTJES": [
+        "C11"
+      ],
+      "QUINTANA": [
+        "C13"
+      ],
+      "YATES": [
+        "C14"
+      ]
+    },
+    "19": {
+      "MAS": [
+        "RIT"
+      ],
+      "SIMMONS": [
+        "TV1",
+        "GPM41",
+        "COMB"
+      ],
+      "POLITT": [
+        "TV2"
+      ],
+      "VAN DER HOORN": [
+        "TV3"
+      ],
+      "HONORE": [
+        "TV4"
+      ],
+      "MOHORIC": [
+        "TV5",
+        "GPM41"
+      ],
+      "LAPORTE": [
+        "C1"
+      ],
+      "PHILIPSEN": [
+        "C2"
+      ],
+      "DAINESE": [
+        "C3"
+      ],
+      "SENECHAL": [
+        "C4"
+      ],
+      "POGACAR": [
+        "C5",
+        "B"
+      ],
+      "CAPIOT": [
+        "C6"
+      ],
+      "GROENEWEGEN": [
+        "C7"
+      ],
+      "HOFSTETTER": [
+        "C8"
+      ],
+      "MEZGEC": [
+        "C9"
+      ],
+      "EWAN": [
+        "C10"
+      ],
+      "BETTIOL": [
+        "C11"
+      ],
+      "VLASOV": [
+        "C12"
+      ],
+      "VINGEGAARD": [
+        "C13",
+        "G",
+        "P"
+      ],
+      "G. THOMAS": [
+        "C14"
+      ],
+      "KRISTOFF": [
+        "C15"
+      ],
+      "VAN AERT": [
+        "V"
+      ]
+    },
+    "20": {
+      "VAN AERT": [
+        "C1",
+        "V"
+      ],
+      "VINGEGAARD": [
+        "C2",
+        "G",
+        "P"
+      ],
+      "POGACAR": [
+        "C3",
+        "B"
+      ],
+      "G. THOMAS": [
+        "C4"
+      ],
+      "GANNA": [
+        "C5"
+      ],
+      "MOLLEMA": [
+        "C6"
+      ],
+      "CATTANEO": [
+        "C7"
+      ],
+      "WRIGHT": [
+        "C8"
+      ],
+      "SCHACHMANN": [
+        "C9"
+      ],
+      "TRATNIK": [
+        "C10"
+      ],
+      "KUNG": [
+        "C11"
+      ],
+      "POLITT": [
+        "C12"
+      ],
+      "BJERG": [
+        "C13"
+      ],
+      "BETTIOL": [
+        "C14"
+      ],
+      "VAN BAARLE": [
+        "C15"
+      ]
+    },
+    "21": {
+      "WOODS": [
+        "RIT"
+      ],
+      "GESCHKE": [
+        "GPM41"
+      ],
+      "BISSEGGER": [
+        "TV1"
+      ],
+      "TRATNIK": [
+        "TV2"
+      ],
+      "BURGAUDEAU": [
+        "TV3"
+      ],
+      "MARTINEZ": [
+        "TV4"
+      ],
+      "DEWULF": [
+        "TV5"
+      ],
+      "PHILIPSEN": [
+        "C1"
+      ],
+      "GROENEWEGEN": [
+        "C2"
+      ],
+      "KRISTOFF": [
+        "C3"
+      ],
+      "STUYVEN": [
+        "C4"
+      ],
+      "SAGAN": [
+        "C5"
+      ],
+      "VAN POPPEL": [
+        "C7"
+      ],
+      "EWAN": [
+        "C8"
+      ],
+      "HOFSTETTER": [
+        "C9"
+      ],
+      "WRIGHT": [
+        "C10"
+      ],
+      "MOZZATO": [
+        "C11"
+      ],
+      "DAINESE": [
+        "C12"
+      ],
+      "JAKOBSEN": [
+        "C13"
+      ],
+      "PASQUALON": [
+        "C14"
+      ],
+      "QUINTANA": [
+        "C15"
+      ]
+    },
+    "22": {
+      "VINGEGAARD": [
+        "GEN1",
+        "PO1"
+      ],
+      "POGACAR": [
+        "GEN2",
+        "BI1",
+        "VE3",
+        "PO4"
+      ],
+      "G. THOMAS": [
+        "GEN3"
+      ],
+      "GAUDU": [
+        "GEN4"
+      ],
+      "VLASOV": [
+        "GEN5"
+      ],
+      "QUINTANA": [
+        "GEN6"
+      ],
+      "BARDET": [
+        "GEN7"
+      ],
+      "MEINTJES": [
+        "GEN8"
+      ],
+      "LUTSENKO": [
+        "GEN9"
+      ],
+      "YATES": [
+        "GEN10"
+      ],
+      "MADOUAS": [
+        "GEN11"
+      ],
+      "JUNGELS": [
+        "GEN12"
+      ],
+      "POWLESS": [
+        "GEN13"
+      ],
+      "PINOT": [
+        "GEN15"
+      ],
+      "PIDCOCK": [
+        "BI2"
+      ],
+      "MCNULTY": [
+        "BI3"
+      ],
+      "JORGENSON": [
+        "BI4"
+      ],
+      "LEKNESSUND": [
+        "BI5"
+      ],
+      "VAN AERT": [
+        "VE1",
+        "PO5",
+        "FUGA_G"
+      ],
+      "PHILIPSEN": [
+        "VE2"
+      ],
+      "LAPORTE": [
+        "VE4"
+      ],
+      "JAKOBSEN": [
+        "VE5"
+      ],
+      "GESCHKE": [
+        "PO2"
+      ],
+      "CICCONE": [
+        "PO3"
+      ],
+      "EWAN": [
+        "NERA"
+      ]
+    }
+  },
+  "result_comments": {
+    "1": {
+      "TEUNS": "non schierato"
+    },
+    "5": {
+      "POWLESS": "non schierato",
+      "DAINESE": "non schierato",
+      "QUINTANA": "non schierato",
+      "KONRAD": "non schierato"
+    },
+    "6": {
+      "JAKOBSEN": "non schierato",
+      "VUILLERMOZ": "non schierato",
+      "VINGEGAARD": "non schierato",
+      "LATOUR": "non schierato"
+    },
+    "7": {
+      "PEDERSEN": "non schierato",
+      "PIDCOCK": "non schierato"
+    },
+    "8": {
+      "CATTANEO": "non schierato; non schierato; non schierato; non schierato",
+      "VLASOV": "non schierato",
+      "MARTIN": "non schierato"
+    },
+    "9": {
+      "POLITT": "non schierato",
+      "HOULE": "non schierato; non schierato; non schierato",
+      "CARUSO": "non schierato",
+      "PIDCOCK": "non schierato"
+    },
+    "10": {
+      "WRIGHT": "non schierato"
+    },
+    "11": {
+      "VAN DER POEL": "non schierato",
+      "DEWULF": "non schierato",
+      "TRATNIK": "non schierato",
+      "I. IZAGIRRE": "non schierato"
+    },
+    "12": {
+      "FROOME": "non schierato; non schierato; non schierato"
+    },
+    "13": {
+      "CAPIOT": "non schierato"
+    },
+    "14": {
+      "MATTHEWS": "non schierato; non schierato; non schierato; non schierato",
+      "SOLER": "non schierato; non schierato"
+    },
+    "16": {
+      "EEKHOFF": "non schierato",
+      "MCNULTY": "non schierato; non schierato",
+      "WOODS": "non schierato; non schierato",
+      "BURGAUDEAU": "non schierato"
+    },
+    "18": {
+      "CAPIOT": "non schierato",
+      "DEWULF": "non schierato"
+    },
+    "19": {
+      "VLASOV": "non schierato"
+    },
+    "21": {
+      "GESCHKE": "non schierato",
+      "MARTINEZ": "non schierato"
+    }
+  },
+  "scoring_order": {},
+  "scoring_source_order": {},
+  "rider_seed_totals": {
+    "POGACAR": 1038.0,
+    "VINGEGAARD": 981.0,
+    "VAN AERT": 839.0,
+    "PHILIPSEN": 399.0,
+    "G. THOMAS": 377.0,
+    "GESCHKE": 315.0,
+    "GAUDU": 250.0,
+    "PEDERSEN": 217.0,
+    "QUINTANA": 216.0,
+    "BARDET": 205.0,
+    "GROENEWEGEN": 203.0,
+    "PIDCOCK": 193.0,
+    "JAKOBSEN": 169.0,
+    "SAGAN": 169.0,
+    "JUNGELS": 164.0,
+    "PINOT": 162.0,
+    "VLASOV": 148.0,
+    "MEINTJES": 146.0,
+    "CORT": 136.0,
+    "MATTHEWS": 134.0,
+    "LAPORTE": 127.0,
+    "LUTSENKO": 126.0,
+    "YATES": 121.0,
+    "CICCONE": 119.0,
+    "JORGENSON": 115.0,
+    "BETTIOL": 110.0,
+    "VAN POPPEL": 105.0,
+    "GANNA": 105.0,
+    "MCNULTY": 102.0,
+    "MOZZATO": 92.0,
+    "HOULE": 87.0,
+    "MADOUAS": 86.0,
+    "POWLESS": 79.0,
+    "EWAN": 76.0,
+    "KRISTOFF": 75.0,
+    "WRIGHT": 72.0,
+    "LAMPAERT": 71.0,
+    "ROGLIC": 68.0,
+    "LATOUR": 62.0,
+    "HOFSTETTER": 57.0,
+    "DAINESE": 57.0,
+    "TEUNS": 51.0,
+    "B. THOMAS": 49.0,
+    "KRON": 45.0,
+    "MARTINEZ": 45.0,
+    "KUNG": 45.0,
+    "SENECHAL": 45.0,
+    "SCHULTZ": 43.0,
+    "VERONA": 43.0,
+    "SIMMONS": 42.0,
+    "VAN DER HOORN": 41.0,
+    "KONRAD": 40.0,
+    "STUYVEN": 40.0,
+    "KUSS": 38.0,
+    "KAMNA": 36.0,
+    "POLITT": 33.0,
+    "BOASSON HAGEN": 31.0,
+    "LEKNESSUND": 31.0,
+    "CLARKE": 25.0,
+    "MOLLEMA": 24.0,
+    "MAS": 23.0,
+    "BARGUIL": 23.0,
+    "VAN BAARLE": 21.0,
+    "PASQUALON": 20.0,
+    "STORER": 18.0,
+    "FUGLSANG": 16.0,
+    "GROSSSCHARTNER": 16.0,
+    "HONORE": 16.0,
+    "ZIMMERMANN": 15.0,
+    "CAPIOT": 15.0,
+    "TRATNIK": 13.0,
+    "CATTANEO": 13.0,
+    "SCHACHMANN": 12.0,
+    "BISSEGGER": 11.0,
+    "URAN": 9.0,
+    "MEZGEC": 9.0,
+    "MOHORIC": 8.0,
+    "ROLLAND": 5.0,
+    "BENOOT": 4.0,
+    "LOUVEL": 3.0,
+    "GILBERT": 3.0,
+    "BURGAUDEAU": 3.0,
+    "BJERG": 3.0,
+    "VAN MOER": 2.0,
+    "I. IZAGIRRE": 1.0,
+    "BONNAMOUR": 1.0,
+    "DEWULF": 1.0,
+    "COSNEFROY": 0.0,
+    "BAGIOLI": 0.0,
+    "GENIETS": 0.0,
+    "TURGIS": 0.0,
+    "TORRES": 0.0,
+    "SBARAGLI": 0.0,
+    "HIRSCHI": 0.0,
+    "EEKHOFF": 0.0,
+    "DEGENKOLB": 0.0,
+    "SKUJINS": 0.0,
+    "DILLIER": 0.0,
+    "VAN DER POEL": -2.0,
+    "KRUIJSWIJK": -10.0,
+    "CARUSO": -11.0,
+    "WALSCHEID": -12.0,
+    "MAJKA": -17.0,
+    "MARTIN": -17.0,
+    "MORKOV": -19.0,
+    "WOODS": -20.0,
+    "WELLENS": -20.0,
+    "FROOME": -20.0,
+    "SOLER": -20.0,
+    "PARET-PEINTRE": -20.0,
+    "LAFAY": -20.0,
+    "O' CONNOR": -20.0,
+    "VUILLERMOZ": -20.0,
+    "NAESEN": -20.0,
+    "HAIG": -20.0,
+    "ASGREEN": -20.0,
+    "GUERREIRO": -20.0,
+    "MOSCON": -20.0,
+    "BOUCHARD": -20.0,
+    "VERMAERKE": -20.0
+  },
+  "final_standings": [
+    {
+      "rank": 1,
+      "team": "Tom PidSpeck",
+      "points": 1684.0
+    },
+    {
+      "rank": 2,
+      "team": "PiToMi",
+      "points": 1613.0
+    },
+    {
+      "rank": 3,
+      "team": "crackorroni",
+      "points": 1476.0
+    },
+    {
+      "rank": 4,
+      "team": "cianfa",
+      "points": 1101.0
+    },
+    {
+      "rank": 5,
+      "team": "fedavide",
+      "points": 875.0
+    },
+    {
+      "rank": 6,
+      "team": "sindaco",
+      "points": 871.0
+    },
+    {
+      "rank": 7,
+      "team": "martina-giorgia",
+      "points": 804.0
+    },
+    {
+      "rank": 8,
+      "team": "tommi-rino",
+      "points": 592.0
+    }
+  ]
+}

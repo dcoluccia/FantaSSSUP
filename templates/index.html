@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FantaTour</title>
+    <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="%23f1c232"/><circle cx="20" cy="43" r="8" fill="%23171717"/><circle cx="46" cy="43" r="8" fill="%23171717"/><path d="M20 43l10-18h9l7 18M30 25l-5-7h10l4 7" fill="none" stroke="%23171717" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M41 15h11" stroke="%23cc4125" stroke-width="5" stroke-linecap="round"/></svg>' />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand-stack">
+        <p class="eyebrow">fantasssup</p>
+        <h1 id="app-title">FantaTour</h1>
+      </div>
+      <div class="race-controls">
+        <select id="edition-select" aria-label="Edizione"></select>
+        <button id="admin-toggle" type="button">Admin</button>
+        <button id="save-state" type="button" class="primary">Salva</button>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="Sezioni">
+      <button class="tab active" data-view="setup">Setup</button>
+      <button class="tab" data-view="auction">Asta</button>
+      <button class="tab" data-view="formation">Formazione</button>
+      <button class="tab" data-view="scoring">Punteggi</button>
+      <button class="tab" data-view="stage-summary">Tappa</button>
+      <button class="tab" data-view="standings">Classifica</button>
+      <button class="tab" data-view="albo">Albo d'oro</button>
+      <button class="tab tab-muted" data-view="point-scheme">Schema punti</button>
+    </nav>
+
+    <main>
+      <section id="setup" class="view active">
+        <div class="summary-grid" id="summary-grid"></div>
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Setup grande giro</h2>
+            <div class="panel-actions">
+              <button id="new-tour" type="button" data-admin-only>Nuovo fanta-giro</button>
+              <button id="delete-tour" type="button" class="delete" data-admin-only>Elimina fanta-giro</button>
+              <button id="download-stage-times" type="button" data-admin-only>Scarica data PCS</button>
+              <button id="reset-workbook" type="button" data-admin-only>Ripristina Excel</button>
+            </div>
+          </div>
+          <div class="toolbar">
+            <label>Budget <input id="budget-input" type="number" min="0" data-admin-control /></label>
+            <label>Rosa <input id="roster-target-input" type="number" min="1" max="40" data-admin-control /></label>
+            <label>Titolari <input id="starters-input" type="number" min="1" max="12" data-admin-control /></label>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Tappa</th><th>Nome</th><th>Partenza</th><th>Fonte</th></tr>
+              </thead>
+              <tbody id="stage-editor"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel admin-panel">
+          <div class="panel-head">
+            <h2>Schema punti</h2>
+            <button id="add-rule" type="button" data-admin-only>Aggiungi codice</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Codice</th><th>Punti</th><th></th></tr>
+              </thead>
+              <tbody id="points-editor"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section id="auction" class="view">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Asta</h2>
+            <div class="panel-actions">
+              <button id="check-startlist" type="button" data-admin-only>Controlla startlist PCS</button>
+              <button id="add-team" type="button" class="primary">Aggiungi squadra</button>
+            </div>
+          </div>
+          <div id="auction-lock-note" class="notice"></div>
+          <div id="startlist-check-note" class="notice"></div>
+          <div id="auction-board" class="editor-list"></div>
+        </section>
+      </section>
+
+      <section id="formation" class="view">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Formazione</h2>
+            <div class="panel-actions">
+              <select id="formation-team" aria-label="Squadra formazione"></select>
+            </div>
+          </div>
+          <div id="formation-timing" class="notice"></div>
+          <div id="formation-board" class="formation-board"></div>
+        </section>
+      </section>
+
+      <section id="scoring" class="view">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Punteggi</h2>
+            <div class="panel-actions">
+              <select id="scoring-stage" aria-label="Tappa punteggi"></select>
+              <button type="button" id="fetch-pcs-scoring">Scarica punteggi PCS</button>
+            </div>
+          </div>
+          <div class="quick-score">
+            <input id="scoring-rider-input" list="rider-suggestions" placeholder="Corridore" aria-label="Corridore" />
+            <input id="scoring-code-input" placeholder="Codice" aria-label="Codice punteggio" />
+            <button id="add-scoring-code" type="button">Aggiungi</button>
+            <datalist id="rider-suggestions"></datalist>
+          </div>
+          <div class="table-wrap">
+            <table class="scoring-table">
+              <thead>
+                <tr><th>Corridore</th><th>Tappa</th><th>Punti</th><th>Risultato</th><th>Commenti</th></tr>
+              </thead>
+              <tbody id="scoring-editor"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section id="point-scheme" class="view">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Schema punti</h2>
+          </div>
+          <div class="table-wrap">
+            <table class="point-scheme-table">
+              <thead>
+                <tr><th>Codice</th><th>Punti</th></tr>
+              </thead>
+              <tbody id="point-scheme-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section id="stage-summary" class="view">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Tappa</h2>
+            <div class="panel-actions">
+              <button id="toggle-stage-teams" type="button">Espandi squadre</button>
+              <select id="stage-summary-stage" aria-label="Tappa riepilogo"></select>
+            </div>
+          </div>
+          <div id="stage-summary-board" class="editor-list"></div>
+        </section>
+      </section>
+
+      <section id="standings" class="view">
+        <section class="panel standings-layout">
+          <div class="panel-head">
+            <h2>Classifica</h2>
+            <div class="panel-actions">
+              <button id="toggle-standings-teams" type="button">Espandi Squadre</button>
+            </div>
+          </div>
+          <div class="standings-board">
+            <div class="table-wrap">
+              <table class="standings-header-table">
+                <thead>
+                  <tr><th></th><th>Squadra</th><th>Punti</th></tr>
+                </thead>
+              </table>
+            </div>
+            <div id="standings-body" class="standings-card-list editor-list"></div>
+          </div>
+        </section>
+      </section>
+
+      <section id="albo" class="view">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>Albo d'oro</h2>
+            <button id="import-history" type="button" data-admin-only>Importa edizioni storiche</button>
+          </div>
+          <div class="subtabs" aria-label="Albo d'oro">
+            <button type="button" class="subtab active" data-albo-view="podi">Storico Podi</button>
+            <button type="button" class="subtab" data-albo-view="classifica">Classifica</button>
+          </div>
+          <div id="albo-podi" class="albo-pane active">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Edizione</th><th>1°</th><th>2°</th><th>3°</th></tr>
+                </thead>
+                <tbody id="albo-editions"></tbody>
+              </table>
+            </div>
+          </div>
+          <div id="albo-classifica" class="albo-pane">
+            <div class="table-wrap">
+              <table class="albo-classifica-table">
+                <thead>
+                  <tr><th>Nome</th><th>Partecipazioni</th><th>1°</th><th>2°</th><th>3°</th></tr>
+                </thead>
+                <tbody id="albo-medals"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <dialog id="admin-dialog">
+      <form method="dialog" class="admin-dialog-form">
+        <h2>Modalita admin</h2>
+        <p id="admin-status-text"></p>
+        <input id="admin-password" type="password" placeholder="Password" autocomplete="current-password" />
+        <div class="dialog-actions">
+          <button id="admin-cancel" type="button">Annulla</button>
+          <button id="admin-logout" type="button">Esci admin</button>
+          <button id="admin-login" type="button" class="primary">Entra</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="new-tour-dialog">
+      <form method="dialog" class="admin-dialog-form">
+        <h2>Nuovo fanta-giro</h2>
+        <label>Gara
+          <select id="new-tour-race">
+            <option value="tour-de-france">Tour de France</option>
+            <option value="giro-d-italia">Giro d'Italia</option>
+            <option value="vuelta-a-espana">Vuelta a Espana</option>
+          </select>
+        </label>
+        <label>Anno <input id="new-tour-year" type="number" min="1900" max="2100" /></label>
+        <label>Tappe <input id="new-tour-stages" type="number" min="1" max="30" value="21" /></label>
+        <div class="dialog-actions">
+          <button id="new-tour-cancel" type="button">Annulla</button>
+          <button id="new-tour-create" type="button" class="primary">Crea</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

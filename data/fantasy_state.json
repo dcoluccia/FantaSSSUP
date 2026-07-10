@@ -1,0 +1,1323 @@
+{
+  "auction_entries": [],
+  "lineups": {
+    "team-51e96833": {
+      "6": {
+        "MARTINEZ": "X",
+        "POGACAR": "X"
+      }
+    },
+    "team-fb4534bc": {
+      "6": {
+        "VINGEGAARD": "C"
+      }
+    }
+  },
+  "meta": {
+    "created_at": "2026-07-10T09:55:39+00:00",
+    "last_pcs_scoring_fetch": {
+      "fetched_at": "2026-07-10T13:59:53+00:00",
+      "stage": 1,
+      "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-1"
+    },
+    "point_scale_source": "fantatour2026.xlsx",
+    "race_name": "Tour de France",
+    "race_slug": "tour-de-france",
+    "saved_at": "2026-07-10T19:03:37+00:00",
+    "state_version": 2,
+    "title": "FantaTour",
+    "tour_id": "tour-de-france-2026",
+    "year": 2026
+  },
+  "point_rules": [
+    {
+      "code": "C1",
+      "points": 40
+    },
+    {
+      "code": "C2",
+      "points": 30
+    },
+    {
+      "code": "C3",
+      "points": 25
+    },
+    {
+      "code": "C4",
+      "points": 21
+    },
+    {
+      "code": "C5",
+      "points": 18
+    },
+    {
+      "code": "C6",
+      "points": 15
+    },
+    {
+      "code": "C7",
+      "points": 13
+    },
+    {
+      "code": "C8",
+      "points": 11
+    },
+    {
+      "code": "C9",
+      "points": 9
+    },
+    {
+      "code": "C10",
+      "points": 7
+    },
+    {
+      "code": "C11",
+      "points": 5
+    },
+    {
+      "code": "C12",
+      "points": 4
+    },
+    {
+      "code": "C13",
+      "points": 3
+    },
+    {
+      "code": "C14",
+      "points": 2
+    },
+    {
+      "code": "C15",
+      "points": 1
+    },
+    {
+      "code": "GPM11",
+      "points": 12
+    },
+    {
+      "code": "GPM12",
+      "points": 9
+    },
+    {
+      "code": "GPM13",
+      "points": 6
+    },
+    {
+      "code": "GPM14",
+      "points": 4
+    },
+    {
+      "code": "GPM15",
+      "points": 2
+    },
+    {
+      "code": "GPM21",
+      "points": 9
+    },
+    {
+      "code": "GPM22",
+      "points": 6
+    },
+    {
+      "code": "GPM23",
+      "points": 4
+    },
+    {
+      "code": "GPM24",
+      "points": 2
+    },
+    {
+      "code": "GPM31",
+      "points": 3
+    },
+    {
+      "code": "GPM32",
+      "points": 1
+    },
+    {
+      "code": "GPM41",
+      "points": 2
+    },
+    {
+      "code": "SHD1",
+      "points": 18
+    },
+    {
+      "code": "SHD2",
+      "points": 15
+    },
+    {
+      "code": "SHD3",
+      "points": 12
+    },
+    {
+      "code": "SHD4",
+      "points": 9
+    },
+    {
+      "code": "SHD5",
+      "points": 6
+    },
+    {
+      "code": "SHD6",
+      "points": 3
+    },
+    {
+      "code": "TV1",
+      "points": 8
+    },
+    {
+      "code": "TV2",
+      "points": 5
+    },
+    {
+      "code": "TV3",
+      "points": 3
+    },
+    {
+      "code": "TV4",
+      "points": 2
+    },
+    {
+      "code": "TV5",
+      "points": 1
+    },
+    {
+      "code": "G",
+      "points": 10
+    },
+    {
+      "code": "GN",
+      "points": 20
+    },
+    {
+      "code": "B",
+      "points": 5
+    },
+    {
+      "code": "BN",
+      "points": 10
+    },
+    {
+      "code": "V",
+      "points": 5
+    },
+    {
+      "code": "VN",
+      "points": 10
+    },
+    {
+      "code": "P",
+      "points": 5
+    },
+    {
+      "code": "PN",
+      "points": 10
+    },
+    {
+      "code": "COMB",
+      "points": 5
+    },
+    {
+      "code": "RIT",
+      "points": -20
+    },
+    {
+      "code": "GEN15",
+      "points": 10
+    },
+    {
+      "code": "GEN14",
+      "points": 15
+    },
+    {
+      "code": "GEN13",
+      "points": 20
+    },
+    {
+      "code": "GEN12",
+      "points": 25
+    },
+    {
+      "code": "GEN11",
+      "points": 30
+    },
+    {
+      "code": "GEN10",
+      "points": 35
+    },
+    {
+      "code": "GEN9",
+      "points": 45
+    },
+    {
+      "code": "GEN8",
+      "points": 60
+    },
+    {
+      "code": "GEN7",
+      "points": 75
+    },
+    {
+      "code": "GEN6",
+      "points": 90
+    },
+    {
+      "code": "GEN5",
+      "points": 120
+    },
+    {
+      "code": "GEN4",
+      "points": 150
+    },
+    {
+      "code": "GEN3",
+      "points": 190
+    },
+    {
+      "code": "GEN2",
+      "points": 230
+    },
+    {
+      "code": "GEN1",
+      "points": 300
+    },
+    {
+      "code": "BI1",
+      "points": 100
+    },
+    {
+      "code": "BI2",
+      "points": 80
+    },
+    {
+      "code": "BI3",
+      "points": 60
+    },
+    {
+      "code": "BI4",
+      "points": 40
+    },
+    {
+      "code": "BI5",
+      "points": 20
+    },
+    {
+      "code": "PO1",
+      "points": 100
+    },
+    {
+      "code": "PO2",
+      "points": 80
+    },
+    {
+      "code": "PO3",
+      "points": 60
+    },
+    {
+      "code": "PO4",
+      "points": 40
+    },
+    {
+      "code": "PO5",
+      "points": 20
+    },
+    {
+      "code": "VE1",
+      "points": 100
+    },
+    {
+      "code": "VE2",
+      "points": 80
+    },
+    {
+      "code": "VE3",
+      "points": 60
+    },
+    {
+      "code": "VE4",
+      "points": 40
+    },
+    {
+      "code": "VE5",
+      "points": 20
+    },
+    {
+      "code": "FUGA_G",
+      "points": 50
+    },
+    {
+      "code": "NERA",
+      "points": 10
+    },
+    {
+      "code": "AB1",
+      "points": 3
+    },
+    {
+      "code": "AB2",
+      "points": 2
+    },
+    {
+      "code": "AB3",
+      "points": 1
+    },
+    {
+      "code": "HC1",
+      "points": 15
+    },
+    {
+      "code": "HC2",
+      "points": 12
+    },
+    {
+      "code": "HC3",
+      "points": 9
+    },
+    {
+      "code": "HC4",
+      "points": 6
+    },
+    {
+      "code": "HC5",
+      "points": 4
+    },
+    {
+      "code": "HC6",
+      "points": 2
+    },
+    {
+      "code": "GEN16",
+      "points": 7
+    },
+    {
+      "code": "GEN17",
+      "points": 5
+    },
+    {
+      "code": "GEN18",
+      "points": 3
+    },
+    {
+      "code": "GEN19",
+      "points": 2
+    },
+    {
+      "code": "GEN20",
+      "points": 1
+    },
+    {
+      "code": "CS1",
+      "points": 20
+    },
+    {
+      "code": "CS2",
+      "points": 10
+    },
+    {
+      "code": "CS3",
+      "points": 5
+    }
+  ],
+  "result_comments": {
+    "1": {
+      "POGACAR": "PCS CS3: team time trial",
+      "VINGEGAARD": "PCS CS1: team time trial"
+    },
+    "2": {
+      "MARTINEZ": "PCS C8: stage classification",
+      "POGACAR": "PCS GPM32: KOM sprint category 3; PCS C2: stage classification",
+      "VINGEGAARD": "PCS C4: stage classification; PCS PN: mountain classification"
+    },
+    "3": {
+      "POGACAR": "PCS GPM31: KOM sprint category 3; PCS C1: stage classification"
+    },
+    "5": {},
+    "6": {
+      "MARTINEZ": "PCS GPM11: KOM sprint category 1; PCS HC6: KOM sprint category HC; PCS C10: stage classification",
+      "POGACAR": "PCS GPM21: KOM sprint category 2; PCS C1: stage classification; PCS HC1: KOM sprint category HC; PCS COMB: most combative rider; PCS GN: general classification; PCS PN: mountain classification",
+      "VINGEGAARD": "PCS HC2: KOM sprint category HC; PCS GPM22: KOM sprint category 2; PCS C2: stage classification"
+    }
+  },
+  "results": {
+    "1": {
+      "POGACAR": [
+        "CS3"
+      ],
+      "VINGEGAARD": [
+        "CS1"
+      ]
+    },
+    "2": {
+      "MARTINEZ": [
+        "C8"
+      ],
+      "POGACAR": [
+        "GPM32",
+        "C2"
+      ],
+      "VINGEGAARD": [
+        "C4",
+        "PN"
+      ]
+    },
+    "3": {
+      "POGACAR": [
+        "GPM31",
+        "C1"
+      ]
+    },
+    "5": {},
+    "6": {
+      "MARTINEZ": [
+        "GPM11",
+        "HC6",
+        "C10"
+      ],
+      "POGACAR": [
+        "GPM21",
+        "C1",
+        "HC1",
+        "COMB",
+        "GN",
+        "PN"
+      ],
+      "VINGEGAARD": [
+        "HC2",
+        "GPM22",
+        "C2"
+      ]
+    }
+  },
+  "rider_seed_totals": {},
+  "scoring_order": {
+    "1": [
+      "VINGEGAARD",
+      "POGACAR"
+    ],
+    "2": [
+      "POGACAR",
+      "VINGEGAARD",
+      "MARTINEZ"
+    ],
+    "3": [
+      "POGACAR"
+    ],
+    "6": [
+      "MARTINEZ",
+      "POGACAR",
+      "VINGEGAARD"
+    ]
+  },
+  "scoring_source_order": {
+    "1": [
+      {
+        "code": "CS1",
+        "order": 0,
+        "rank": 1,
+        "rider": "VINGEGAARD",
+        "source": "team time trial",
+        "source_type": "stage"
+      },
+      {
+        "code": "CS3",
+        "order": 1,
+        "rank": 3,
+        "rider": "POGACAR",
+        "source": "team time trial",
+        "source_type": "stage"
+      }
+    ],
+    "2": [
+      {
+        "code": "GPM32",
+        "order": 0,
+        "rank": 2,
+        "rider": "POGACAR",
+        "source": "KOM sprint category 3",
+        "source_type": "complementary"
+      },
+      {
+        "code": "C2",
+        "order": 1,
+        "rank": 2,
+        "rider": "POGACAR",
+        "source": "stage classification",
+        "source_type": "stage"
+      },
+      {
+        "code": "C4",
+        "order": 2,
+        "rank": 4,
+        "rider": "VINGEGAARD",
+        "source": "stage classification",
+        "source_type": "stage"
+      },
+      {
+        "code": "C8",
+        "order": 3,
+        "rank": 8,
+        "rider": "MARTINEZ",
+        "source": "stage classification",
+        "source_type": "stage"
+      },
+      {
+        "code": "PN",
+        "order": 4,
+        "rank": 1,
+        "rider": "VINGEGAARD",
+        "source": "mountain classification",
+        "source_type": "jersey"
+      }
+    ]
+  },
+  "settings": {
+    "starters_per_stage": 9,
+    "target_riders_per_team": 14,
+    "team_budget": 250
+  },
+  "stages": [
+    {
+      "end_time": null,
+      "id": 1,
+      "locked": false,
+      "name": "Stage 1",
+      "pcs": {
+        "arrival": "Barcelona",
+        "date": "04 July 2026",
+        "departure": "Barcelona",
+        "distance": "19.6 km",
+        "fetched_at": "2026-07-10T09:57:50+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "16",
+        "start_time": "17:05",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-1"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-1",
+      "start_time": "2026-07-04T17:05"
+    },
+    {
+      "end_time": null,
+      "id": 2,
+      "locked": false,
+      "name": "Stage 2",
+      "pcs": {
+        "arrival": "Barcelona",
+        "date": "05 July 2026",
+        "departure": "Tarragona",
+        "distance": "168.5 km",
+        "fetched_at": "2026-07-10T09:57:50+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "137",
+        "start_time": "13:55",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-2"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-2",
+      "start_time": "2026-07-05T13:55"
+    },
+    {
+      "end_time": null,
+      "id": 3,
+      "locked": false,
+      "name": "Stage 3",
+      "pcs": {
+        "arrival": "Les Angles",
+        "date": "06 July 2026",
+        "departure": "Granollers",
+        "distance": "195.9 km",
+        "fetched_at": "2026-07-10T09:57:51+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "185",
+        "start_time": "12:20",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-3"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-3",
+      "start_time": "2026-07-06T12:20"
+    },
+    {
+      "end_time": null,
+      "id": 4,
+      "locked": false,
+      "name": "Stage 4",
+      "pcs": {
+        "arrival": "Foix",
+        "date": "07 July 2026",
+        "departure": "Carcassonne",
+        "distance": "181.9 km",
+        "fetched_at": "2026-07-10T09:57:51+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "108",
+        "start_time": "13:25",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-4"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-4",
+      "start_time": "2026-07-07T13:25"
+    },
+    {
+      "end_time": null,
+      "id": 5,
+      "locked": false,
+      "name": "Stage 5",
+      "pcs": {
+        "arrival": "Pau",
+        "date": "08 July 2026",
+        "departure": "Lannemezan",
+        "distance": "158.3 km",
+        "fetched_at": "2026-07-10T09:57:52+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "58",
+        "start_time": "14:15",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-5"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-5",
+      "start_time": "2026-07-08T14:15"
+    },
+    {
+      "end_time": null,
+      "id": 6,
+      "locked": false,
+      "name": "Stage 6",
+      "pcs": {
+        "arrival": "Gavarnie-Gèdre",
+        "date": "09 July 2026",
+        "departure": "Pau",
+        "distance": "186.2 km",
+        "fetched_at": "2026-07-10T09:57:52+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "316",
+        "start_time": "12:40",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-6"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-6",
+      "start_time": "2026-07-09T12:40"
+    },
+    {
+      "end_time": null,
+      "id": 7,
+      "locked": false,
+      "name": "Stage 7",
+      "pcs": {
+        "arrival": "Bordeaux",
+        "date": "10 July 2026",
+        "departure": "Hagetmau",
+        "distance": "175.1 km",
+        "fetched_at": "2026-07-10T09:57:52+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "13",
+        "start_time": "13:25",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-7"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-7",
+      "start_time": "2026-07-10T13:25"
+    },
+    {
+      "end_time": null,
+      "id": 8,
+      "locked": false,
+      "name": "Stage 8",
+      "pcs": {
+        "arrival": "Bergerac",
+        "date": "11 July 2026",
+        "departure": "Périgueux",
+        "distance": "180.4 km",
+        "fetched_at": "2026-07-10T09:57:53+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "30",
+        "start_time": "13:25",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-8"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-8",
+      "start_time": "2026-07-11T13:25"
+    },
+    {
+      "end_time": null,
+      "id": 9,
+      "locked": false,
+      "name": "Stage 9",
+      "pcs": {
+        "arrival": "Ussel",
+        "date": "12 July 2026",
+        "departure": "Malemort",
+        "distance": "185.5 km",
+        "fetched_at": "2026-07-10T09:57:53+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "124",
+        "start_time": "13:45",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-9"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-9",
+      "start_time": "2026-07-12T13:45"
+    },
+    {
+      "end_time": null,
+      "id": 10,
+      "locked": false,
+      "name": "Stage 10",
+      "pcs": {
+        "arrival": "Le Lioran",
+        "date": "14 July 2026",
+        "departure": "Aurillac",
+        "distance": "166.6 km",
+        "fetched_at": "2026-07-10T09:57:53+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "261",
+        "start_time": "13:25",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-10"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-10",
+      "start_time": "2026-07-14T13:25"
+    },
+    {
+      "end_time": null,
+      "id": 11,
+      "locked": false,
+      "name": "Stage 11",
+      "pcs": {
+        "arrival": "Nevers",
+        "date": "15 July 2026",
+        "departure": "Vichy",
+        "distance": "161.3 km",
+        "fetched_at": "2026-07-10T09:57:53+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "32",
+        "start_time": "14:05",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-11"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-11",
+      "start_time": "2026-07-15T14:05"
+    },
+    {
+      "end_time": null,
+      "id": 12,
+      "locked": false,
+      "name": "Stage 12",
+      "pcs": {
+        "arrival": "Chalon-sur-Saône",
+        "date": "16 July 2026",
+        "departure": "Circuit Nevers Magny-Cours",
+        "distance": "179.1 km",
+        "fetched_at": "2026-07-10T09:57:53+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "37",
+        "start_time": "13:40",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-12"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-12",
+      "start_time": "2026-07-16T13:40"
+    },
+    {
+      "end_time": null,
+      "id": 13,
+      "locked": false,
+      "name": "Stage 13",
+      "pcs": {
+        "arrival": "Belfort",
+        "date": "17 July 2026",
+        "departure": "Dole",
+        "distance": "205.8 km",
+        "fetched_at": "2026-07-10T09:57:53+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "109",
+        "start_time": "13:20",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-13"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-13",
+      "start_time": "2026-07-17T13:20"
+    },
+    {
+      "end_time": null,
+      "id": 14,
+      "locked": false,
+      "name": "Stage 14",
+      "pcs": {
+        "arrival": "Le Markstein",
+        "date": "18 July 2026",
+        "departure": "Mulhouse",
+        "distance": "155.3 km",
+        "fetched_at": "2026-07-10T09:57:53+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "332",
+        "start_time": "13:30",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-14"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-14",
+      "start_time": "2026-07-18T13:30"
+    },
+    {
+      "end_time": null,
+      "id": 15,
+      "locked": false,
+      "name": "Stage 15",
+      "pcs": {
+        "arrival": "Plateau de Solaison",
+        "date": "19 July 2026",
+        "departure": "Champagnole",
+        "distance": "183.9 km",
+        "fetched_at": "2026-07-10T09:57:54+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "382",
+        "start_time": "13:20",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-15"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-15",
+      "start_time": "2026-07-19T13:20"
+    },
+    {
+      "end_time": null,
+      "id": 16,
+      "locked": false,
+      "name": "Stage 16",
+      "pcs": {
+        "arrival": "Thonon-les-Bains",
+        "date": "21 July 2026",
+        "departure": "Évian-les-Bains",
+        "distance": "26.1 km",
+        "fetched_at": "2026-07-10T09:57:54+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "40",
+        "start_time": "13:00",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-16"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-16",
+      "start_time": "2026-07-21T13:00"
+    },
+    {
+      "end_time": null,
+      "id": 17,
+      "locked": false,
+      "name": "Stage 17",
+      "pcs": {
+        "arrival": "Voiron",
+        "date": "22 July 2026",
+        "departure": "Chambéry",
+        "distance": "174.7 km",
+        "fetched_at": "2026-07-10T09:57:54+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "70",
+        "start_time": "13:35",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-17"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-17",
+      "start_time": "2026-07-22T13:35"
+    },
+    {
+      "end_time": null,
+      "id": 18,
+      "locked": false,
+      "name": "Stage 18",
+      "pcs": {
+        "arrival": "Orcières-Merlette",
+        "date": "23 July 2026",
+        "departure": "Voiron",
+        "distance": "185.2 km",
+        "fetched_at": "2026-07-10T09:57:54+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "233",
+        "start_time": "12:50",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-18"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-18",
+      "start_time": "2026-07-23T12:50"
+    },
+    {
+      "end_time": null,
+      "id": 19,
+      "locked": false,
+      "name": "Stage 19",
+      "pcs": {
+        "arrival": "Alpe d'Huez",
+        "date": "24 July 2026",
+        "departure": "Gap",
+        "distance": "127.9 km",
+        "fetched_at": "2026-07-10T09:57:54+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "357",
+        "start_time": "14:15",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-19"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-19",
+      "start_time": "2026-07-24T14:15"
+    },
+    {
+      "end_time": null,
+      "id": 20,
+      "locked": false,
+      "name": "Stage 20",
+      "pcs": {
+        "arrival": "Alpe d'Huez",
+        "date": "25 July 2026",
+        "departure": "Le Bourg d'Oisans",
+        "distance": "170.9 km",
+        "fetched_at": "2026-07-10T09:57:54+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "438",
+        "start_time": "11:30",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-20"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-20",
+      "start_time": "2026-07-25T11:30"
+    },
+    {
+      "end_time": null,
+      "id": 21,
+      "locked": false,
+      "name": "Stage 21",
+      "pcs": {
+        "arrival": "Paris",
+        "date": "26 July 2026",
+        "departure": "Thoiry",
+        "distance": "133 km",
+        "fetched_at": "2026-07-10T09:57:55+00:00",
+        "parcours_type": "Gradient final km:",
+        "profile_score": "40",
+        "start_time": "16:25",
+        "title": "2026   »    113th Tour de France (2.UWT)",
+        "url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-21"
+      },
+      "source_url": "https://www.procyclingstats.com/race/tour-de-france/2026/stage-21",
+      "start_time": "2026-07-26T16:25"
+    },
+    {
+      "end_time": null,
+      "id": 22,
+      "locked": false,
+      "name": "General Classifications",
+      "source_url": "",
+      "start_time": null
+    }
+  ],
+  "teams": [
+    {
+      "budget": 250,
+      "color": "#3D85C6",
+      "id": "team-51e96833",
+      "name": "fed",
+      "riders": [
+        {
+          "id": "team-51e96833-681e310b-bb2e-49aa-80ae-f7e10639599e",
+          "name": "POGACAR",
+          "price": 1
+        },
+        {
+          "id": "team-51e96833-6dde0526-dfd5-4e96-87bf-ab7f112edbaf",
+          "name": "MARTINEZ",
+          "price": 0
+        },
+        {
+          "id": "team-51e96833-897e69a2-96ac-4363-a96c-2164df2d7379",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-51e96833-e34ece5f-f2d4-4eef-bd6a-7633387f7b4f",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-51e96833-713dcea7-5c22-46cd-aae8-6f4548d21305",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-51e96833-aae50e64-8cb7-4bb1-baae-5775256cee29",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-51e96833-f77c6d5b-1add-4cb3-9b3b-9eeef4a04422",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-51e96833-a79c40ff-dbb6-483a-9103-637f4be31d5e",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-51e96833-524abd9b-929e-4850-a08e-a732c9a527e9",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-51e96833-e2d40b24-1e33-4b2d-81c7-da40eceb1a5d",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-51e96833-62a997c1-ccfd-47d7-811b-0c4d4c08c98c",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-51e96833-b1e9052c-f560-476b-aefa-6720bbac2c4b",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-51e96833-2a3eb18c-d000-4d2d-ac44-37f07b108c13",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-51e96833-3fbc544f-5377-4b44-a014-365d738dc238",
+          "name": "",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "budget": 250,
+      "color": "#c73d52",
+      "id": "team-fb4534bc",
+      "name": "avide",
+      "riders": [
+        {
+          "id": "team-fb4534bc-f6427744-205b-4f1e-bb82-d9d0fc55406a",
+          "name": "VINGEGAARD",
+          "price": 0
+        },
+        {
+          "id": "team-fb4534bc-7571512d-c447-44bd-ae1b-12107bf9da7d",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-fb4534bc-aa16be45-41ca-4efd-8f92-c075b5439f9a",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-fb4534bc-dbf54f54-e421-474c-9a9b-5bb8f77c7d26",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-fb4534bc-b5950723-e3e4-4ca5-bfd5-ac6574f7aad4",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-fb4534bc-0ac1bf01-3714-40f0-bac7-78cc32b6f542",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-fb4534bc-ee2824a4-1810-43d7-a719-e1a5dc9cf660",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-fb4534bc-c3ca2fc8-1465-4188-a4e5-6cb878bd0235",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-fb4534bc-95b289a0-e1d2-409b-9769-7c466574feda",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-fb4534bc-e1520dc3-f83c-407b-af8a-a292887fe956",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-fb4534bc-a94c7ac8-8feb-4844-93fd-f02aa971e5ef",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-fb4534bc-56a1fdf7-6f89-484c-8a43-07d15676c5f9",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-fb4534bc-2a9feb22-2479-4915-b4f2-33ed42557ad2",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-fb4534bc-7bdba059-d0b9-40fe-a73d-8dd3ec3a95a3",
+          "name": "",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "budget": 250,
+      "color": "#3dc740",
+      "id": "team-5aee5661",
+      "name": "sindaco",
+      "riders": [
+        {
+          "id": "team-5aee5661-147fc17c-4236-40e7-9a3d-e4de4c23a450",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-28e10dc9-5af6-4603-a8c0-e7cafca08f35",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-10070968-ab2f-4137-865d-a9f63e8b9aa4",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-5016314f-b0e7-4834-809e-ed0e91aed264",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-f2d970d5-6e0b-4842-acc4-49366adcca42",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-2f3840c2-f6fa-4a8e-8de1-25fb8728f57f",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-c3dc9d15-a9e6-49cc-8671-eae467c5110b",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-6641c337-f767-46d4-9d32-acd5ba8e183e",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-3e5699a8-88aa-4116-81b0-25d5cb5a5634",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-2a322d88-89df-4e05-8656-0b21fac4b23a",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-0cba199e-6a65-4039-bf56-9daafd74fe46",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-d91c921d-c5fc-4d2f-a0ff-b29b626bda44",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-97f59ced-3bc0-4a30-9698-513906af8e84",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-5aee5661-d1c5f599-5793-4f55-a70f-6bcd1a3d37b8",
+          "name": "",
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "team-8842c6bf",
+      "name": "rino",
+      "color": "#9a0e0e",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "team-8842c6bf-dd6720e7-32a5-4687-bdc7-875f597de805",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-e031e5f0-ea67-47c5-ad14-4f92d2c52fa7",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-89924fac-ad86-4ede-ae8d-9f92cd0314d0",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-95fb6ee5-e5a2-4ae1-8bc7-fa46994ecc33",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-737e9ca0-d4be-42b5-8853-47361db4d84d",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-8493f0b9-bffd-4f18-8285-15042bda5dfc",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-804f52c6-914f-42f3-b7a5-9ebfc36c253d",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-6e0c49fd-e3ca-4597-a9ae-a9610f7c4d7b",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-fb211b21-0bb4-4a3c-bd30-2905579e89a5",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-19fea719-3a0b-4d2c-9e84-b33cb4d36f92",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-9559ff76-0a14-4d5d-808f-567e97b1cb4a",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-48ec26f4-a942-4b5d-ace9-53f5f9ac4f61",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-4c066e98-d529-406d-a76a-048ce77b2dbd",
+          "name": "",
+          "price": 1
+        },
+        {
+          "id": "team-8842c6bf-54e79a5c-d01f-4bac-823e-d1eed4e456fa",
+          "name": "",
+          "price": 0
+        }
+      ]
+    }
+  ]
+}

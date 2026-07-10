@@ -1,0 +1,7 @@
+beautifulsoup4
+curl_cffi
+Flask
+gunicorn
+openpyxl
+psycopg[binary]
+requests

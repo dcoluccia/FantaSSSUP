@@ -1,0 +1,2875 @@
+{
+  "meta": {
+    "state_version": 2,
+    "tour_id": "tour-de-france-2018",
+    "title": "FantaTour",
+    "race_slug": "tour-de-france",
+    "race_name": "Tour de France",
+    "year": 2018,
+    "historical": true,
+    "source_url": "https://docs.google.com/spreadsheets/d/1631Y6tvqIxS11coRRvrWYifWGGV0GOvwGHu9YFysocA/edit#gid=496643987",
+    "source_workbook": "tour-de-france-2018.xlsx"
+  },
+  "settings": {
+    "team_budget": 250,
+    "target_riders_per_team": 14,
+    "starters_per_stage": 9
+  },
+  "teams": [
+    {
+      "id": "crackorroni",
+      "name": "crackorroni",
+      "color": "#F1C232",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "crackorroni-sagan",
+          "name": "SAGAN",
+          "price": 138.0
+        },
+        {
+          "id": "crackorroni-d-martin",
+          "name": "D. MARTIN",
+          "price": 17.0
+        },
+        {
+          "id": "crackorroni-quintana",
+          "name": "QUINTANA",
+          "price": 83.0
+        },
+        {
+          "id": "crackorroni-lampaert",
+          "name": "LAMPAERT",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-andersen",
+          "name": "ANDERSEN",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-atapuma",
+          "name": "ATAPUMA",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-naesen",
+          "name": "NAESEN",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-castroviejo",
+          "name": "CASTROVIEJO",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-amador",
+          "name": "AMADOR",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-bevin",
+          "name": "BEVIN",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-bodnar",
+          "name": "BODNAR",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-theuns",
+          "name": "THEUNS",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-vanendert",
+          "name": "VANENDERT",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-vuillermoz",
+          "name": "VUILLERMOZ",
+          "price": 1.0
+        },
+        {
+          "id": "crackorroni-sanchez",
+          "name": "SANCHEZ",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": "mikado",
+      "name": "mikado",
+      "color": "#6D9EEB",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "mikado-alaphilippe",
+          "name": "ALAPHILIPPE",
+          "price": 31.0
+        },
+        {
+          "id": "mikado-gaviria",
+          "name": "GAVIRIA",
+          "price": 84.0
+        },
+        {
+          "id": "mikado-bardet",
+          "name": "BARDET",
+          "price": 105.0
+        },
+        {
+          "id": "mikado-kruijsvijk",
+          "name": "KRUIJSVIJK",
+          "price": 5.0
+        },
+        {
+          "id": "mikado-laporte",
+          "name": "LAPORTE",
+          "price": 5.0
+        },
+        {
+          "id": "mikado-colbrelli",
+          "name": "COLBRELLI",
+          "price": 5.0
+        },
+        {
+          "id": "mikado-i-izaguirre",
+          "name": "I. IZAGUIRRE",
+          "price": 2.0
+        },
+        {
+          "id": "mikado-gaudu",
+          "name": "GAUDU",
+          "price": 3.0
+        },
+        {
+          "id": "mikado-fuglsang",
+          "name": "FUGLSANG",
+          "price": 4.0
+        },
+        {
+          "id": "mikado-herrada",
+          "name": "HERRADA",
+          "price": 1.0
+        },
+        {
+          "id": "mikado-rolland",
+          "name": "ROLLAND",
+          "price": 1.0
+        },
+        {
+          "id": "mikado-martinez",
+          "name": "MARTINEZ",
+          "price": 1.0
+        },
+        {
+          "id": "mikado-valgren",
+          "name": "VALGREN",
+          "price": 1.0
+        },
+        {
+          "id": "mikado-van-garderen",
+          "name": "VAN GARDEREN",
+          "price": 1.0
+        },
+        {
+          "id": "mikado-terpstra",
+          "name": "TERPSTRA",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": "rino",
+      "name": "rino",
+      "color": "#6AA84F",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "rino-froome",
+          "name": "FROOME",
+          "price": 104.0
+        },
+        {
+          "id": "rino-van-avermaet",
+          "name": "VAN AVERMAET",
+          "price": 10.0
+        },
+        {
+          "id": "rino-degenkolb",
+          "name": "DEGENKOLB",
+          "price": 2.0
+        },
+        {
+          "id": "rino-latour",
+          "name": "LATOUR",
+          "price": 2.0
+        },
+        {
+          "id": "rino-yates",
+          "name": "YATES",
+          "price": 13.0
+        },
+        {
+          "id": "rino-zakarin",
+          "name": "ZAKARIN",
+          "price": 33.0
+        },
+        {
+          "id": "rino-caruso",
+          "name": "CARUSO",
+          "price": 1.0
+        },
+        {
+          "id": "rino-kittel",
+          "name": "KITTEL",
+          "price": 59.0
+        },
+        {
+          "id": "rino-greipel",
+          "name": "GREIPEL",
+          "price": 10.0
+        },
+        {
+          "id": "rino-cort-nielsen",
+          "name": "CORT NIELSEN",
+          "price": 8.0
+        },
+        {
+          "id": "rino-nieve",
+          "name": "NIEVE",
+          "price": 1.0
+        },
+        {
+          "id": "rino-taaramae",
+          "name": "TAARAMAE",
+          "price": 2.0
+        },
+        {
+          "id": "rino-boudat",
+          "name": "BOUDAT",
+          "price": 1.0
+        },
+        {
+          "id": "rino-gesink",
+          "name": "GESINK",
+          "price": 2.0
+        },
+        {
+          "id": "rino-vanmarcke",
+          "name": "VANMARCKE",
+          "price": 2.0
+        }
+      ]
+    },
+    {
+      "id": "tommi",
+      "name": "tommi",
+      "color": "#E69138",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "tommi-demare",
+          "name": "DEMARE",
+          "price": 40.0
+        },
+        {
+          "id": "tommi-mollema",
+          "name": "MOLLEMA",
+          "price": 4.0
+        },
+        {
+          "id": "tommi-bernal",
+          "name": "BERNAL",
+          "price": 34.0
+        },
+        {
+          "id": "tommi-calmejane",
+          "name": "CALMEJANE",
+          "price": 9.0
+        },
+        {
+          "id": "tommi-pasqualon",
+          "name": "PASQUALON",
+          "price": 1.0
+        },
+        {
+          "id": "tommi-gilbert",
+          "name": "GILBERT",
+          "price": 5.0
+        },
+        {
+          "id": "tommi-pauwels",
+          "name": "PAUWELS",
+          "price": 2.0
+        },
+        {
+          "id": "tommi-g-martin",
+          "name": "G. MARTIN",
+          "price": 1.0
+        },
+        {
+          "id": "tommi-stuyven",
+          "name": "STUYVEN",
+          "price": 2.0
+        },
+        {
+          "id": "tommi-kung",
+          "name": "KUNG",
+          "price": 1.0
+        },
+        {
+          "id": "tommi-porte",
+          "name": "PORTE",
+          "price": 100.0
+        },
+        {
+          "id": "tommi-cavendish",
+          "name": "CAVENDISH",
+          "price": 22.0
+        },
+        {
+          "id": "tommi-navarro",
+          "name": "NAVARRO",
+          "price": 1.0
+        },
+        {
+          "id": "tommi-uran",
+          "name": "URAN",
+          "price": 23.0
+        },
+        {
+          "id": "tommi-benoot",
+          "name": "BENOOT",
+          "price": 5.0
+        }
+      ]
+    },
+    {
+      "id": "fede",
+      "name": "fede",
+      "color": "#CC4125",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "fede-kristoff",
+          "name": "KRISTOFF",
+          "price": 17.0
+        },
+        {
+          "id": "fede-barguil",
+          "name": "BARGUIL",
+          "price": 26.0
+        },
+        {
+          "id": "fede-landa",
+          "name": "LANDA",
+          "price": 48.0
+        },
+        {
+          "id": "fede-dupont",
+          "name": "DUPONT",
+          "price": 3.0
+        },
+        {
+          "id": "fede-smith",
+          "name": "SMITH",
+          "price": 1.0
+        },
+        {
+          "id": "fede-de-gendt",
+          "name": "DE GENDT",
+          "price": 15.0
+        },
+        {
+          "id": "fede-gesbert",
+          "name": "GESBERT",
+          "price": 1.0
+        },
+        {
+          "id": "fede-chavanel",
+          "name": "CHAVANEL",
+          "price": 1.0
+        },
+        {
+          "id": "fede-nibali",
+          "name": "NIBALI",
+          "price": 84.0
+        },
+        {
+          "id": "fede-moscon",
+          "name": "MOSCON",
+          "price": 15.0
+        },
+        {
+          "id": "fede-vichot",
+          "name": "VICHOT",
+          "price": 1.0
+        },
+        {
+          "id": "fede-tolhoek",
+          "name": "TOLHOEK",
+          "price": 3.0
+        },
+        {
+          "id": "fede-gogl",
+          "name": "GOGL",
+          "price": 1.0
+        },
+        {
+          "id": "fede-matthews",
+          "name": "MATTHEWS",
+          "price": 33.0
+        },
+        {
+          "id": "fede-keukeleire",
+          "name": "KEUKELEIRE",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "id": "sindaco",
+      "name": "sindaco",
+      "color": "#9B4B07",
+      "budget": 250,
+      "riders": [
+        {
+          "id": "sindaco-thomas",
+          "name": "THOMAS",
+          "price": 37.0
+        },
+        {
+          "id": "sindaco-dumoulin",
+          "name": "DUMOULIN",
+          "price": 52.0
+        },
+        {
+          "id": "sindaco-roglic",
+          "name": "ROGLIC",
+          "price": 27.0
+        },
+        {
+          "id": "sindaco-majka",
+          "name": "MAJKA",
+          "price": 7.0
+        },
+        {
+          "id": "sindaco-valverde",
+          "name": "VALVERDE",
+          "price": 22.0
+        },
+        {
+          "id": "sindaco-groenewegen",
+          "name": "GROENEWEGEN",
+          "price": 62.0
+        },
+        {
+          "id": "sindaco-jungels",
+          "name": "JUNGELS",
+          "price": 11.0
+        },
+        {
+          "id": "sindaco-boasson-hagen",
+          "name": "BOASSON-HAGEN",
+          "price": 6.0
+        },
+        {
+          "id": "sindaco-fraile",
+          "name": "FRAILE",
+          "price": 2.0
+        },
+        {
+          "id": "sindaco-kwiatowski",
+          "name": "KWIATOWSKI",
+          "price": 8.0
+        },
+        {
+          "id": "sindaco-pozzovivo",
+          "name": "POZZOVIVO",
+          "price": 1.0
+        },
+        {
+          "id": "sindaco-g-izaguirre",
+          "name": "G. IZAGUIRRE",
+          "price": 1.0
+        },
+        {
+          "id": "sindaco-impey",
+          "name": "IMPEY",
+          "price": 8.0
+        },
+        {
+          "id": "sindaco-soler",
+          "name": "SOLER",
+          "price": 5.0
+        },
+        {
+          "id": "sindaco-poels",
+          "name": "POELS",
+          "price": 1.0
+        }
+      ]
+    }
+  ],
+  "auction_entries": [],
+  "stages": [
+    {
+      "id": 1,
+      "name": "Stage 1",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 2,
+      "name": "Stage 2",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 3,
+      "name": "Stage 3",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 4,
+      "name": "Stage 4",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 5,
+      "name": "Stage 5",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 6,
+      "name": "Stage 6",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 7,
+      "name": "Stage 7",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 8,
+      "name": "Stage 8",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 9,
+      "name": "Stage 9",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 10,
+      "name": "Stage 10",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 11,
+      "name": "Stage 11",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 12,
+      "name": "Stage 12",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 13,
+      "name": "Stage 13",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 14,
+      "name": "Stage 14",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 15,
+      "name": "Stage 15",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 16,
+      "name": "Stage 16",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 17,
+      "name": "Stage 17",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 18,
+      "name": "Stage 18",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 19,
+      "name": "Stage 19",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 20,
+      "name": "Stage 20",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 21,
+      "name": "Stage 21",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    },
+    {
+      "id": 22,
+      "name": "General Classifications",
+      "start_time": null,
+      "end_time": null,
+      "source_url": "",
+      "locked": false
+    }
+  ],
+  "point_rules": [
+    {
+      "code": "PTS-20",
+      "points": -20.0
+    },
+    {
+      "code": "PTS1",
+      "points": 1.0
+    },
+    {
+      "code": "PTS10",
+      "points": 10.0
+    },
+    {
+      "code": "PTS100",
+      "points": 100.0
+    },
+    {
+      "code": "PTS11",
+      "points": 11.0
+    },
+    {
+      "code": "PTS12",
+      "points": 12.0
+    },
+    {
+      "code": "PTS120",
+      "points": 120.0
+    },
+    {
+      "code": "PTS13",
+      "points": 13.0
+    },
+    {
+      "code": "PTS14",
+      "points": 14.0
+    },
+    {
+      "code": "PTS15",
+      "points": 15.0
+    },
+    {
+      "code": "PTS160",
+      "points": 160.0
+    },
+    {
+      "code": "PTS18",
+      "points": 18.0
+    },
+    {
+      "code": "PTS190",
+      "points": 190.0
+    },
+    {
+      "code": "PTS2",
+      "points": 2.0
+    },
+    {
+      "code": "PTS20",
+      "points": 20.0
+    },
+    {
+      "code": "PTS21",
+      "points": 21.0
+    },
+    {
+      "code": "PTS22",
+      "points": 22.0
+    },
+    {
+      "code": "PTS24",
+      "points": 24.0
+    },
+    {
+      "code": "PTS25",
+      "points": 25.0
+    },
+    {
+      "code": "PTS250",
+      "points": 250.0
+    },
+    {
+      "code": "PTS26",
+      "points": 26.0
+    },
+    {
+      "code": "PTS3",
+      "points": 3.0
+    },
+    {
+      "code": "PTS30",
+      "points": 30.0
+    },
+    {
+      "code": "PTS36",
+      "points": 36.0
+    },
+    {
+      "code": "PTS4",
+      "points": 4.0
+    },
+    {
+      "code": "PTS40",
+      "points": 40.0
+    },
+    {
+      "code": "PTS42",
+      "points": 42.0
+    },
+    {
+      "code": "PTS45",
+      "points": 45.0
+    },
+    {
+      "code": "PTS5",
+      "points": 5.0
+    },
+    {
+      "code": "PTS50",
+      "points": 50.0
+    },
+    {
+      "code": "PTS55",
+      "points": 55.0
+    },
+    {
+      "code": "PTS6",
+      "points": 6.0
+    },
+    {
+      "code": "PTS60",
+      "points": 60.0
+    },
+    {
+      "code": "PTS65",
+      "points": 65.0
+    },
+    {
+      "code": "PTS7",
+      "points": 7.0
+    },
+    {
+      "code": "PTS75",
+      "points": 75.0
+    },
+    {
+      "code": "PTS8",
+      "points": 8.0
+    },
+    {
+      "code": "PTS80",
+      "points": 80.0
+    },
+    {
+      "code": "PTS85",
+      "points": 85.0
+    },
+    {
+      "code": "PTS9",
+      "points": 9.0
+    }
+  ],
+  "lineups": {},
+  "results": {
+    "1": {
+      "GAVIRIA": [
+        "PTS80",
+        "PTS4",
+        "PTS20",
+        "PTS10",
+        "PTS10"
+      ],
+      "SAGAN": [
+        "PTS60"
+      ],
+      "KITTEL": [
+        "PTS50"
+      ],
+      "KRISTOFF": [
+        "PTS42"
+      ],
+      "LAPORTE": [
+        "PTS18"
+      ],
+      "GROENEWEGEN": [
+        "PTS30"
+      ],
+      "MATTHEWS": [
+        "PTS13"
+      ],
+      "DEGENKOLB": [
+        "PTS11"
+      ],
+      "FUGLSANG": [
+        "PTS9"
+      ],
+      "DUPONT": [
+        "PTS4"
+      ],
+      "BOUDAT": [
+        "PTS3"
+      ],
+      "THOMAS": [
+        "PTS2"
+      ],
+      "GREIPEL": [
+        "PTS2"
+      ],
+      "NAESEN": [
+        "PTS1"
+      ]
+    },
+    "2": {
+      "SMITH": [
+        "PTS2",
+        "PTS10"
+      ],
+      "SAGAN": [
+        "PTS8",
+        "PTS80",
+        "PTS20",
+        "PTS10"
+      ],
+      "GAVIRIA": [
+        "PTS6",
+        "PTS5"
+      ],
+      "KRISTOFF": [
+        "PTS4",
+        "PTS36"
+      ],
+      "DEMARE": [
+        "PTS2",
+        "PTS50"
+      ],
+      "GILBERT": [
+        "PTS2",
+        "PTS7"
+      ],
+      "THOMAS": [
+        "PTS1"
+      ],
+      "COLBRELLI": [
+        "PTS30"
+      ],
+      "GREIPEL": [
+        "PTS21"
+      ],
+      "DUPONT": [
+        "PTS15"
+      ],
+      "VALVERDE": [
+        "PTS13"
+      ],
+      "PASQUALON": [
+        "PTS11"
+      ],
+      "DEGENKOLB": [
+        "PTS9"
+      ],
+      "ALAPHILIPPE": [
+        "PTS5"
+      ],
+      "STUYVEN": [
+        "PTS4"
+      ],
+      "JUNGELS": [
+        "PTS2"
+      ],
+      "VAN AVERMAET": [
+        "PTS1"
+      ],
+      "SANCHEZ": [
+        "PTS-20"
+      ]
+    },
+    "3": {
+      "PORTE": [
+        "PTS20"
+      ],
+      "VAN GARDEREN": [
+        "PTS20"
+      ],
+      "VAN AVERMAET": [
+        "PTS20",
+        "PTS20"
+      ],
+      "BEVIN": [
+        "PTS20"
+      ],
+      "CARUSO": [
+        "PTS20"
+      ],
+      "THOMAS": [
+        "PTS10"
+      ],
+      "KWIATOWSKI": [
+        "PTS10"
+      ],
+      "BERNAL": [
+        "PTS10"
+      ],
+      "FROOME": [
+        "PTS10"
+      ],
+      "MOSCON": [
+        "PTS10"
+      ],
+      "JUNGELS": [
+        "PTS5"
+      ],
+      "LAMPAERT": [
+        "PTS5"
+      ],
+      "GILBERT": [
+        "PTS5"
+      ],
+      "ALAPHILIPPE": [
+        "PTS5"
+      ],
+      "ANDERSEN": [
+        "PTS10"
+      ],
+      "SMITH": [
+        "PTS5"
+      ],
+      "SAGAN": [
+        "PTS5"
+      ]
+    },
+    "4": {
+      "GAVIRIA": [
+        "PTS80",
+        "PTS2"
+      ],
+      "SAGAN": [
+        "PTS60",
+        "PTS5"
+      ],
+      "GREIPEL": [
+        "PTS25"
+      ],
+      "GROENEWEGEN": [
+        "PTS42"
+      ],
+      "KITTEL": [
+        "PTS36"
+      ],
+      "PASQUALON": [
+        "PTS15"
+      ],
+      "KRISTOFF": [
+        "PTS13"
+      ],
+      "DEGENKOLB": [
+        "PTS11"
+      ],
+      "SMITH": [
+        "PTS9",
+        "PTS5"
+      ],
+      "DUPONT": [
+        "PTS7"
+      ],
+      "DEMARE": [
+        "PTS10"
+      ],
+      "CALMEJANE": [
+        "PTS4"
+      ],
+      "BOUDAT": [
+        "PTS3"
+      ],
+      "ALAPHILIPPE": [
+        "PTS1"
+      ],
+      "VAN AVERMAET": [
+        "PTS10"
+      ],
+      "ANDERSEN": [
+        "PTS5"
+      ]
+    },
+    "5": {
+      "BENOOT": [
+        "PTS-20"
+      ],
+      "MATTHEWS": [
+        "PTS-20"
+      ],
+      "CHAVANEL": [
+        "PTS5",
+        "PTS2",
+        "PTS2",
+        "PTS3"
+      ],
+      "GESBERT": [
+        "PTS2"
+      ],
+      "CALMEJANE": [
+        "PTS1",
+        "PTS1",
+        "PTS1",
+        "PTS1"
+      ],
+      "ALAPHILIPPE": [
+        "PTS6",
+        "PTS36"
+      ],
+      "VAN AVERMAET": [
+        "PTS4",
+        "PTS26",
+        "PTS10"
+      ],
+      "SAGAN": [
+        "PTS40",
+        "PTS5"
+      ],
+      "COLBRELLI": [
+        "PTS30"
+      ],
+      "GILBERT": [
+        "PTS25"
+      ],
+      "VALVERDE": [
+        "PTS42"
+      ],
+      "D. MARTIN": [
+        "PTS30"
+      ],
+      "ANDERSEN": [
+        "PTS11",
+        "PTS5"
+      ],
+      "PASQUALON": [
+        "PTS9"
+      ],
+      "NIBALI": [
+        "PTS7"
+      ],
+      "THOMAS": [
+        "PTS4"
+      ],
+      "LATOUR": [
+        "PTS3"
+      ],
+      "FROOME": [
+        "PTS2"
+      ],
+      "VANENDERT": [
+        "PTS1"
+      ]
+    },
+    "6": {
+      "SMITH": [
+        "PTS3",
+        "PTS2",
+        "PTS3"
+      ],
+      "THOMAS": [
+        "PTS2",
+        "PTS9"
+      ],
+      "D. MARTIN": [
+        "PTS80",
+        "PTS6"
+      ],
+      "LATOUR": [
+        "PTS30",
+        "PTS1"
+      ],
+      "VALVERDE": [
+        "PTS50"
+      ],
+      "ALAPHILIPPE": [
+        "PTS42"
+      ],
+      "MAJKA": [
+        "PTS18"
+      ],
+      "YATES": [
+        "PTS15"
+      ],
+      "MOLLEMA": [
+        "PTS13"
+      ],
+      "SAGAN": [
+        "PTS11",
+        "PTS5"
+      ],
+      "ROGLIC": [
+        "PTS7"
+      ],
+      "PORTE": [
+        "PTS5"
+      ],
+      "VAN AVERMAET": [
+        "PTS8",
+        "PTS10"
+      ],
+      "QUINTANA": [
+        "PTS3"
+      ],
+      "NIBALI": [
+        "PTS2"
+      ],
+      "FUGLSANG": [
+        "PTS1"
+      ],
+      "ANDERSEN": [
+        "PTS5"
+      ]
+    },
+    "7": {
+      "GAVIRIA": [
+        "PTS8",
+        "PTS60"
+      ],
+      "SAGAN": [
+        "PTS3",
+        "PTS25",
+        "PTS5"
+      ],
+      "KRISTOFF": [
+        "PTS4",
+        "PTS6"
+      ],
+      "VAN AVERMAET": [
+        "PTS3",
+        "PTS10"
+      ],
+      "GROENEWEGEN": [
+        "PTS40"
+      ],
+      "DEMARE": [
+        "PTS21"
+      ],
+      "LAPORTE": [
+        "PTS18"
+      ],
+      "DEGENKOLB": [
+        "PTS15"
+      ],
+      "IMPEY": [
+        "PTS13"
+      ],
+      "GREIPEL": [
+        "PTS22"
+      ],
+      "PASQUALON": [
+        "PTS9"
+      ],
+      "CAVENDISH": [
+        "PTS14"
+      ],
+      "COLBRELLI": [
+        "PTS4"
+      ],
+      "BOUDAT": [
+        "PTS2"
+      ],
+      "DUPONT": [
+        "PTS1"
+      ],
+      "ANDERSEN": [
+        "PTS5"
+      ]
+    },
+    "8": {
+      "DEMARE": [
+        "PTS6",
+        "PTS36"
+      ],
+      "SAGAN": [
+        "PTS4",
+        "PTS60",
+        "PTS5"
+      ],
+      "GAVIRIA": [
+        "PTS1"
+      ],
+      "VAN AVERMAET": [
+        "PTS1",
+        "PTS10"
+      ],
+      "GROENEWEGEN": [
+        "PTS40"
+      ],
+      "DEGENKOLB": [
+        "PTS25"
+      ],
+      "KRISTOFF": [
+        "PTS21"
+      ],
+      "BOUDAT": [
+        "PTS15"
+      ],
+      "CAVENDISH": [
+        "PTS11"
+      ],
+      "LAMPAERT": [
+        "PTS9"
+      ],
+      "PASQUALON": [
+        "PTS7"
+      ],
+      "DUPONT": [
+        "PTS8"
+      ],
+      "COLBRELLI": [
+        "PTS3"
+      ],
+      "KITTEL": [
+        "PTS1"
+      ],
+      "ANDERSEN": [
+        "PTS5"
+      ]
+    },
+    "9": {
+      "DE GENDT": [
+        "PTS5"
+      ],
+      "CALMEJANE": [
+        "PTS2"
+      ],
+      "VAN AVERMAET": [
+        "PTS6",
+        "PTS60",
+        "PTS10"
+      ],
+      "KUNG": [
+        "PTS2"
+      ],
+      "D. MARTIN": [
+        "PTS1"
+      ],
+      "DEGENKOLB": [
+        "PTS40"
+      ],
+      "LAMPAERT": [
+        "PTS50"
+      ],
+      "GILBERT": [
+        "PTS42"
+      ],
+      "SAGAN": [
+        "PTS18",
+        "PTS5"
+      ],
+      "STUYVEN": [
+        "PTS15"
+      ],
+      "JUNGELS": [
+        "PTS13"
+      ],
+      "GREIPEL": [
+        "PTS11"
+      ],
+      "BOASSON-HAGEN": [
+        "PTS18"
+      ],
+      "DUPONT": [
+        "PTS7"
+      ],
+      "KRISTOFF": [
+        "PTS10"
+      ],
+      "GAVIRIA": [
+        "PTS3"
+      ],
+      "CHAVANEL": [
+        "PTS2"
+      ],
+      "ANDERSEN": [
+        "PTS5"
+      ],
+      "PORTE": [
+        "PTS-20"
+      ]
+    },
+    "10": {
+      "VUILLERMOZ": [
+        "PTS-20"
+      ],
+      "ALAPHILIPPE": [
+        "PTS40",
+        "PTS2",
+        "PTS15",
+        "PTS12",
+        "PTS12",
+        "PTS10"
+      ],
+      "I. IZAGUIRRE": [
+        "PTS30",
+        "PTS9"
+      ],
+      "TAARAMAE": [
+        "PTS25",
+        "PTS9",
+        "PTS2",
+        "PTS9",
+        "PTS6"
+      ],
+      "VAN AVERMAET": [
+        "PTS21",
+        "PTS4",
+        "PTS4",
+        "PTS2",
+        "PTS5",
+        "PTS10"
+      ],
+      "PAUWELS": [
+        "PTS18",
+        "PTS4",
+        "PTS6",
+        "PTS6",
+        "PTS4"
+      ],
+      "CALMEJANE": [
+        "PTS30",
+        "PTS4"
+      ],
+      "D. MARTIN": [
+        "PTS26"
+      ],
+      "ROGLIC": [
+        "PTS11"
+      ],
+      "GAUDU": [
+        "PTS9",
+        "PTS6",
+        "PTS12"
+      ],
+      "THOMAS": [
+        "PTS7"
+      ],
+      "BARDET": [
+        "PTS10"
+      ],
+      "KRUIJSVIJK": [
+        "PTS4"
+      ],
+      "YATES": [
+        "PTS6"
+      ],
+      "FUGLSANG": [
+        "PTS2"
+      ],
+      "FROOME": [
+        "PTS1"
+      ],
+      "SAGAN": [
+        "PTS5",
+        "PTS5"
+      ],
+      "GILBERT": [
+        "PTS3",
+        "PTS2"
+      ],
+      "LATOUR": [
+        "PTS10"
+      ],
+      "KEUKELEIRE": [
+        "PTS-20"
+      ]
+    },
+    "11": {
+      "SAGAN": [
+        "PTS5",
+        "PTS5"
+      ],
+      "CARUSO": [
+        "PTS4",
+        "PTS2",
+        "PTS4",
+        "PTS21"
+      ],
+      "BARGUIL": [
+        "PTS3",
+        "PTS12",
+        "PTS15",
+        "PTS8"
+      ],
+      "NAVARRO": [
+        "PTS2"
+      ],
+      "ALAPHILIPPE": [
+        "PTS15",
+        "PTS5"
+      ],
+      "DE GENDT": [
+        "PTS9"
+      ],
+      "PAUWELS": [
+        "PTS6",
+        "PTS12"
+      ],
+      "TAARAMAE": [
+        "PTS4"
+      ],
+      "GESBERT": [
+        "PTS9",
+        "PTS4"
+      ],
+      "ATAPUMA": [
+        "PTS6"
+      ],
+      "HERRADA": [
+        "PTS4",
+        "PTS6",
+        "PTS13"
+      ],
+      "NIEVE": [
+        "PTS2",
+        "PTS2",
+        "PTS18"
+      ],
+      "THOMAS": [
+        "PTS24",
+        "PTS80",
+        "PTS20"
+      ],
+      "DUMOULIN": [
+        "PTS9",
+        "PTS30"
+      ],
+      "FROOME": [
+        "PTS12",
+        "PTS50"
+      ],
+      "D. MARTIN": [
+        "PTS30"
+      ],
+      "BARDET": [
+        "PTS22"
+      ],
+      "NIBALI": [
+        "PTS9"
+      ],
+      "QUINTANA": [
+        "PTS7"
+      ],
+      "ROGLIC": [
+        "PTS5"
+      ],
+      "KRUIJSVIJK": [
+        "PTS4"
+      ],
+      "LANDA": [
+        "PTS6"
+      ],
+      "BERNAL": [
+        "PTS2"
+      ],
+      "ZAKARIN": [
+        "PTS1"
+      ],
+      "LATOUR": [
+        "PTS5"
+      ],
+      "VALVERDE": [
+        "PTS5"
+      ],
+      "CAVENDISH": [
+        "PTS-20"
+      ],
+      "KITTEL": [
+        "PTS-20"
+      ]
+    },
+    "12": {
+      "URAN": [
+        "PTS-20"
+      ],
+      "GREIPEL": [
+        "PTS-20"
+      ],
+      "GROENEWEGEN": [
+        "PTS-20"
+      ],
+      "GAVIRIA": [
+        "PTS-20"
+      ],
+      "ALAPHILIPPE": [
+        "PTS15",
+        "PTS6",
+        "PTS5"
+      ],
+      "BARGUIL": [
+        "PTS12",
+        "PTS12"
+      ],
+      "PAUWELS": [
+        "PTS18",
+        "PTS8"
+      ],
+      "ROLLAND": [
+        "PTS6",
+        "PTS8",
+        "PTS5",
+        "PTS4"
+      ],
+      "MAJKA": [
+        "PTS4",
+        "PTS6"
+      ],
+      "GESINK": [
+        "PTS2"
+      ],
+      "KRUIJSVIJK": [
+        "PTS4",
+        "PTS15",
+        "PTS7",
+        "PTS5"
+      ],
+      "VALVERDE": [
+        "PTS3",
+        "PTS2",
+        "PTS2"
+      ],
+      "NIEVE": [
+        "PTS9"
+      ],
+      "THOMAS": [
+        "PTS40",
+        "PTS15",
+        "PTS10"
+      ],
+      "DUMOULIN": [
+        "PTS60",
+        "PTS24"
+      ],
+      "BARDET": [
+        "PTS50",
+        "PTS18"
+      ],
+      "FROOME": [
+        "PTS42",
+        "PTS12"
+      ],
+      "LANDA": [
+        "PTS18",
+        "PTS4"
+      ],
+      "ROGLIC": [
+        "PTS15",
+        "PTS2"
+      ],
+      "NIBALI": [
+        "PTS13"
+      ],
+      "FUGLSANG": [
+        "PTS11"
+      ],
+      "QUINTANA": [
+        "PTS18"
+      ],
+      "BERNAL": [
+        "PTS5"
+      ],
+      "D. MARTIN": [
+        "PTS4"
+      ],
+      "JUNGELS": [
+        "PTS3"
+      ],
+      "ZAKARIN": [
+        "PTS1"
+      ],
+      "SAGAN": [
+        "PTS5"
+      ],
+      "LATOUR": [
+        "PTS5"
+      ],
+      "TAARAMAE": [
+        "PTS-20"
+      ]
+    },
+    "13": {
+      "NIBALI": [
+        "PTS-20"
+      ],
+      "DE GENDT": [
+        "PTS3",
+        "PTS5"
+      ],
+      "KRISTOFF": [
+        "PTS2",
+        "PTS60"
+      ],
+      "SAGAN": [
+        "PTS40",
+        "PTS5"
+      ],
+      "DEMARE": [
+        "PTS50"
+      ],
+      "DEGENKOLB": [
+        "PTS42"
+      ],
+      "VAN AVERMAET": [
+        "PTS18"
+      ],
+      "LAMPAERT": [
+        "PTS15"
+      ],
+      "CORT NIELSEN": [
+        "PTS13"
+      ],
+      "PASQUALON": [
+        "PTS11"
+      ],
+      "COLBRELLI": [
+        "PTS9"
+      ],
+      "SMITH": [
+        "PTS4"
+      ],
+      "DUPONT": [
+        "PTS2"
+      ],
+      "LATOUR": [
+        "PTS1",
+        "PTS5"
+      ],
+      "THOMAS": [
+        "PTS10"
+      ],
+      "ALAPHILIPPE": [
+        "PTS5"
+      ]
+    },
+    "14": {
+      "BEVIN": [
+        "PTS-20"
+      ],
+      "FRAILE": [
+        "PTS40",
+        "PTS8"
+      ],
+      "ALAPHILIPPE": [
+        "PTS60",
+        "PTS4",
+        "PTS8",
+        "PTS12",
+        "PTS5"
+      ],
+      "STUYVEN": [
+        "PTS25",
+        "PTS3",
+        "PTS4",
+        "PTS5"
+      ],
+      "SAGAN": [
+        "PTS21",
+        "PTS2",
+        "PTS5",
+        "PTS5"
+      ],
+      "CARUSO": [
+        "PTS18"
+      ],
+      "CALMEJANE": [
+        "PTS22"
+      ],
+      "DE GENDT": [
+        "PTS7",
+        "PTS2"
+      ],
+      "ROLLAND": [
+        "PTS5"
+      ],
+      "MARTINEZ": [
+        "PTS4"
+      ],
+      "G. IZAGUIRRE": [
+        "PTS2",
+        "PTS8",
+        "PTS1"
+      ],
+      "GILBERT": [
+        "PTS1",
+        "PTS2"
+      ],
+      "LAMPAERT": [
+        "PTS3"
+      ],
+      "VAN AVERMAET": [
+        "PTS1"
+      ],
+      "THOMAS": [
+        "PTS10"
+      ],
+      "LATOUR": [
+        "PTS5"
+      ]
+    },
+    "15": {
+      "CORT NIELSEN": [
+        "PTS40",
+        "PTS6"
+      ],
+      "I. IZAGUIRRE": [
+        "PTS30"
+      ],
+      "MOLLEMA": [
+        "PTS50",
+        "PTS18"
+      ],
+      "VALGREN": [
+        "PTS21",
+        "PTS2"
+      ],
+      "CALMEJANE": [
+        "PTS13",
+        "PTS8",
+        "PTS4"
+      ],
+      "MAJKA": [
+        "PTS11",
+        "PTS12",
+        "PTS5"
+      ],
+      "VAN AVERMAET": [
+        "PTS10",
+        "PTS4"
+      ],
+      "SAGAN": [
+        "PTS3",
+        "PTS5"
+      ],
+      "ALAPHILIPPE": [
+        "PTS6",
+        "PTS5"
+      ],
+      "PAUWELS": [
+        "PTS6"
+      ],
+      "VICHOT": [
+        "PTS2"
+      ],
+      "THOMAS": [
+        "PTS10"
+      ],
+      "LATOUR": [
+        "PTS5"
+      ]
+    },
+    "16": {
+      "VAN AVERMAET": [
+        "PTS3"
+      ],
+      "BARGUIL": [
+        "PTS4",
+        "PTS4"
+      ],
+      "ALAPHILIPPE": [
+        "PTS4",
+        "PTS12",
+        "PTS24",
+        "PTS18",
+        "PTS80",
+        "PTS5"
+      ],
+      "GILBERT": [
+        "PTS8"
+      ],
+      "MOLLEMA": [
+        "PTS4",
+        "PTS18",
+        "PTS12",
+        "PTS42"
+      ],
+      "CARUSO": [
+        "PTS6",
+        "PTS5"
+      ],
+      "POZZOVIVO": [
+        "PTS4",
+        "PTS4",
+        "PTS18"
+      ],
+      "GESINK": [
+        "PTS2",
+        "PTS15"
+      ],
+      "YATES": [
+        "PTS24",
+        "PTS50"
+      ],
+      "G. IZAGUIRRE": [
+        "PTS2"
+      ],
+      "SOLER": [
+        "PTS9"
+      ],
+      "LATOUR": [
+        "PTS7",
+        "PTS5"
+      ],
+      "G. MARTIN": [
+        "PTS4"
+      ],
+      "VANENDERT": [
+        "PTS3"
+      ],
+      "AMADOR": [
+        "PTS1"
+      ],
+      "THOMAS": [
+        "PTS10"
+      ],
+      "SAGAN": [
+        "PTS5"
+      ],
+      "PAUWELS": [
+        "PTS-20"
+      ]
+    },
+    "17": {
+      "GILBERT": [
+        "PTS-20"
+      ],
+      "QUINTANA": [
+        "PTS80",
+        "PTS36"
+      ],
+      "D. MARTIN": [
+        "PTS30",
+        "PTS15"
+      ],
+      "THOMAS": [
+        "PTS50",
+        "PTS24",
+        "PTS10"
+      ],
+      "ROGLIC": [
+        "PTS21",
+        "PTS9"
+      ],
+      "DUMOULIN": [
+        "PTS18",
+        "PTS6"
+      ],
+      "KRUIJSVIJK": [
+        "PTS15",
+        "PTS3"
+      ],
+      "BERNAL": [
+        "PTS13"
+      ],
+      "FROOME": [
+        "PTS22"
+      ],
+      "LANDA": [
+        "PTS18"
+      ],
+      "ZAKARIN": [
+        "PTS7"
+      ],
+      "MAJKA": [
+        "PTS5",
+        "PTS2"
+      ],
+      "VALVERDE": [
+        "PTS4",
+        "PTS4"
+      ],
+      "BARDET": [
+        "PTS6"
+      ],
+      "GAUDU": [
+        "PTS2"
+      ],
+      "FUGLSANG": [
+        "PTS1"
+      ],
+      "ALAPHILIPPE": [
+        "PTS9",
+        "PTS12",
+        "PTS3",
+        "PTS5"
+      ],
+      "HERRADA": [
+        "PTS4",
+        "PTS2"
+      ],
+      "MARTINEZ": [
+        "PTS2"
+      ],
+      "SAGAN": [
+        "PTS5"
+      ],
+      "LATOUR": [
+        "PTS5"
+      ]
+    },
+    "18": {
+      "TERPSTRA": [
+        "PTS2",
+        "PTS4"
+      ],
+      "BOUDAT": [
+        "PTS2"
+      ],
+      "DEMARE": [
+        "PTS40"
+      ],
+      "LAPORTE": [
+        "PTS60"
+      ],
+      "KRISTOFF": [
+        "PTS25"
+      ],
+      "BOASSON-HAGEN": [
+        "PTS21"
+      ],
+      "COLBRELLI": [
+        "PTS18"
+      ],
+      "DEGENKOLB": [
+        "PTS26"
+      ],
+      "SAGAN": [
+        "PTS11",
+        "PTS5"
+      ],
+      "DUPONT": [
+        "PTS14"
+      ],
+      "LAMPAERT": [
+        "PTS10"
+      ],
+      "NAESEN": [
+        "PTS3"
+      ],
+      "THOMAS": [
+        "PTS10"
+      ],
+      "ALAPHILIPPE": [
+        "PTS5"
+      ],
+      "LATOUR": [
+        "PTS5"
+      ]
+    },
+    "19": {
+      "ALAPHILIPPE": [
+        "PTS12",
+        "PTS15",
+        "PTS5"
+      ],
+      "BARGUIL": [
+        "PTS18",
+        "PTS12"
+      ],
+      "MOLLEMA": [
+        "PTS12"
+      ],
+      "JUNGELS": [
+        "PTS2",
+        "PTS9",
+        "PTS4"
+      ],
+      "NIEVE": [
+        "PTS12"
+      ],
+      "G. IZAGUIRRE": [
+        "PTS2",
+        "PTS4",
+        "PTS5"
+      ],
+      "ZAKARIN": [
+        "PTS6",
+        "PTS7"
+      ],
+      "MAJKA": [
+        "PTS2",
+        "PTS15",
+        "PTS18"
+      ],
+      "ROGLIC": [
+        "PTS12",
+        "PTS40"
+      ],
+      "DUMOULIN": [
+        "PTS18",
+        "PTS30"
+      ],
+      "THOMAS": [
+        "PTS6",
+        "PTS30",
+        "PTS10"
+      ],
+      "LANDA": [
+        "PTS4",
+        "PTS13",
+        "PTS5"
+      ],
+      "BARDET": [
+        "PTS2",
+        "PTS25"
+      ],
+      "D. MARTIN": [
+        "PTS21"
+      ],
+      "FROOME": [
+        "PTS22"
+      ],
+      "KRUIJSVIJK": [
+        "PTS18"
+      ],
+      "BERNAL": [
+        "PTS3"
+      ],
+      "POZZOVIVO": [
+        "PTS2"
+      ],
+      "I. IZAGUIRRE": [
+        "PTS1"
+      ],
+      "SAGAN": [
+        "PTS5"
+      ],
+      "LATOUR": [
+        "PTS5"
+      ]
+    },
+    "20": {
+      "DUMOULIN": [
+        "PTS40"
+      ],
+      "FROOME": [
+        "PTS60"
+      ],
+      "THOMAS": [
+        "PTS25",
+        "PTS10"
+      ],
+      "KWIATOWSKI": [
+        "PTS21"
+      ],
+      "ANDERSEN": [
+        "PTS18"
+      ],
+      "JUNGELS": [
+        "PTS15"
+      ],
+      "ZAKARIN": [
+        "PTS13"
+      ],
+      "ROGLIC": [
+        "PTS22"
+      ],
+      "YATES": [
+        "PTS5"
+      ],
+      "KUNG": [
+        "PTS8"
+      ],
+      "CARUSO": [
+        "PTS3"
+      ],
+      "CASTROVIEJO": [
+        "PTS2"
+      ],
+      "I. IZAGUIRRE": [
+        "PTS1"
+      ],
+      "SAGAN": [
+        "PTS5"
+      ],
+      "ALAPHILIPPE": [
+        "PTS5"
+      ],
+      "LATOUR": [
+        "PTS5"
+      ],
+      "VANENDERT": [
+        "PTS-20"
+      ]
+    },
+    "21": {
+      "KRISTOFF": [
+        "PTS40",
+        "PTS80"
+      ],
+      "DEGENKOLB": [
+        "PTS60",
+        "PTS40"
+      ],
+      "DEMARE": [
+        "PTS25",
+        "PTS60"
+      ],
+      "BOASSON-HAGEN": [
+        "PTS42"
+      ],
+      "LAPORTE": [
+        "PTS36"
+      ],
+      "COLBRELLI": [
+        "PTS13"
+      ],
+      "SAGAN": [
+        "PTS22",
+        "PTS100"
+      ],
+      "PASQUALON": [
+        "PTS18"
+      ],
+      "DUPONT": [
+        "PTS10"
+      ],
+      "BOUDAT": [
+        "PTS4"
+      ],
+      "VANMARCKE": [
+        "PTS3"
+      ],
+      "CORT NIELSEN": [
+        "PTS2"
+      ],
+      "NAESEN": [
+        "PTS1"
+      ],
+      "D. MARTIN": [
+        "PTS50",
+        "PTS65"
+      ],
+      "THOMAS": [
+        "PTS250",
+        "PTS40"
+      ],
+      "DUMOULIN": [
+        "PTS190",
+        "PTS20"
+      ],
+      "FROOME": [
+        "PTS160"
+      ],
+      "ROGLIC": [
+        "PTS120"
+      ],
+      "KRUIJSVIJK": [
+        "PTS100"
+      ],
+      "BARDET": [
+        "PTS85"
+      ],
+      "LANDA": [
+        "PTS75"
+      ],
+      "ZAKARIN": [
+        "PTS55"
+      ],
+      "QUINTANA": [
+        "PTS45"
+      ],
+      "JUNGELS": [
+        "PTS30"
+      ],
+      "FUGLSANG": [
+        "PTS25"
+      ],
+      "LATOUR": [
+        "PTS20",
+        "PTS100"
+      ],
+      "VALVERDE": [
+        "PTS15"
+      ],
+      "BERNAL": [
+        "PTS10",
+        "PTS80"
+      ],
+      "BARGUIL": [
+        "PTS5",
+        "PTS80"
+      ],
+      "POZZOVIVO": [
+        "PTS3"
+      ],
+      "MAJKA": [
+        "PTS2",
+        "PTS60"
+      ],
+      "CARUSO": [
+        "PTS1"
+      ],
+      "ALAPHILIPPE": [
+        "PTS20",
+        "PTS100"
+      ],
+      "G. MARTIN": [
+        "PTS60"
+      ],
+      "GAUDU": [
+        "PTS40"
+      ],
+      "MARTINEZ": [
+        "PTS20"
+      ]
+    }
+  },
+  "result_comments": {
+    "1": {
+      "GAVIRIA": "80; 4; 20; 10; 10",
+      "SAGAN": "60",
+      "KITTEL": "50",
+      "KRISTOFF": "42",
+      "LAPORTE": "18",
+      "GROENEWEGEN": "30",
+      "MATTHEWS": "13",
+      "DEGENKOLB": "11",
+      "FUGLSANG": "9",
+      "DUPONT": "4",
+      "BOUDAT": "3",
+      "THOMAS": "2",
+      "GREIPEL": "2",
+      "NAESEN": "1"
+    },
+    "2": {
+      "SMITH": "2; 10",
+      "SAGAN": "8; 80; 20; 10",
+      "GAVIRIA": "6; 5",
+      "KRISTOFF": "4; 36",
+      "DEMARE": "2; 50",
+      "GILBERT": "2; 7",
+      "THOMAS": "1",
+      "COLBRELLI": "30",
+      "GREIPEL": "21",
+      "DUPONT": "15",
+      "VALVERDE": "13",
+      "PASQUALON": "11",
+      "DEGENKOLB": "9",
+      "ALAPHILIPPE": "5",
+      "STUYVEN": "4",
+      "JUNGELS": "2",
+      "VAN AVERMAET": "1",
+      "SANCHEZ": "-20"
+    },
+    "3": {
+      "PORTE": "20",
+      "VAN GARDEREN": "20",
+      "VAN AVERMAET": "20; 20",
+      "BEVIN": "20",
+      "CARUSO": "20",
+      "THOMAS": "10",
+      "KWIATOWSKI": "10",
+      "BERNAL": "10",
+      "FROOME": "10",
+      "MOSCON": "10",
+      "JUNGELS": "5",
+      "LAMPAERT": "5",
+      "GILBERT": "5",
+      "ALAPHILIPPE": "5",
+      "ANDERSEN": "10",
+      "SMITH": "5",
+      "SAGAN": "5"
+    },
+    "4": {
+      "GAVIRIA": "80; 2",
+      "SAGAN": "60; 5",
+      "GREIPEL": "25",
+      "GROENEWEGEN": "42",
+      "KITTEL": "36",
+      "PASQUALON": "15",
+      "KRISTOFF": "13",
+      "DEGENKOLB": "11",
+      "SMITH": "9; 5",
+      "DUPONT": "7",
+      "DEMARE": "10",
+      "CALMEJANE": "4",
+      "BOUDAT": "3",
+      "ALAPHILIPPE": "1",
+      "VAN AVERMAET": "10",
+      "ANDERSEN": "5"
+    },
+    "5": {
+      "BENOOT": "-20",
+      "MATTHEWS": "-20",
+      "CHAVANEL": "5; 2; 2; 3",
+      "GESBERT": "2",
+      "CALMEJANE": "1; 1; 1; 1",
+      "ALAPHILIPPE": "6; 36",
+      "VAN AVERMAET": "4; 26; 10",
+      "SAGAN": "40; 5",
+      "COLBRELLI": "30",
+      "GILBERT": "25",
+      "VALVERDE": "42",
+      "D. MARTIN": "30",
+      "ANDERSEN": "11; 5",
+      "PASQUALON": "9",
+      "NIBALI": "7",
+      "THOMAS": "4",
+      "LATOUR": "3",
+      "FROOME": "2",
+      "VANENDERT": "1"
+    },
+    "6": {
+      "SMITH": "3; 2; 3",
+      "THOMAS": "2; 9",
+      "D. MARTIN": "80; 6",
+      "LATOUR": "30; 1",
+      "VALVERDE": "50",
+      "ALAPHILIPPE": "42",
+      "MAJKA": "18",
+      "YATES": "15",
+      "MOLLEMA": "13",
+      "SAGAN": "11; 5",
+      "ROGLIC": "7",
+      "PORTE": "5",
+      "VAN AVERMAET": "8; 10",
+      "QUINTANA": "3",
+      "NIBALI": "2",
+      "FUGLSANG": "1",
+      "ANDERSEN": "5"
+    },
+    "7": {
+      "GAVIRIA": "8; 60",
+      "SAGAN": "3; 25; 5",
+      "KRISTOFF": "4; 6",
+      "VAN AVERMAET": "3; 10",
+      "GROENEWEGEN": "40",
+      "DEMARE": "21",
+      "LAPORTE": "18",
+      "DEGENKOLB": "15",
+      "IMPEY": "13",
+      "GREIPEL": "22",
+      "PASQUALON": "9",
+      "CAVENDISH": "14",
+      "COLBRELLI": "4",
+      "BOUDAT": "2",
+      "DUPONT": "1",
+      "ANDERSEN": "5"
+    },
+    "8": {
+      "DEMARE": "6; 36",
+      "SAGAN": "4; 60; 5",
+      "GAVIRIA": "1",
+      "VAN AVERMAET": "1; 10",
+      "GROENEWEGEN": "40",
+      "DEGENKOLB": "25",
+      "KRISTOFF": "21",
+      "BOUDAT": "15",
+      "CAVENDISH": "11",
+      "LAMPAERT": "9",
+      "PASQUALON": "7",
+      "DUPONT": "8",
+      "COLBRELLI": "3",
+      "KITTEL": "1",
+      "ANDERSEN": "5"
+    },
+    "9": {
+      "DE GENDT": "5",
+      "CALMEJANE": "2",
+      "VAN AVERMAET": "6; 60; 10",
+      "KUNG": "2",
+      "D. MARTIN": "1",
+      "DEGENKOLB": "40",
+      "LAMPAERT": "50",
+      "GILBERT": "42",
+      "SAGAN": "18; 5",
+      "STUYVEN": "15",
+      "JUNGELS": "13",
+      "GREIPEL": "11",
+      "BOASSON-HAGEN": "18",
+      "DUPONT": "7",
+      "KRISTOFF": "10",
+      "GAVIRIA": "3",
+      "CHAVANEL": "2",
+      "ANDERSEN": "5",
+      "PORTE": "-20"
+    },
+    "10": {
+      "VUILLERMOZ": "-20",
+      "ALAPHILIPPE": "40; 2; 15; 12; 12; 10",
+      "I. IZAGUIRRE": "30; 9",
+      "TAARAMAE": "25; 9; 2; 9; 6",
+      "VAN AVERMAET": "21; 4; 4; 2; 5; 10",
+      "PAUWELS": "18; 4; 6; 6; 4",
+      "CALMEJANE": "30; 4",
+      "D. MARTIN": "26",
+      "ROGLIC": "11",
+      "GAUDU": "9; 6; 12",
+      "THOMAS": "7",
+      "BARDET": "10",
+      "KRUIJSVIJK": "4",
+      "YATES": "6",
+      "FUGLSANG": "2",
+      "FROOME": "1",
+      "SAGAN": "5; 5",
+      "GILBERT": "3; 2",
+      "LATOUR": "10",
+      "KEUKELEIRE": "-20"
+    },
+    "11": {
+      "SAGAN": "5; 5",
+      "CARUSO": "4; 2; 4; 21",
+      "BARGUIL": "3; 12; 15; 8",
+      "NAVARRO": "2",
+      "ALAPHILIPPE": "15; 5",
+      "DE GENDT": "9",
+      "PAUWELS": "6; 12",
+      "TAARAMAE": "4",
+      "GESBERT": "9; 4",
+      "ATAPUMA": "6",
+      "HERRADA": "4; 6; 13",
+      "NIEVE": "2; 2; 18",
+      "THOMAS": "24; 80; 20",
+      "DUMOULIN": "9; 30",
+      "FROOME": "12; 50",
+      "D. MARTIN": "30",
+      "BARDET": "22",
+      "NIBALI": "9",
+      "QUINTANA": "7",
+      "ROGLIC": "5",
+      "KRUIJSVIJK": "4",
+      "LANDA": "6",
+      "BERNAL": "2",
+      "ZAKARIN": "1",
+      "LATOUR": "5",
+      "VALVERDE": "5",
+      "CAVENDISH": "-20",
+      "KITTEL": "-20"
+    },
+    "12": {
+      "URAN": "-20",
+      "GREIPEL": "-20",
+      "GROENEWEGEN": "-20",
+      "GAVIRIA": "-20",
+      "ALAPHILIPPE": "15; 6; 5",
+      "BARGUIL": "12; 12",
+      "PAUWELS": "18; 8",
+      "ROLLAND": "6; 8; 5; 4",
+      "MAJKA": "4; 6",
+      "GESINK": "2",
+      "KRUIJSVIJK": "4; 15; 7; 5",
+      "VALVERDE": "3; 2; 2",
+      "NIEVE": "9",
+      "THOMAS": "40; 15; 10",
+      "DUMOULIN": "60; 24",
+      "BARDET": "50; 18",
+      "FROOME": "42; 12",
+      "LANDA": "18; 4",
+      "ROGLIC": "15; 2",
+      "NIBALI": "13",
+      "FUGLSANG": "11",
+      "QUINTANA": "18",
+      "BERNAL": "5",
+      "D. MARTIN": "4",
+      "JUNGELS": "3",
+      "ZAKARIN": "1",
+      "SAGAN": "5",
+      "LATOUR": "5",
+      "TAARAMAE": "-20"
+    },
+    "13": {
+      "NIBALI": "-20",
+      "DE GENDT": "3; 5",
+      "KRISTOFF": "2; 60",
+      "SAGAN": "40; 5",
+      "DEMARE": "50",
+      "DEGENKOLB": "42",
+      "VAN AVERMAET": "18",
+      "LAMPAERT": "15",
+      "CORT NIELSEN": "13",
+      "PASQUALON": "11",
+      "COLBRELLI": "9",
+      "SMITH": "4",
+      "DUPONT": "2",
+      "LATOUR": "1; 5",
+      "THOMAS": "10",
+      "ALAPHILIPPE": "5"
+    },
+    "14": {
+      "BEVIN": "-20",
+      "FRAILE": "40; 8",
+      "ALAPHILIPPE": "60; 4; 8; 12; 5",
+      "STUYVEN": "25; 3; 4; 5",
+      "SAGAN": "21; 2; 5; 5",
+      "CARUSO": "18",
+      "CALMEJANE": "22",
+      "DE GENDT": "7; 2",
+      "ROLLAND": "5",
+      "MARTINEZ": "4",
+      "G. IZAGUIRRE": "2; 8; 1",
+      "GILBERT": "1; 2",
+      "LAMPAERT": "3",
+      "VAN AVERMAET": "1",
+      "THOMAS": "10",
+      "LATOUR": "5"
+    },
+    "15": {
+      "CORT NIELSEN": "40; 6",
+      "I. IZAGUIRRE": "30",
+      "MOLLEMA": "50; 18",
+      "VALGREN": "21; 2",
+      "CALMEJANE": "13; 8; 4",
+      "MAJKA": "11; 12; 5",
+      "VAN AVERMAET": "10; 4",
+      "SAGAN": "3; 5",
+      "ALAPHILIPPE": "6; 5",
+      "PAUWELS": "6",
+      "VICHOT": "2",
+      "THOMAS": "10",
+      "LATOUR": "5"
+    },
+    "16": {
+      "VAN AVERMAET": "3",
+      "BARGUIL": "4; 4",
+      "ALAPHILIPPE": "4; 12; 24; 18; 80; 5",
+      "GILBERT": "8",
+      "MOLLEMA": "4; 18; 12; 42",
+      "CARUSO": "6; 5",
+      "POZZOVIVO": "4; 4; 18",
+      "GESINK": "2; 15",
+      "YATES": "24; 50",
+      "G. IZAGUIRRE": "2",
+      "SOLER": "9",
+      "LATOUR": "7; 5",
+      "G. MARTIN": "4",
+      "VANENDERT": "3",
+      "AMADOR": "1",
+      "THOMAS": "10",
+      "SAGAN": "5",
+      "PAUWELS": "-20"
+    },
+    "17": {
+      "GILBERT": "-20",
+      "QUINTANA": "80; 36",
+      "D. MARTIN": "30; 15",
+      "THOMAS": "50; 24; 10",
+      "ROGLIC": "21; 9",
+      "DUMOULIN": "18; 6",
+      "KRUIJSVIJK": "15; 3",
+      "BERNAL": "13",
+      "FROOME": "22",
+      "LANDA": "18",
+      "ZAKARIN": "7",
+      "MAJKA": "5; 2",
+      "VALVERDE": "4; 4",
+      "BARDET": "6",
+      "GAUDU": "2",
+      "FUGLSANG": "1",
+      "ALAPHILIPPE": "9; 12; 3; 5",
+      "HERRADA": "4; 2",
+      "MARTINEZ": "2",
+      "SAGAN": "5",
+      "LATOUR": "5"
+    },
+    "18": {
+      "TERPSTRA": "2; 4",
+      "BOUDAT": "2",
+      "DEMARE": "40",
+      "LAPORTE": "60",
+      "KRISTOFF": "25",
+      "BOASSON-HAGEN": "21",
+      "COLBRELLI": "18",
+      "DEGENKOLB": "26",
+      "SAGAN": "11; 5",
+      "DUPONT": "14",
+      "LAMPAERT": "10",
+      "NAESEN": "3",
+      "THOMAS": "10",
+      "ALAPHILIPPE": "5",
+      "LATOUR": "5"
+    },
+    "19": {
+      "ALAPHILIPPE": "12; 15; 5",
+      "BARGUIL": "18; 12",
+      "MOLLEMA": "12",
+      "JUNGELS": "2; 9; 4",
+      "NIEVE": "12",
+      "G. IZAGUIRRE": "2; 4; 5",
+      "ZAKARIN": "6; 7",
+      "MAJKA": "2; 15; 18",
+      "ROGLIC": "12; 40",
+      "DUMOULIN": "18; 30",
+      "THOMAS": "6; 30; 10",
+      "LANDA": "4; 13; 5",
+      "BARDET": "2; 25",
+      "D. MARTIN": "21",
+      "FROOME": "22",
+      "KRUIJSVIJK": "18",
+      "BERNAL": "3",
+      "POZZOVIVO": "2",
+      "I. IZAGUIRRE": "1",
+      "SAGAN": "5",
+      "LATOUR": "5"
+    },
+    "20": {
+      "DUMOULIN": "40",
+      "FROOME": "60",
+      "THOMAS": "25; 10",
+      "KWIATOWSKI": "21",
+      "ANDERSEN": "18",
+      "JUNGELS": "15",
+      "ZAKARIN": "13",
+      "ROGLIC": "22",
+      "YATES": "5",
+      "KUNG": "8",
+      "CARUSO": "3",
+      "CASTROVIEJO": "2",
+      "I. IZAGUIRRE": "1",
+      "SAGAN": "5",
+      "ALAPHILIPPE": "5",
+      "LATOUR": "5",
+      "VANENDERT": "-20"
+    },
+    "21": {
+      "KRISTOFF": "40; 80",
+      "DEGENKOLB": "60; 40",
+      "DEMARE": "25; 60",
+      "BOASSON-HAGEN": "42",
+      "LAPORTE": "36",
+      "COLBRELLI": "13",
+      "SAGAN": "22; 100",
+      "PASQUALON": "18",
+      "DUPONT": "10",
+      "BOUDAT": "4",
+      "VANMARCKE": "3",
+      "CORT NIELSEN": "2",
+      "NAESEN": "1",
+      "D. MARTIN": "50; 65",
+      "THOMAS": "250; 40",
+      "DUMOULIN": "190; 20",
+      "FROOME": "160",
+      "ROGLIC": "120",
+      "KRUIJSVIJK": "100",
+      "BARDET": "85",
+      "LANDA": "75",
+      "ZAKARIN": "55",
+      "QUINTANA": "45",
+      "JUNGELS": "30",
+      "FUGLSANG": "25",
+      "LATOUR": "20; 100",
+      "VALVERDE": "15",
+      "BERNAL": "10; 80",
+      "BARGUIL": "5; 80",
+      "POZZOVIVO": "3",
+      "MAJKA": "2; 60",
+      "CARUSO": "1",
+      "ALAPHILIPPE": "20; 100",
+      "G. MARTIN": "60",
+      "GAUDU": "40",
+      "MARTINEZ": "20"
+    }
+  },
+  "scoring_order": {},
+  "scoring_source_order": {},
+  "rider_seed_totals": {
+    "SAGAN": 703.0,
+    "BARDET": 218.0,
+    "FROOME": 393.0,
+    "PORTE": 5.0,
+    "NIBALI": 11.0,
+    "GAVIRIA": 269.0,
+    "QUINTANA": 189.0,
+    "GROENEWEGEN": 132.0,
+    "KITTEL": 67.0,
+    "DUMOULIN": 445.0,
+    "LANDA": 143.0,
+    "DEMARE": 300.0,
+    "THOMAS": 729.0,
+    "BERNAL": 123.0,
+    "MATTHEWS": -7.0,
+    "ZAKARIN": 90.0,
+    "ALAPHILIPPE": 671.0,
+    "ROGLIC": 264.0,
+    "BARGUIL": 185.0,
+    "URAN": -20.0,
+    "VALVERDE": 140.0,
+    "CAVENDISH": 5.0,
+    "D. MARTIN": 358.0,
+    "KRISTOFF": 343.0,
+    "DE GENDT": 31.0,
+    "MOSCON": 10.0,
+    "YATES": 100.0,
+    "JUNGELS": 83.0,
+    "VAN AVERMAET": 291.0,
+    "GREIPEL": 61.0,
+    "CALMEJANE": 91.0,
+    "CORT NIELSEN": 61.0,
+    "KWIATOWSKI": 31.0,
+    "IMPEY": 13.0,
+    "MAJKA": 160.0,
+    "BOASSON-HAGEN": 81.0,
+    "KRUIJSVIJK": 175.0,
+    "LAPORTE": 132.0,
+    "COLBRELLI": 107.0,
+    "SOLER": 9.0,
+    "GILBERT": 77.0,
+    "BENOOT": -20.0,
+    "FUGLSANG": 49.0,
+    "MOLLEMA": 169.0,
+    "DUPONT": 68.0,
+    "TOLHOEK": 0.0,
+    "GAUDU": 69.0,
+    "I. IZAGUIRRE": 71.0,
+    "DEGENKOLB": 279.0,
+    "LATOUR": 222.0,
+    "TAARAMAE": 35.0,
+    "GESINK": 19.0,
+    "VANMARCKE": 3.0,
+    "FRAILE": 48.0,
+    "PAUWELS": 68.0,
+    "STUYVEN": 56.0,
+    "LAMPAERT": 92.0,
+    "ANDERSEN": 69.0,
+    "ATAPUMA": 6.0,
+    "NAESEN": 5.0,
+    "CASTROVIEJO": 2.0,
+    "AMADOR": 1.0,
+    "BEVIN": 0.0,
+    "BODNAR": 0.0,
+    "THEUNS": 0.0,
+    "VANENDERT": -16.0,
+    "VUILLERMOZ": -20.0,
+    "SANCHEZ": -20.0,
+    "SMITH": 43.0,
+    "GESBERT": 15.0,
+    "CHAVANEL": 14.0,
+    "VICHOT": 2.0,
+    "GOGL": 0.0,
+    "KEUKELEIRE": -20.0,
+    "HERRADA": 29.0,
+    "ROLLAND": 28.0,
+    "MARTINEZ": 26.0,
+    "VALGREN": 23.0,
+    "VAN GARDEREN": 20.0,
+    "TERPSTRA": 6.0,
+    "CARUSO": 84.0,
+    "NIEVE": 43.0,
+    "BOUDAT": 29.0,
+    "POZZOVIVO": 31.0,
+    "G. IZAGUIRRE": 24.0,
+    "POELS": 0.0,
+    "PASQUALON": 80.0,
+    "G. MARTIN": 64.0,
+    "KUNG": 10.0,
+    "NAVARRO": 2.0
+  },
+  "final_standings": [
+    {
+      "rank": 1,
+      "team": "sindaco",
+      "points": 2190.0
+    },
+    {
+      "rank": 2,
+      "team": "mikado",
+      "points": 1893.0
+    },
+    {
+      "rank": 3,
+      "team": "rino",
+      "points": 1777.0
+    },
+    {
+      "rank": 4,
+      "team": "crackorroni",
+      "points": 1369.0
+    },
+    {
+      "rank": 5,
+      "team": "tommi",
+      "points": 1010.0
+    },
+    {
+      "rank": 6,
+      "team": "fede",
+      "points": 838.0
+    }
+  ]
+}

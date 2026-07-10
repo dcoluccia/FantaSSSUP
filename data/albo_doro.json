@@ -1,0 +1,1395 @@
+{
+  "editions": [
+    {
+      "id": "giro-d-italia-2016",
+      "label": "Giro 2016",
+      "race_slug": "giro-d-italia",
+      "race_name": "Giro d'Italia",
+      "year": 2016,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "rino"
+        },
+        {
+          "rank": 2,
+          "team": "beli"
+        },
+        {
+          "rank": 3,
+          "team": "mikado"
+        },
+        {
+          "rank": 4,
+          "team": "mingo"
+        },
+        {
+          "rank": 5,
+          "team": "fede"
+        },
+        {
+          "rank": 6,
+          "team": "tommi"
+        }
+      ]
+    },
+    {
+      "id": "tour-de-france-2016",
+      "label": "Tour 2016",
+      "race_slug": "tour-de-france",
+      "race_name": "Tour de France",
+      "year": 2016,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "rino"
+        },
+        {
+          "rank": 2,
+          "team": "mingo"
+        },
+        {
+          "rank": 3,
+          "team": "tommi"
+        },
+        {
+          "rank": 4,
+          "team": "sindaco"
+        },
+        {
+          "rank": 5,
+          "team": "pippo"
+        },
+        {
+          "rank": 6,
+          "team": "mikado"
+        },
+        {
+          "rank": 7,
+          "team": "beli"
+        },
+        {
+          "rank": 8,
+          "team": "fede"
+        }
+      ]
+    },
+    {
+      "id": "giro-d-italia-2017",
+      "label": "Giro 2017",
+      "race_slug": "giro-d-italia",
+      "race_name": "Giro d'Italia",
+      "year": 2017,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "mingo"
+        },
+        {
+          "rank": 2,
+          "team": "mikado"
+        },
+        {
+          "rank": 3,
+          "team": "tommi / rino"
+        },
+        {
+          "rank": 4,
+          "team": "fede / pippo"
+        },
+        {
+          "rank": 5,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 6,
+          "team": "beli"
+        },
+        {
+          "rank": 7,
+          "team": "sindaco / delf"
+        }
+      ]
+    },
+    {
+      "id": "tour-de-france-2017",
+      "label": "Tour 2017",
+      "race_slug": "tour-de-france",
+      "race_name": "Tour de France",
+      "year": 2017,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "sindaco"
+        },
+        {
+          "rank": 2,
+          "team": "rino"
+        },
+        {
+          "rank": 3,
+          "team": "fede / pippo"
+        },
+        {
+          "rank": 4,
+          "team": "tommi"
+        },
+        {
+          "rank": 5,
+          "team": "mikado"
+        },
+        {
+          "rank": 6,
+          "team": "jacques"
+        },
+        {
+          "rank": 7,
+          "team": "mingo"
+        },
+        {
+          "rank": 8,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 9,
+          "team": "delf"
+        }
+      ]
+    },
+    {
+      "id": "giro-d-italia-2018",
+      "label": "Giro 2018",
+      "race_slug": "giro-d-italia",
+      "race_name": "Giro d'Italia",
+      "year": 2018,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "mikado"
+        },
+        {
+          "rank": 2,
+          "team": "sindaco"
+        },
+        {
+          "rank": 3,
+          "team": "fede"
+        },
+        {
+          "rank": 4,
+          "team": "tommi"
+        },
+        {
+          "rank": 5,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 6,
+          "team": "rino"
+        },
+        {
+          "rank": 7,
+          "team": "beli"
+        },
+        {
+          "rank": 8,
+          "team": "pippo"
+        }
+      ]
+    },
+    {
+      "id": "tour-de-france-2018",
+      "label": "Tour 2018",
+      "race_slug": "tour-de-france",
+      "race_name": "Tour de France",
+      "year": 2018,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "sindaco"
+        },
+        {
+          "rank": 2,
+          "team": "mikado"
+        },
+        {
+          "rank": 3,
+          "team": "rino"
+        },
+        {
+          "rank": 4,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 5,
+          "team": "tommi"
+        },
+        {
+          "rank": 6,
+          "team": "fede"
+        }
+      ]
+    },
+    {
+      "id": "giro-d-italia-2019",
+      "label": "Giro 2019",
+      "race_slug": "giro-d-italia",
+      "race_name": "Giro d'Italia",
+      "year": 2019,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "rino"
+        },
+        {
+          "rank": 2,
+          "team": "fede"
+        },
+        {
+          "rank": 3,
+          "team": "sindaco"
+        },
+        {
+          "rank": 4,
+          "team": "beli / oro"
+        },
+        {
+          "rank": 5,
+          "team": "protone"
+        },
+        {
+          "rank": 6,
+          "team": "speck / pippo"
+        },
+        {
+          "rank": 7,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 8,
+          "team": "mikado"
+        },
+        {
+          "rank": 9,
+          "team": "tommi"
+        },
+        {
+          "rank": 10,
+          "team": "mingo"
+        }
+      ]
+    },
+    {
+      "id": "tour-de-france-2019",
+      "label": "Tour 2019",
+      "race_slug": "tour-de-france",
+      "race_name": "Tour de France",
+      "year": 2019,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "rino"
+        },
+        {
+          "rank": 2,
+          "team": "tommi"
+        },
+        {
+          "rank": 3,
+          "team": "speck / pippo"
+        },
+        {
+          "rank": 4,
+          "team": "sindaco"
+        },
+        {
+          "rank": 5,
+          "team": "beli / oro"
+        },
+        {
+          "rank": 6,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 7,
+          "team": "protone / delf"
+        },
+        {
+          "rank": 8,
+          "team": "fede / mikado"
+        }
+      ]
+    },
+    {
+      "id": "giro-d-italia-2020",
+      "label": "Giro 2020",
+      "race_slug": "giro-d-italia",
+      "race_name": "Giro d'Italia",
+      "year": 2020,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "speck"
+        },
+        {
+          "rank": 2,
+          "team": "volo / crack"
+        },
+        {
+          "rank": 3,
+          "team": "sindaco"
+        },
+        {
+          "rank": 4,
+          "team": "fede"
+        },
+        {
+          "rank": 5,
+          "team": "mikado"
+        },
+        {
+          "rank": 6,
+          "team": "pippo / thomas"
+        }
+      ]
+    },
+    {
+      "id": "tour-de-france-2020",
+      "label": "Tour 2020",
+      "race_slug": "tour-de-france",
+      "race_name": "Tour de France",
+      "year": 2020,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "mikado"
+        },
+        {
+          "rank": 2,
+          "team": "protone"
+        },
+        {
+          "rank": 3,
+          "team": "sindaco"
+        },
+        {
+          "rank": 4,
+          "team": "speck"
+        },
+        {
+          "rank": 5,
+          "team": "fede"
+        },
+        {
+          "rank": 6,
+          "team": "crack / volo"
+        },
+        {
+          "rank": 7,
+          "team": "tommi"
+        }
+      ]
+    },
+    {
+      "id": "vuelta-a-espana-2020",
+      "label": "Vuelta 2020",
+      "race_slug": "vuelta-a-espana",
+      "race_name": "Vuelta a Espana",
+      "year": 2020,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "speck"
+        },
+        {
+          "rank": 2,
+          "team": "libero"
+        },
+        {
+          "rank": 3,
+          "team": "fede"
+        },
+        {
+          "rank": 4,
+          "team": "protone"
+        },
+        {
+          "rank": 5,
+          "team": "volo / crack"
+        },
+        {
+          "rank": 6,
+          "team": "tommi"
+        },
+        {
+          "rank": 7,
+          "team": "pippo / thomas"
+        },
+        {
+          "rank": 8,
+          "team": "sindaco"
+        }
+      ]
+    },
+    {
+      "id": "giro-d-italia-2021",
+      "label": "Giro 2021",
+      "race_slug": "giro-d-italia",
+      "race_name": "Giro d'Italia",
+      "year": 2021,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 2,
+          "team": "speck"
+        },
+        {
+          "rank": 3,
+          "team": "jacques"
+        },
+        {
+          "rank": 4,
+          "team": "mikado"
+        },
+        {
+          "rank": 5,
+          "team": "thomas / pippo"
+        },
+        {
+          "rank": 6,
+          "team": "cianfa"
+        },
+        {
+          "rank": 7,
+          "team": "tommi / rino"
+        },
+        {
+          "rank": 8,
+          "team": "libero / oro"
+        },
+        {
+          "rank": 9,
+          "team": "fede"
+        },
+        {
+          "rank": 10,
+          "team": "aladin / ciancetta"
+        },
+        {
+          "rank": 11,
+          "team": "sindaco"
+        }
+      ]
+    },
+    {
+      "id": "tour-de-france-2021",
+      "label": "Tour 2021",
+      "race_slug": "tour-de-france",
+      "race_name": "Tour de France",
+      "year": 2021,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 2,
+          "team": "cianfa"
+        },
+        {
+          "rank": 3,
+          "team": "fede / davide"
+        },
+        {
+          "rank": 4,
+          "team": "protone"
+        },
+        {
+          "rank": 5,
+          "team": "mikado"
+        },
+        {
+          "rank": 6,
+          "team": "speck / sindaco"
+        },
+        {
+          "rank": 7,
+          "team": "rino"
+        },
+        {
+          "rank": 8,
+          "team": "moschino / libero"
+        }
+      ]
+    },
+    {
+      "id": "vuelta-a-espana-2021",
+      "label": "Vuelta 2021",
+      "race_slug": "vuelta-a-espana",
+      "race_name": "Vuelta a Espana",
+      "year": 2021,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 2,
+          "team": "sindaco"
+        },
+        {
+          "rank": 3,
+          "team": "tommi"
+        },
+        {
+          "rank": 4,
+          "team": "speck / protone"
+        },
+        {
+          "rank": 5,
+          "team": "fede / davide"
+        },
+        {
+          "rank": 6,
+          "team": "thomas"
+        },
+        {
+          "rank": 7,
+          "team": "pippo"
+        }
+      ]
+    },
+    {
+      "id": "giro-d-italia-2022",
+      "label": "Giro 2022",
+      "race_slug": "giro-d-italia",
+      "race_name": "Giro d'Italia",
+      "year": 2022,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "tommi"
+        },
+        {
+          "rank": 2,
+          "team": "mikado / pippo / rino / thomas"
+        },
+        {
+          "rank": 3,
+          "team": "speck"
+        },
+        {
+          "rank": 4,
+          "team": "cianfa"
+        },
+        {
+          "rank": 5,
+          "team": "beli / protone"
+        },
+        {
+          "rank": 6,
+          "team": "aladin / moschino"
+        },
+        {
+          "rank": 7,
+          "team": "fede / davide"
+        },
+        {
+          "rank": 8,
+          "team": "moschetto / alberto"
+        },
+        {
+          "rank": 9,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 10,
+          "team": "libero"
+        },
+        {
+          "rank": 11,
+          "team": "martina / giorgia"
+        },
+        {
+          "rank": 12,
+          "team": "sindaco"
+        }
+      ]
+    },
+    {
+      "id": "tour-de-france-2022",
+      "label": "Tour 2022",
+      "race_slug": "tour-de-france",
+      "race_name": "Tour de France",
+      "year": 2022,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "speck"
+        },
+        {
+          "rank": 2,
+          "team": "pippo / mikado / thomas"
+        },
+        {
+          "rank": 3,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 4,
+          "team": "cianfa"
+        },
+        {
+          "rank": 5,
+          "team": "fede / davide"
+        },
+        {
+          "rank": 6,
+          "team": "sindaco"
+        },
+        {
+          "rank": 7,
+          "team": "martina / giorgia"
+        },
+        {
+          "rank": 8,
+          "team": "tommi / rino"
+        }
+      ]
+    },
+    {
+      "id": "vuelta-a-espana-2022",
+      "label": "Vuelta 2022",
+      "race_slug": "vuelta-a-espana",
+      "race_name": "Vuelta a Espana",
+      "year": 2022,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "Speck"
+        },
+        {
+          "rank": 2,
+          "team": "sindaco"
+        },
+        {
+          "rank": 3,
+          "team": "libero"
+        },
+        {
+          "rank": 4,
+          "team": "fede / davide"
+        },
+        {
+          "rank": 5,
+          "team": "martina / giorgia"
+        },
+        {
+          "rank": 6,
+          "team": "crack / accorroni"
+        }
+      ]
+    },
+    {
+      "id": "giro-d-italia-2023",
+      "label": "Giro 2023",
+      "race_slug": "giro-d-italia",
+      "race_name": "Giro d'Italia",
+      "year": 2023,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "tommi / rino"
+        },
+        {
+          "rank": 2,
+          "team": "fede / davide"
+        },
+        {
+          "rank": 3,
+          "team": "pippo / thomas / Mikado"
+        },
+        {
+          "rank": 4,
+          "team": "sindaco / cianfa"
+        },
+        {
+          "rank": 5,
+          "team": "martina / giorgia"
+        },
+        {
+          "rank": 6,
+          "team": "speck"
+        },
+        {
+          "rank": 7,
+          "team": "crack / accorroni"
+        }
+      ]
+    },
+    {
+      "id": "tour-de-france-2023",
+      "label": "Tour 2023",
+      "race_slug": "tour-de-france",
+      "race_name": "Tour de France",
+      "year": 2023,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "martina / giorgia"
+        },
+        {
+          "rank": 2,
+          "team": "davide"
+        },
+        {
+          "rank": 3,
+          "team": "speck / libero"
+        },
+        {
+          "rank": 4,
+          "team": "tommi / rino"
+        },
+        {
+          "rank": 5,
+          "team": "sindaco / cianfa"
+        },
+        {
+          "rank": 6,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 7,
+          "team": "fede"
+        }
+      ]
+    },
+    {
+      "id": "vuelta-a-espana-2023",
+      "label": "Vuelta 2023",
+      "race_slug": "vuelta-a-espana",
+      "race_name": "Vuelta a Espana",
+      "year": 2023,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "martina / giorgia"
+        },
+        {
+          "rank": 2,
+          "team": "davide / fede"
+        },
+        {
+          "rank": 3,
+          "team": "Mikado"
+        },
+        {
+          "rank": 4,
+          "team": "sindaco / cianfa"
+        },
+        {
+          "rank": 5,
+          "team": "speck / libero"
+        },
+        {
+          "rank": 6,
+          "team": "crack / accorroni"
+        }
+      ]
+    },
+    {
+      "id": "giro-d-italia-2024",
+      "label": "Giro 2024",
+      "race_slug": "giro-d-italia",
+      "race_name": "Giro d'Italia",
+      "year": 2024,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "sindaco"
+        },
+        {
+          "rank": 2,
+          "team": "mikado"
+        },
+        {
+          "rank": 3,
+          "team": "rino"
+        },
+        {
+          "rank": 4,
+          "team": "speck"
+        },
+        {
+          "rank": 5,
+          "team": "nicola / edoardo"
+        },
+        {
+          "rank": 6,
+          "team": "fede / davide"
+        },
+        {
+          "rank": 7,
+          "team": "alberto / tadio"
+        },
+        {
+          "rank": 8,
+          "team": "cianfa"
+        },
+        {
+          "rank": 9,
+          "team": "tommi / pippo"
+        },
+        {
+          "rank": 10,
+          "team": "martina / giorgia"
+        },
+        {
+          "rank": 11,
+          "team": "libero"
+        }
+      ]
+    },
+    {
+      "id": "tour-de-france-2024",
+      "label": "Tour 2024",
+      "race_slug": "tour-de-france",
+      "race_name": "Tour de France",
+      "year": 2024,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "speck"
+        },
+        {
+          "rank": 2,
+          "team": "tommi / rino"
+        },
+        {
+          "rank": 3,
+          "team": "cianfa / sindaco"
+        },
+        {
+          "rank": 4,
+          "team": "alberto / moschetto"
+        },
+        {
+          "rank": 5,
+          "team": "libero"
+        },
+        {
+          "rank": 6,
+          "team": "fede / davide"
+        },
+        {
+          "rank": 7,
+          "team": "mikado"
+        },
+        {
+          "rank": 8,
+          "team": "martina / giorgia"
+        }
+      ]
+    },
+    {
+      "id": "giro-d-italia-2025",
+      "label": "Giro 2025",
+      "race_slug": "giro-d-italia",
+      "race_name": "Giro d'Italia",
+      "year": 2025,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "rino / pippo"
+        },
+        {
+          "rank": 2,
+          "team": "tremotino"
+        },
+        {
+          "rank": 3,
+          "team": "speck / algida"
+        },
+        {
+          "rank": 4,
+          "team": "nicola / edoardo"
+        },
+        {
+          "rank": 5,
+          "team": "sindaco / cianfa"
+        },
+        {
+          "rank": 6,
+          "team": "mikado / crack"
+        },
+        {
+          "rank": 7,
+          "team": "libero / alberto"
+        },
+        {
+          "rank": 8,
+          "team": "tommi"
+        },
+        {
+          "rank": 9,
+          "team": "fede / davide"
+        },
+        {
+          "rank": 10,
+          "team": "martina / giorgia"
+        }
+      ]
+    },
+    {
+      "id": "tour-de-france-2025",
+      "label": "Tour 2025",
+      "race_slug": "tour-de-france",
+      "race_name": "Tour de France",
+      "year": 2025,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "nicola / edoardo"
+        },
+        {
+          "rank": 2,
+          "team": "fede / davide"
+        },
+        {
+          "rank": 3,
+          "team": "tommi / rino"
+        },
+        {
+          "rank": 4,
+          "team": "algida"
+        },
+        {
+          "rank": 5,
+          "team": "sindaco / cianfa"
+        },
+        {
+          "rank": 6,
+          "team": "speck"
+        }
+      ]
+    },
+    {
+      "id": "vuelta-a-espana-2025",
+      "label": "Vuelta 2025",
+      "race_slug": "vuelta-a-espana",
+      "race_name": "Vuelta a Espana",
+      "year": 2025,
+      "standings": [
+        {
+          "rank": 1,
+          "team": "davide"
+        },
+        {
+          "rank": 2,
+          "team": "tommi / rino"
+        },
+        {
+          "rank": 3,
+          "team": "fede"
+        },
+        {
+          "rank": 4,
+          "team": "speck"
+        },
+        {
+          "rank": 5,
+          "team": "crack / accorroni"
+        },
+        {
+          "rank": 6,
+          "team": "martina / giorgia"
+        },
+        {
+          "rank": 7,
+          "team": "sindaco"
+        }
+      ]
+    }
+  ],
+  "medal_table": [
+    {
+      "name": "rino",
+      "played": 19,
+      "first": 6,
+      "second": 4,
+      "third": 4
+    },
+    {
+      "name": "speck",
+      "played": 19,
+      "first": 5,
+      "second": 1,
+      "third": 4
+    },
+    {
+      "name": "sindaco",
+      "played": 24,
+      "first": 3,
+      "second": 3,
+      "third": 4
+    },
+    {
+      "name": "crack",
+      "played": 20,
+      "first": 3,
+      "second": 1,
+      "third": 1
+    },
+    {
+      "name": "accorroni",
+      "played": 16,
+      "first": 3,
+      "second": 0,
+      "third": 1
+    },
+    {
+      "name": "mikado",
+      "played": 19,
+      "first": 2,
+      "second": 5,
+      "third": 3
+    },
+    {
+      "name": "tommi",
+      "played": 21,
+      "first": 2,
+      "second": 3,
+      "third": 4
+    },
+    {
+      "name": "giorgia",
+      "played": 10,
+      "first": 2,
+      "second": 0,
+      "third": 0
+    },
+    {
+      "name": "martina",
+      "played": 10,
+      "first": 2,
+      "second": 0,
+      "third": 0
+    },
+    {
+      "name": "davide",
+      "played": 13,
+      "first": 1,
+      "second": 4,
+      "third": 1
+    },
+    {
+      "name": "pippo",
+      "played": 15,
+      "first": 1,
+      "second": 2,
+      "third": 3
+    },
+    {
+      "name": "mingo",
+      "played": 5,
+      "first": 1,
+      "second": 1,
+      "third": 0
+    },
+    {
+      "name": "nicola",
+      "played": 3,
+      "first": 1,
+      "second": 0,
+      "third": 0
+    },
+    {
+      "name": "edoardo",
+      "played": 3,
+      "first": 1,
+      "second": 0,
+      "third": 0
+    },
+    {
+      "name": "fede",
+      "played": 25,
+      "first": 0,
+      "second": 4,
+      "third": 5
+    },
+    {
+      "name": "thomas",
+      "played": 7,
+      "first": 0,
+      "second": 2,
+      "third": 1
+    },
+    {
+      "name": "libero",
+      "played": 10,
+      "first": 0,
+      "second": 1,
+      "third": 2
+    },
+    {
+      "name": "cianfa",
+      "played": 11,
+      "first": 0,
+      "second": 1,
+      "third": 1
+    },
+    {
+      "name": "beli",
+      "played": 7,
+      "first": 0,
+      "second": 1,
+      "third": 0
+    },
+    {
+      "name": "protone",
+      "played": 7,
+      "first": 0,
+      "second": 1,
+      "third": 0
+    },
+    {
+      "name": "volo",
+      "played": 3,
+      "first": 0,
+      "second": 1,
+      "third": 0
+    },
+    {
+      "name": "tremotino",
+      "played": 1,
+      "first": 0,
+      "second": 1,
+      "third": 0
+    },
+    {
+      "name": "algida",
+      "played": 2,
+      "first": 0,
+      "second": 0,
+      "third": 1
+    },
+    {
+      "name": "jacques",
+      "played": 2,
+      "first": 0,
+      "second": 0,
+      "third": 1
+    },
+    {
+      "name": "alberto",
+      "played": 4,
+      "first": 0,
+      "second": 0,
+      "third": 0
+    },
+    {
+      "name": "delf",
+      "played": 3,
+      "first": 0,
+      "second": 0,
+      "third": 0
+    },
+    {
+      "name": "oro",
+      "played": 3,
+      "first": 0,
+      "second": 0,
+      "third": 0
+    },
+    {
+      "name": "moschetto",
+      "played": 2,
+      "first": 0,
+      "second": 0,
+      "third": 0
+    },
+    {
+      "name": "aladin",
+      "played": 2,
+      "first": 0,
+      "second": 0,
+      "third": 0
+    },
+    {
+      "name": "moschino",
+      "played": 2,
+      "first": 0,
+      "second": 0,
+      "third": 0
+    },
+    {
+      "name": "ciancetta",
+      "played": 1,
+      "first": 0,
+      "second": 0,
+      "third": 0
+    },
+    {
+      "name": "tadio",
+      "played": 1,
+      "first": 0,
+      "second": 0,
+      "third": 0
+    }
+  ],
+  "links": [
+    {
+      "label": "FANTAGIRO 2016",
+      "race_slug": "giro-d-italia",
+      "year": 2016,
+      "url": "https://docs.google.com/spreadsheets/d/1plzFh_q0ARNFgSZvcvwDssbpyZnKwjdGU28_oc4i3q8/edit#gid=1446417817"
+    },
+    {
+      "label": "FANTAGIRO 2017",
+      "race_slug": "giro-d-italia",
+      "year": 2017,
+      "url": "https://docs.google.com/spreadsheets/d/14VyKKzL6y5mmX-dvZm_jaA08D9W-EsfDwbyNQjeCvWw/edit#gid=496643987"
+    },
+    {
+      "label": "FANTAGIRO 2018",
+      "race_slug": "giro-d-italia",
+      "year": 2018,
+      "url": "https://docs.google.com/spreadsheets/d/1OG-szW2HhW9-HS1givVlt_kqZQEK4iRaL6NXtZt0qjc/edit#gid=496643987"
+    },
+    {
+      "label": "FANTAGIRO 2019",
+      "race_slug": "giro-d-italia",
+      "year": 2019,
+      "url": "https://docs.google.com/spreadsheets/d/1NwPQI5TZJyXbVTQKOq_TedPXw20fOogg-_kU3rFdppY/edit#gid=1446417817"
+    },
+    {
+      "label": "FANTAGIRO 2020",
+      "race_slug": "giro-d-italia",
+      "year": 2020,
+      "url": "https://drive.google.com/file/d/1FOfdvn0kUT8FDBJKFlrWs0uBxGDwdNMF/view?usp=sharing"
+    },
+    {
+      "label": "FANTAGIRO 2021",
+      "race_slug": "giro-d-italia",
+      "year": 2021,
+      "url": "https://docs.google.com/spreadsheets/d/12PVEAe5ZP_Eswl4xgvZI3rMAKljfpTHmEb6xoGReSkY/edit"
+    },
+    {
+      "label": "FANTAGIRO 2022",
+      "race_slug": "giro-d-italia",
+      "year": 2022,
+      "url": "https://docs.google.com/spreadsheets/d/1tpyupY0tRTc0bLyW1_QSe1dECZ7ACNzCIU0Vsu3F6L4/edit"
+    },
+    {
+      "label": "FANTAGIRO 2023",
+      "race_slug": "giro-d-italia",
+      "year": 2023,
+      "url": "https://docs.google.com/spreadsheets/u/0/d/1kvyA-hykNLOpXy5LymvtaKrMeUmNzb17iFAOJuBd2Rg/edit"
+    },
+    {
+      "label": "FANTAGIRO 2024",
+      "race_slug": "giro-d-italia",
+      "year": 2024,
+      "url": "https://docs.google.com/spreadsheets/u/0/d/1egZgEHEOTPcudU4z8m9DLei-inQVRUqNOyf1Mrs3ZqM/edit"
+    },
+    {
+      "label": "FANTAGIRO 2025",
+      "race_slug": "giro-d-italia",
+      "year": 2025,
+      "url": "https://docs.google.com/spreadsheets/u/0/d/1ga11fXCLmoJuVQ4WK7vz6hn5J2poZ13-QiLI12tpqmc/edit"
+    },
+    {
+      "label": "FANTATOUR 2016",
+      "race_slug": "tour-de-france",
+      "year": 2016,
+      "url": "https://docs.google.com/spreadsheets/d/1y1oL0p78LLEWMRg0a_E95tym17bUmrGZj3Uk9wKX864/edit#gid=496643987"
+    },
+    {
+      "label": "FANTATOUR 2017",
+      "race_slug": "tour-de-france",
+      "year": 2017,
+      "url": "https://docs.google.com/spreadsheets/d/1a8533GDhgittjizpQGJKWPlYLQYL0ZbCK5xJMO-chq0/edit#gid=1837352054"
+    },
+    {
+      "label": "FANTATOUR 2018",
+      "race_slug": "tour-de-france",
+      "year": 2018,
+      "url": "https://docs.google.com/spreadsheets/d/1631Y6tvqIxS11coRRvrWYifWGGV0GOvwGHu9YFysocA/edit#gid=496643987"
+    },
+    {
+      "label": "FANTATOUR 2019",
+      "race_slug": "tour-de-france",
+      "year": 2019,
+      "url": "https://docs.google.com/spreadsheets/d/1Dh1Aj72zC4BP3aVpuMNsERliu14Dep1OFquHO_qwhEQ/edit"
+    },
+    {
+      "label": "FANTATOUR 2020",
+      "race_slug": "tour-de-france",
+      "year": 2020,
+      "url": "https://docs.google.com/spreadsheets/d/1C7RbzK1rS75Vkw7yh42w0ZGeDW5oAIF00pN5ICY2PSg/edit?usp=sharing"
+    },
+    {
+      "label": "FANTATOUR 2021",
+      "race_slug": "tour-de-france",
+      "year": 2021,
+      "url": "https://docs.google.com/spreadsheets/d/1y90A8mGU-wfHKfpMYyRZS9_x_pnqiwf5jPJ9Kyyu3pI/edit"
+    },
+    {
+      "label": "FANTATOUR 2022",
+      "race_slug": "tour-de-france",
+      "year": 2022,
+      "url": "https://docs.google.com/spreadsheets/u/0/d/146P0Q6Fz_yI9g8ux_M_OTqNZ9TGemajnux957z_OcV0/edit"
+    },
+    {
+      "label": "FANTATOUR 2023",
+      "race_slug": "tour-de-france",
+      "year": 2023,
+      "url": "https://docs.google.com/spreadsheets/u/0/d/1zgZdHXsjdfIbZFsEuwHEUhHqZF9AxRq5d4VdXBo6dPE/edit"
+    },
+    {
+      "label": "FANTATOUR 2024",
+      "race_slug": "tour-de-france",
+      "year": 2024,
+      "url": "https://docs.google.com/spreadsheets/u/0/d/1_k9Mcsgv6dr40TY9KP3ATbal433Y5cfMc2fgd4ZaD14/edit"
+    },
+    {
+      "label": "FANTATOUR 2025",
+      "race_slug": "tour-de-france",
+      "year": 2025,
+      "url": "https://docs.google.com/spreadsheets/u/0/d/1yWSRbo8ALB2plXc2xS61Jso3IBYDTc9crnBc2EtpLFo/edit"
+    },
+    {
+      "label": "FANTAVUELTA 2020",
+      "race_slug": "vuelta-a-espana",
+      "year": 2020,
+      "url": "https://docs.google.com/spreadsheets/d/1OX8F-5731xFNqDrHkavRD8zvYfwoRS87VhsxkaGn1AY/edit?usp=sharing"
+    },
+    {
+      "label": "FANTAVUELTA 2021",
+      "race_slug": "vuelta-a-espana",
+      "year": 2021,
+      "url": "https://docs.google.com/spreadsheets/d/1dllUpWsbl68AEtUmU_kDdOa0qUpp_1H29bJD137JA4Q/edit"
+    },
+    {
+      "label": "FANTAVUELTA 2022",
+      "race_slug": "vuelta-a-espana",
+      "year": 2022,
+      "url": "https://docs.google.com/spreadsheets/u/0/d/10Pu8KXGSwAhymML7XGAN0naygy_G17Bbk85iUz3eYs4/edit"
+    },
+    {
+      "label": "FANTAVUELTA 2023",
+      "race_slug": "vuelta-a-espana",
+      "year": 2023,
+      "url": "https://docs.google.com/spreadsheets/u/0/d/1ixJuWR1jph_WpflFQo3NaaV6ylsC8dDl2ojtmHjOAy8/edit"
+    },
+    {
+      "label": "FANTAVUELTA 2025",
+      "race_slug": "vuelta-a-espana",
+      "year": 2025,
+      "url": "https://docs.google.com/spreadsheets/u/0/d/1SzFYSZw_6fzwro4OvBKcdJ2IL-KJcME0_4B2XD07MYs/edit"
+    }
+  ]
+}
