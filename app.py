@@ -1799,7 +1799,7 @@ def parse_pcs_classification_codes(html: str, rule_codes: set[str], previous_htm
     return proposals
 
 
-def apply_scoring_proposals(state: dict, stage_id: int, proposals: list[dict], source_url: str) -> dict:
+def apply_scoring_proposals(state: dict, stage_id: int, proposals: list[dict], source_url: str, overwrite_stage: bool = False) -> dict:
     stage_key = str(stage_id)
     rider_names = sorted(all_riders(state).keys())
     state.setdefault("results", {}).setdefault(stage_key, {})
@@ -1810,6 +1810,18 @@ def apply_scoring_proposals(state: dict, stage_id: int, proposals: list[dict], s
     seen = set()
     order = []
     source_order = []
+    overwritten = False
+
+    def reset_stage_once() -> None:
+        nonlocal overwritten
+        if overwritten or not overwrite_stage:
+            return
+        state.setdefault("results", {})[stage_key] = {}
+        state.setdefault("result_comments", {})[stage_key] = {}
+        state.setdefault("scoring_order", {}).pop(stage_key, None)
+        state.setdefault("scoring_source_order", {}).pop(stage_key, None)
+        overwritten = True
+
     for proposal in proposals:
         proposal_key = (comparable_name(proposal.get("pcs_name")), proposal.get("code"), proposal.get("source"))
         if proposal_key in seen:
@@ -1819,6 +1831,7 @@ def apply_scoring_proposals(state: dict, stage_id: int, proposals: list[dict], s
         if not matched:
             unmatched.append(proposal)
             continue
+        reset_stage_once()
         source_type = proposal.get("source_type") or "manual"
         if matched not in order:
             order.append(matched)
@@ -1873,7 +1886,7 @@ def apply_scoring_proposals(state: dict, stage_id: int, proposals: list[dict], s
             if key not in existing_keys:
                 existing_order.append(item)
                 existing_keys.add(key)
-    return {"applied": applied, "unmatched": unmatched, "skipped": skipped}
+    return {"applied": applied, "unmatched": unmatched, "skipped": skipped, "overwritten": overwritten}
 
 
 def fetch_pcs_scoring(state: dict, race_slug: str, year: int, stage: int) -> dict:
@@ -1905,7 +1918,7 @@ def fetch_pcs_scoring(state: dict, race_slug: str, year: int, stage: int) -> dic
         raise RuntimeError("; ".join(item["error"] for item in errors))
     if not proposals:
         raise RuntimeError("PCS pages were fetched, but no supported scoring tables were found. PCS may be blocking automated requests or the page layout may have changed.")
-    summary = apply_scoring_proposals(state, stage, proposals, stage_url)
+    summary = apply_scoring_proposals(state, stage, proposals, stage_url, overwrite_stage=True)
     summary["errors"] = errors
     summary["source_urls"] = {"classification": stage_url, "complementary": complementary_url}
     summary["proposed"] = len(proposals)
