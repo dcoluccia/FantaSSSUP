@@ -60,6 +60,11 @@ STAGE_COLUMNS = list(range(4, 25))
 CLASSIFICATION_CODES = {"G", "GN", "B", "BN", "P", "PN", "V", "VN", "COMB", "R", "RN", "A", "AN", "C", "CN"}
 CLASSIFICATION_PREFIXES = ("GEN", "BI", "PO", "VE", "AZ", "CI")
 SCORING_SOURCE_TYPE_ORDER = {"complementary": 0, "stage": 1, "jersey": 2, "comb": 3, "rit": 4, "manual": 5}
+JERSEY_CODE_PAIRS = {"GN": "G", "PN": "P", "VN": "V", "BN": "B"}
+JERSEY_CODE_ALTERNATES = {
+    **JERSEY_CODE_PAIRS,
+    **{current: new for new, current in JERSEY_CODE_PAIRS.items()},
+}
 RACE_SLUGS = {
     "tour-de-france": "Tour de France",
     "giro-d-italia": "Giro d'Italia",
@@ -1723,10 +1728,14 @@ def parse_pcs_complementary_codes(html: str, rule_codes: set[str]) -> list[dict]
     return proposals
 
 
-def parse_pcs_classification_codes(html: str, rule_codes: set[str]) -> list[dict]:
+def parse_pcs_classification_leaders(html: str) -> list[dict]:
     soup = BeautifulSoup(html, "html.parser")
-    proposals = []
-    unheaded_classification_codes = ["GN", "PN", "VN"]
+    leaders = []
+    unheaded_classifications = [
+        {"new_code": "GN", "current_code": "G", "source": "general classification"},
+        {"new_code": "PN", "current_code": "P", "source": "mountain classification"},
+        {"new_code": "VN", "current_code": "V", "source": "points classification"},
+    ]
     unheaded_index = 0
     for table in soup.find_all("table"):
         rows = ranked_rider_rows(table)
@@ -1734,20 +1743,41 @@ def parse_pcs_classification_codes(html: str, rule_codes: set[str]) -> list[dict
             continue
         heading = section_heading_for_table(table).lower()
         headers = " ".join(table_headers(table)).upper()
-        code = None
-        source = ""
+        classification = None
         if "youth day classification" in heading:
-            code = "BN"
-            source = "youth day classification"
+            classification = {"new_code": "BN", "current_code": "B", "source": "youth day classification"}
         elif not heading and ("GC" in headers or "PREV" in headers or "TIMELAG" in headers):
-            if unheaded_index < len(unheaded_classification_codes):
-                code = unheaded_classification_codes[unheaded_index]
-                source = ["general classification", "mountain classification", "points classification"][unheaded_index]
+            if unheaded_index < len(unheaded_classifications):
+                classification = unheaded_classifications[unheaded_index]
                 unheaded_index += 1
-        if not code or code not in rule_codes:
+        if not classification:
             continue
         for rider in rows[0]["riders"][:1]:
-            proposals.append({"pcs_name": rider, "code": code, "source": source, "rank": rows[0]["rank"], "source_type": "jersey"})
+            leaders.append({**classification, "pcs_name": rider, "rank": rows[0]["rank"]})
+    return leaders
+
+
+def parse_pcs_classification_codes(html: str, rule_codes: set[str], previous_html: str | None = None) -> list[dict]:
+    previous_by_source = {
+        leader["source"]: comparable_name(leader["pcs_name"])
+        for leader in parse_pcs_classification_leaders(previous_html)
+    } if previous_html else {}
+    proposals = []
+    for leader in parse_pcs_classification_leaders(html):
+        previous_leader = previous_by_source.get(leader["source"])
+        same_leader = previous_leader and previous_leader == comparable_name(leader["pcs_name"])
+        code = leader["current_code"] if same_leader else leader["new_code"]
+        if code not in rule_codes:
+            continue
+        proposals.append(
+            {
+                "pcs_name": leader["pcs_name"],
+                "code": code,
+                "source": leader["source"],
+                "rank": leader["rank"],
+                "source_type": "jersey",
+            }
+        )
     return proposals
 
 
@@ -1774,6 +1804,7 @@ def apply_scoring_proposals(state: dict, stage_id: int, proposals: list[dict], s
         source_type = proposal.get("source_type") or "manual"
         if matched not in order:
             order.append(matched)
+        alternate_code = JERSEY_CODE_ALTERNATES.get(str(proposal["code"]).upper())
         source_order.append(
             {
                 "rider": matched,
@@ -1785,6 +1816,8 @@ def apply_scoring_proposals(state: dict, stage_id: int, proposals: list[dict], s
             }
         )
         current = state["results"][stage_key].setdefault(matched, [])
+        if alternate_code in current:
+            current.remove(alternate_code)
         if proposal["code"] in current:
             skipped.append({**proposal, "rider": matched, "reason": "already present"})
             continue
@@ -1803,6 +1836,19 @@ def apply_scoring_proposals(state: dict, stage_id: int, proposals: list[dict], s
         state.setdefault("scoring_order", {})[stage_key] = order
     if source_order:
         existing_order = state.setdefault("scoring_source_order", {}).setdefault(stage_key, [])
+        replacements = {
+            (normalize_name(item["rider"]), str(item["code"]).upper()): JERSEY_CODE_ALTERNATES.get(str(item["code"]).upper())
+            for item in source_order
+            if JERSEY_CODE_ALTERNATES.get(str(item["code"]).upper())
+        }
+        existing_order[:] = [
+            item
+            for item in existing_order
+            if not any(
+                normalize_name(item.get("rider")) == rider and str(item.get("code", "")).upper() == alternate
+                for (rider, _code), alternate in replacements.items()
+            )
+        ]
         existing_keys = {(normalize_name(item.get("rider")), str(item.get("code", "")).upper()) for item in existing_order}
         for item in sorted(source_order, key=lambda item: (SCORING_SOURCE_TYPE_ORDER.get(item["source_type"], 99), item["order"])):
             key = (normalize_name(item["rider"]), str(item["code"]).upper())
@@ -1827,7 +1873,14 @@ def fetch_pcs_scoring(state: dict, race_slug: str, year: int, stage: int) -> dic
     try:
         stage_html = fetch_pcs_page(stage_url).text
         proposals.extend(parse_pcs_stage_result_codes(stage_html, rule_codes))
-        proposals.extend(parse_pcs_classification_codes(stage_html, rule_codes))
+        previous_html = None
+        if stage > 1:
+            previous_url = f"https://www.procyclingstats.com/race/{race_slug}/{year}/stage-{stage - 1}"
+            try:
+                previous_html = fetch_pcs_page(previous_url).text
+            except Exception as exc:
+                errors.append({"url": previous_url, "error": str(exc)})
+        proposals.extend(parse_pcs_classification_codes(stage_html, rule_codes, previous_html))
     except Exception as exc:
         errors.append({"url": stage_url, "error": str(exc)})
     if not proposals and errors:
