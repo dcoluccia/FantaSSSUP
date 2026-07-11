@@ -165,6 +165,7 @@ function hydrateControls() {
   $("#budget-input").value = state.settings.team_budget ?? 250;
   $("#starters-input").value = state.settings.starters_per_stage ?? 9;
   $("#roster-target-input").value = state.settings.target_riders_per_team ?? 14;
+  $("#captain-limit-input").value = state.settings.captain_limit ?? 3;
   fillStageSelects();
   fillTeamSelects();
   updateAdminUi();
@@ -403,6 +404,7 @@ function renderFormationBoard() {
   }
   renderFormationTiming(activePlayableStageId());
   const options = ["X", "C", "1", "2", "3", "4", "5"];
+  const captainLimit = Number(state.settings.captain_limit || 3);
   const target = formationScrollTarget(team.id);
   $("#formation-board").innerHTML = state.stages.filter((stage) => !isGeneralClassificationsStage(stage.id))
     .map((stage) => {
@@ -422,13 +424,13 @@ function renderFormationBoard() {
           return `
           <div class="formation-row ${out ? "blocked" : ""}">
             <strong>${riderNameWithColor(rider.name, team.color)}</strong>
-            <span class="number">${out ? "Fuori gara" : `C: ${captainUses}/3`}</span>
+            <span class="number">${out ? "Fuori gara" : `C: ${captainUses}/${captainLimit}`}</span>
             <div class="status-buttons" data-team="${team.id}" data-stage="${stage.id}" data-rider="${rider.name}">
               ${options
                 .map((option) => {
                   const label = option;
                   const cls = option === "C" ? "captain" : option === "X" ? "starter" : "";
-                  const captainBlocked = option === "C" && status !== "C" && captainCount(team.id, rider.name) >= 3;
+                  const captainBlocked = option === "C" && status !== "C" && captainCount(team.id, rider.name) >= captainLimit;
                   return `<button type="button" class="${cls} ${status === option ? "active" : ""}" data-status="${option}" ${
                     out || captainBlocked || !stageEditable ? "disabled" : ""
                   }>${label}</button>`;
@@ -946,6 +948,10 @@ function attachEvents() {
     state.settings.target_riders_per_team = Number(event.target.value);
     renderStandings();
   });
+  $("#captain-limit-input").addEventListener("change", (event) => {
+    state.settings.captain_limit = Number(event.target.value);
+    renderFormationBoard();
+  });
 
   $("#stage-editor").addEventListener("input", (event) => {
     if (!isAdmin) return;
@@ -1298,6 +1304,7 @@ async function createNewTour() {
       team_budget: Number($("#budget-input").value || 250),
       target_riders_per_team: Number($("#roster-target-input").value || 14),
       starters_per_stage: Number($("#starters-input").value || 9),
+      captain_limit: Number($("#captain-limit-input").value || 3),
     }),
   });
   const payload = await response.json();

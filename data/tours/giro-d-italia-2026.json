@@ -13,7 +13,8 @@
   "settings": {
     "team_budget": 250,
     "target_riders_per_team": 14,
-    "starters_per_stage": 9
+    "starters_per_stage": 9,
+    "captain_limit": 3
   },
   "teams": [
     {

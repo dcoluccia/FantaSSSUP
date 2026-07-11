@@ -48,6 +48,9 @@ DATABASE_URL = os.environ.get("DATABASE_URL")
 ADMIN_PASSWORD = os.environ.get("FANTACYCLING_ADMIN_PASSWORD", "fantacycling")
 DEFAULT_TARGET_RIDERS = 14
 DEFAULT_STARTERS_PER_STAGE = 9
+DEFAULT_CAPTAIN_LIMIT = 3
+LEGACY_CAPTAIN_LIMIT = 5
+CAPTAIN_LIMIT_THREE_FROM_YEAR = 2024
 DEFAULT_TEAM_BUDGET = 250
 APP_TIMEZONE = ZoneInfo(os.environ.get("FANTACYCLING_TIMEZONE", "Europe/Rome"))
 GENERAL_CLASSIFICATIONS_STAGE_ID = "22"
@@ -98,6 +101,14 @@ def race_title(race_slug: str) -> str:
 
 def tour_path(tour_id: str) -> Path:
     return TOURS_DIR / f"{slugify(tour_id)}.json"
+
+
+def default_captain_limit_for_year(year: int | str | None) -> int:
+    try:
+        numeric_year = int(year or datetime.now().year)
+    except (TypeError, ValueError):
+        numeric_year = datetime.now().year
+    return DEFAULT_CAPTAIN_LIMIT if numeric_year >= CAPTAIN_LIMIT_THREE_FROM_YEAR else LEGACY_CAPTAIN_LIMIT
 
 
 def postgres_enabled() -> bool:
@@ -440,6 +451,7 @@ def historical_state_from_workbook(edition: dict, workbook_path: Path, source_ur
                 "team_budget": DEFAULT_TEAM_BUDGET,
                 "target_riders_per_team": DEFAULT_TARGET_RIDERS,
                 "starters_per_stage": DEFAULT_STARTERS_PER_STAGE,
+                "captain_limit": default_captain_limit_for_year(edition["year"]),
             },
             "teams": teams,
             "auction_entries": [],
@@ -700,6 +712,7 @@ def historical_state_from_albo(edition: dict, source_url: str | None = None) -> 
                 "team_budget": DEFAULT_TEAM_BUDGET,
                 "target_riders_per_team": DEFAULT_TARGET_RIDERS,
                 "starters_per_stage": DEFAULT_STARTERS_PER_STAGE,
+                "captain_limit": default_captain_limit_for_year(edition["year"]),
             },
             "teams": teams,
             "auction_entries": [],
@@ -849,6 +862,7 @@ def import_workbook_state() -> dict:
             "team_budget": DEFAULT_TEAM_BUDGET,
             "target_riders_per_team": DEFAULT_TARGET_RIDERS,
             "starters_per_stage": DEFAULT_STARTERS_PER_STAGE,
+            "captain_limit": default_captain_limit_for_year(2026),
         },
         "teams": [],
         "auction_entries": [],
@@ -885,6 +899,7 @@ def create_blank_tour_state(payload: dict, point_rules: list[dict] | None = None
             "team_budget": int(payload.get("team_budget") or DEFAULT_TEAM_BUDGET),
             "target_riders_per_team": int(payload.get("target_riders_per_team") or DEFAULT_TARGET_RIDERS),
             "starters_per_stage": int(payload.get("starters_per_stage") or DEFAULT_STARTERS_PER_STAGE),
+            "captain_limit": int(payload.get("captain_limit") or default_captain_limit_for_year(year)),
         },
         "teams": [],
         "auction_entries": [],
@@ -948,10 +963,12 @@ def migrate_state(state: dict) -> dict:
             "team_budget": DEFAULT_TEAM_BUDGET,
             "target_riders_per_team": DEFAULT_TARGET_RIDERS,
             "starters_per_stage": DEFAULT_STARTERS_PER_STAGE,
+            "captain_limit": default_captain_limit_for_year(year),
         },
     )
     state["settings"].setdefault("team_budget", DEFAULT_TEAM_BUDGET)
     state["settings"].setdefault("target_riders_per_team", DEFAULT_TARGET_RIDERS)
+    state["settings"].setdefault("captain_limit", default_captain_limit_for_year(year))
     if state["settings"].get("starters_per_stage") in (None, 5):
         state["settings"]["starters_per_stage"] = DEFAULT_STARTERS_PER_STAGE
     state.setdefault("teams", [])
@@ -1403,7 +1420,7 @@ def protected_state_changes(old: dict, new: dict) -> list[str]:
         changes.append("race setup")
     old_settings = old.get("settings", {})
     new_settings = new.get("settings", {})
-    for key in ("team_budget", "target_riders_per_team", "starters_per_stage"):
+    for key in ("team_budget", "target_riders_per_team", "starters_per_stage", "captain_limit"):
         if old_settings.get(key) != new_settings.get(key):
             changes.append("race setup")
             break
@@ -1415,6 +1432,7 @@ def protected_state_changes(old: dict, new: dict) -> list[str]:
 def captain_limit_errors(state: dict) -> list[str]:
     errors = []
     riders = all_riders(state)
+    limit = int(state.get("settings", {}).get("captain_limit") or DEFAULT_CAPTAIN_LIMIT)
     counts: dict[tuple[str, str], int] = {}
     for team_id, stages in state.get("lineups", {}).items():
         for stage_lineup in stages.values():
@@ -1423,10 +1441,10 @@ def captain_limit_errors(state: dict) -> list[str]:
                     key = (team_id, normalize_name(rider))
                     counts[key] = counts.get(key, 0) + 1
     for (team_id, rider), count in counts.items():
-        if count > 3:
+        if count > limit:
             rider_info = riders.get(rider, {})
             team_name = rider_info.get("team_name") or team_id
-            errors.append(f"{rider} in {team_name} is captain {count} times; maximum is 3")
+            errors.append(f"{rider} in {team_name} is captain {count} times; maximum is {limit}")
     return errors
 
 
