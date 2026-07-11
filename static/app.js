@@ -115,6 +115,12 @@ function selectedScoringStage() {
   return String($("#scoring-stage").value || latestStageId());
 }
 
+function pcsStageUrl(stage) {
+  const race = state?.meta?.race_slug || "tour-de-france";
+  const year = Number(state?.meta?.year || new Date().getFullYear());
+  return `https://www.procyclingstats.com/race/${race}/${year}/stage-${stage}`;
+}
+
 function canEditAuction() {
   return isAdmin || !raceStarted;
 }
@@ -726,6 +732,7 @@ function scoringEntries(stage) {
 
 function renderScoringEditor() {
   const stage = selectedScoringStage();
+  renderPcsScoringLinks(stage);
   const entries = scoringEntries(stage);
   if (!allRiders().length) {
     $("#scoring-editor").innerHTML = `<tr><td colspan="5">Prima completa l'asta.</td></tr>`;
@@ -747,6 +754,21 @@ function renderScoringEditor() {
       </tr>`,
     )
     .join("");
+}
+
+function renderPcsScoringLinks(stage) {
+  const el = $("#pcs-scoring-links");
+  if (!el) return;
+  if (isGeneralClassificationsStage(stage)) {
+    el.innerHTML = "";
+    return;
+  }
+  const classificationUrl = pcsStageUrl(stage);
+  const complementaryUrl = `${classificationUrl}/info/complementary-results`;
+  el.innerHTML = `
+    <a href="${classificationUrl}" target="_blank" rel="noopener">PCS classifica</a>
+    <a href="${complementaryUrl}" target="_blank" rel="noopener">PCS complementari</a>
+  `;
 }
 
 function renderStandings() {

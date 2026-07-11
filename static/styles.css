@@ -581,6 +581,27 @@ th.number {
   width: 100%;
 }
 
+.pcs-links {
+  grid-column: 1 / 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  min-height: 18px;
+  padding-left: 2px;
+  font-size: 0.78rem;
+}
+
+.pcs-links a {
+  color: var(--header);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--header) 45%, transparent);
+}
+
+.pcs-links a:hover {
+  border-bottom-color: var(--header);
+}
+
 .inner-table {
   min-width: 420px;
   box-shadow: none;
